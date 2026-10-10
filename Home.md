@@ -1,4 +1,4 @@
-Welcome to the App wiki!
+# Welcome to the App wiki!
 
 As suggested by the project warmup, we will keep track of all important decisions here to have a common place to refer to, ensuring everyone knows how to handle defined procedures and avoid confusion.
 We will also capture things like code review processes, communication protocols, naming conventions, etc.
@@ -14,3 +14,21 @@ We will also capture things like code review processes, communication protocols,
 ### A good pull request should be:
 - Small, e.g. no more than a few hundred lines, and focused on one issue
 - Have a clear title, and a description of the context, i.e. what was implemented, for which reason, and in which ways
+
+## Branch naming conventions
+- feat — New feature or functionality
+- fix — Bug fix
+- docs — Documentation changes
+- style — Formatting/style changes; no behavior change
+- refactor — Restructure code without changing behavior
+- test — Add, update, or fix tests
+- chore — Maintenance, dependencies, miscellaneous tasks
+- build — Build system/configuration changes
+- ci — CI/CD configuration or pipeline changes
+- perf — Performance improvements
+- revert — Revert a previous change
+
+These work for commit message as well as branch naming, 
+For commit messages you can for example write “feat(specify): short description” or for branches, just like : feature/feature-name, from main branch of course
+Also see: https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#writing-good-commit-messages
+
