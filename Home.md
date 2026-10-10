@@ -33,10 +33,10 @@ For commit messages you can for example write “feat(specify): short descriptio
 Also see: https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#writing-good-commit-messages
 
 ## Links:
-##3 Figma
+### Figma
 For the design of the app, we have created a Figma project which includes mockups and tracks the design work. You can access it using this [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=0-1&t=iAHZkCCt5bS0c0vp-1).
 
-##3 Architecture Design
+### Architecture Design
 You can access the architecture design of the app in the same Figma project, or using the following [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=127-449&t=cvg3umobGP4bajTg-1).
 
 
