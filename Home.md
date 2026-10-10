@@ -3,6 +3,11 @@
 As suggested by the project warmup, we will keep track of all important decisions here to have a common place to refer to, ensuring everyone knows how to handle defined procedures and avoid confusion.
 We will also capture things like code review processes, communication protocols, naming conventions, etc.
 
+## Pages in this wiki:
+- [Branch naming conventions](https://github.com/DidYouStudy/App/wiki/branch-naming-conventions)
+- [Code review process](https://github.com/DidYouStudy/App/wiki/Code-review-process)
+- [Communication protocol for handling complex merges of potential conflicts](https://github.com/DidYouStudy/App/wiki/Communication-protocol-for-handling-complex-merges-or-potential-conflicts)
+
 ## Links:
 ### Figma
 For the design of the app, we have created a Figma project which includes mockups and tracks the design work. You can access it using this [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=0-1&t=iAHZkCCt5bS0c0vp-1).
