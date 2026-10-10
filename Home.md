@@ -30,7 +30,7 @@ We will also capture things like code review processes, communication protocols,
 
 These work for commit message as well as branch naming, 
 For commit messages you can for example write “feat(specify): short description” or for branches, just like : feature/feature-name, from main branch of course
-Also see: https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#writing-good-commit-messages
+Also see this [guide for writing good commit messages] (https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#writing-good-commit-messages).
 
 ## Links:
 ### Figma
