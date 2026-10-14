@@ -15,4 +15,6 @@ For the design of the app, we have created a Figma project which includes mockup
 ### Architecture Design
 You can access the architecture design of the app in the same Figma project, or using the following [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=127-449&t=cvg3umobGP4bajTg-1).
 
+<img width="14495" height="4783" alt="Architecture Design" src="https://github.com/user-attachments/assets/2a0ae30e-9365-4a67-9a1b-f3f359615ec7" />
+
 
