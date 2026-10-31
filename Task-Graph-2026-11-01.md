@@ -30,7 +30,7 @@ graph LR
     I173["#173 AGENTS.md<br/>Minna"]:::ready
   end
   subgraph ORG["Non-code"]
-    I177["#177 Product Backlog<br/>Daniel"]:::ready
+    I177["#177 Product Backlog<br/>Daniel"]:::active
     I178["#178 Sprint 4 board cleanup<br/>Steven"]:::active
     I179["#179 Dependency graph<br/>Steven"]:::active
     I171["#171 Architecture diagram<br/>Maria"]:::ready
