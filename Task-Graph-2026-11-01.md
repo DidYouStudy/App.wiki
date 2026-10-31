@@ -64,57 +64,57 @@ graph LR
 
 ```mermaid
 graph TB
-  subgraph P0["Steven: Scrum Master"]
+  subgraph P0["Steven, SM — 6h"]
     direction LR
-    I178["#178 Sprint 4 board cleanup"]:::team
-    I179["#179 Dependency graph"]:::team
-    I164["#164 Shared validation"]:::backend
-    I172["#172 Sonar and dead code"]:::quality
+    I178["#178 Sprint 4 board cleanup<br/>1h"]:::team
+    I179["#179 Dependency graph<br/>1h"]:::team
+    I164["#164 Shared validation<br/>2h"]:::backend
+    I172["#172 Sonar and dead code<br/>2h"]:::quality
     I178 ~~~ I179 ~~~ I164 ~~~ I172
   end
-  subgraph P1["Daniel: Product Owner"]
+  subgraph P1["Daniel, PO — 7.5h"]
     direction LR
-    I177["#177 Product Backlog"]:::team
-    I167["#167 Back navigation bug"]:::quality
-    I139["#139 Group session form"]:::frontend
+    I177["#177 Product Backlog<br/>1.5h"]:::team
+    I167["#167 Back navigation bug<br/>2h"]:::quality
+    I139["#139 Group session form<br/>4h"]:::frontend
     I167 ~~~ I177 ~~~ I139
   end
-  subgraph P2["Minna"]
+  subgraph P2["Minna — 4h"]
     direction LR
-    I80["#80 Calendar ViewModel and cards"]:::frontend
-    I173["#173 AGENTS.md"]:::team
+    I80["#80 Calendar ViewModel and cards<br/>3h"]:::frontend
+    I173["#173 AGENTS.md<br/>1h"]:::team
     I80 ~~~ I173
   end
-  subgraph P3["Tudor"]
+  subgraph P3["Tudor — 6h"]
     direction LR
-    I30["#30 Add event pickers"]:::frontend
-    I79["#79 Wire calendar and forms"]:::wiring
+    I30["#30 Add event pickers<br/>3h"]:::frontend
+    I79["#79 Wire calendar and forms<br/>3h"]:::wiring
     I30 ~~~ I79
   end
-  subgraph P4["Maria"]
+  subgraph P4["Maria — 4h"]
     direction LR
-    I155["#155 Edit event screen"]:::frontend
-    I171["#171 Architecture diagram"]:::design
+    I155["#155 Edit event screen<br/>3h"]:::frontend
+    I171["#171 Architecture diagram<br/>1h"]:::design
     I155 ~~~ I171
   end
-  subgraph P5["Roubilo"]
+  subgraph P5["Roubilo — 9h"]
     direction LR
-    I175["#175 Firestore mapper and rules"]:::backend
-    I176["#176 Firestore repository"]:::backend
-    I165["#165 Host names and time"]:::backend
+    I175["#175 Firestore mapper and rules<br/>3h"]:::backend
+    I176["#176 Firestore repository<br/>4h"]:::backend
+    I165["#165 Host names and time<br/>2h"]:::backend
     I175 ~~~ I176 ~~~ I165
   end
-  subgraph P6["Arthur"]
+  subgraph P6["Arthur — 12h"]
     direction LR
-    I174["#174 Repository injection"]:::quality
-    I168["#168 Firebase emulator test"]:::quality
-    I126["#126 Hard-coded UI values"]:::quality
-    I169["#169 Choose sensor feature"]:::design
+    I174["#174 Repository injection<br/>3h"]:::quality
+    I168["#168 Firebase emulator test<br/>5h"]:::quality
+    I126["#126 Hard-coded UI values<br/>3h"]:::quality
+    I169["#169 Choose sensor feature<br/>1h"]:::design
     I174 ~~~ I169 ~~~ I168 ~~~ I126
   end
-  subgraph P7["No owner yet"]
+  subgraph P7["No owner yet — 3h"]
     direction LR
-    I166["#166 Wire group sessions"]:::wiring
+    I166["#166 Wire group sessions<br/>3h"]:::wiring
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -123,6 +123,12 @@ graph TB
   classDef design fill:#fff1b8,stroke:#b88a00,color:#1f2328
   classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
   classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
+  classDef small stroke-width:1px
+  classDef medium stroke-width:3px
+  classDef large stroke-width:6px
+  class I178,I179,I173,I171,I169 small
+  class I164,I172,I177,I167,I165 medium
+  class I139,I80,I30,I79,I155,I175,I176,I174,I168,I126,I166 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
@@ -144,4 +150,17 @@ graph LR
   classDef design fill:#fff1b8,stroke:#b88a00,color:#1f2328
   classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
   classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
+```
+
+**Outline shows the effort:** thin = 1h or less, medium = up to 2h, thick = 3h or more. Each row's title shows that person's total. Hours are the estimates on the Scrum Board.
+
+```mermaid
+graph LR
+  Z0["Small: up to 1h"]:::small
+  Z1["Medium: up to 2h"]:::medium
+  Z2["Large: 3h or more"]:::large
+  Z0 ~~~ Z1 ~~~ Z2
+  classDef small fill:#ffffff,stroke:#57606a,stroke-width:1px,color:#1f2328
+  classDef medium fill:#ffffff,stroke:#57606a,stroke-width:3px,color:#1f2328
+  classDef large fill:#ffffff,stroke:#57606a,stroke-width:6px,color:#1f2328
 ```
