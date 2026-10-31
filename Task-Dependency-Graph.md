@@ -1,6 +1,6 @@
 # Task dependency graph
 
-Two pictures of the current Sprint: one grouped by task area, and one grouped by person with their role. There is one version per stand-up, so the team can see how the Sprint moves.
+Two pictures of the current Sprint: one showing dependencies by task area, and one showing each person's tasks in a row, coloured by type. There is one version per stand-up, so the team can see how the Sprint moves.
 
 ## Versions
 
@@ -8,11 +8,12 @@ Two pictures of the current Sprint: one grouped by task area, and one grouped by
 
 ## Update your own tasks
 
-Anyone can do this, in both graphs on the latest page:
+Anyone can do this on the latest page:
 
 1. Open the latest version and click **Edit**.
-2. Find your task and change the end of its line: `:::active` (in progress), `:::ready`, `:::blocked` or `:::done`.
-3. Save.
+2. In the **By task** graph, change the end of your task's line: `:::active` (in progress), `:::ready`, `:::blocked` or `:::done`.
+3. In the **By person** graph, the colour shows the task type, so only change it if a task moves to someone else or is added. A new task needs a line in its person's row, and its ID added to that row's `~~~` line.
+4. Save.
 
 The Scrum Master also updates the graphs before each stand-up.
 
@@ -26,4 +27,4 @@ Keep older pages as they are, so the history stays readable.
 
 ## Instructions for an AI agent
 
-> Read the Sprint's tasks on the Scrum Board and their blocked-by links with `gh`. Copy the latest `Task-Graph-*` page from the wiki into a new dated page, then update both graphs: `active` for In Development, `ready` for ready to start, `blocked` for blocked by an open task, `done` for closed tasks. In the by-person graph, group tasks by assignee and show each person's role. Use a solid arrow for a blocked-by link and a dashed arrow for tasks that only need to coordinate. Include non-code tasks. Check that the Mermaid parses, and show the diff to the Scrum Master before pushing.
+> Read the Sprint's tasks on the Scrum Board and their blocked-by links with `gh`. Copy the latest `Task-Graph-*` page from the wiki into a new dated page, then update both graphs. In the by-task graph, use `active` for In Development, `ready` for ready to start, `blocked` for blocked by an open task and `done` for closed tasks, with a solid arrow for a blocked-by link and a dashed arrow for tasks that only need to coordinate. In the by-person graph, put each person's tasks in one row with no arrows, keep the invisible `~~~` links that hold the rows in place, and colour each task by its Task Type, or as Scrum Master or Product Owner work. Include non-code tasks. Check that the Mermaid parses, and show the diff to the Scrum Master before pushing.
