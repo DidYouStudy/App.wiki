@@ -9,17 +9,17 @@ Assignees are flexible and can change during the Sprint.
 ```mermaid
 graph LR
   subgraph CAL["Calendar: create and view events"]
-    I80["#80 Calendar ViewModel and cards<br/>Minna"]:::active
+    I80["#80 Calendar ViewModel and cards<br/>Yuhan"]:::active
     I30["#30 Add event pickers<br/>Tudor"]:::active
     I155["#155 Edit event screen<br/>Maria"]:::active
     I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
   end
   subgraph GRP["Group sessions"]
-    I175["#175 Firestore mapper and rules<br/>Roubilo"]:::active
-    I176["#176 Firestore repository<br/>Roubilo"]:::blocked
+    I175["#175 Firestore mapper and rules<br/>Loïs"]:::active
+    I176["#176 Firestore repository<br/>Loïs"]:::blocked
     I139["#139 Add and edit form<br/>Daniel"]:::ready
     I166["#166 Wire group sessions<br/>Unassigned"]:::blocked
-    I165["#165 Host names and time<br/>Roubilo"]:::ready
+    I165["#165 Host names and time<br/>Loïs"]:::ready
     I169["#169 Choose sensor feature<br/>Arthur, Tuesday stand-up"]:::ready
   end
   subgraph TST["Tests"]
@@ -31,7 +31,7 @@ graph LR
     I126["#126 Hard-coded UI values<br/>Arthur"]:::ready
     I172["#172 Sonar and dead code<br/>Steven"]:::ready
     I164["#164 Shared validation<br/>Steven"]:::active
-    I173["#173 AGENTS.md<br/>Minna"]:::ready
+    I173["#173 AGENTS.md<br/>Yuhan"]:::ready
   end
   subgraph ORG["Non-code"]
     I177["#177 Product Backlog<br/>Daniel"]:::active
@@ -79,7 +79,7 @@ graph TB
     I139["#139 Group session form"]:::frontend
     I167 ~~~ I177 ~~~ I139
   end
-  subgraph P2["Minna"]
+  subgraph P2["Yuhan"]
     direction LR
     I80["#80 Calendar ViewModel and cards"]:::frontend
     I173["#173 AGENTS.md"]:::team
@@ -97,7 +97,7 @@ graph TB
     I171["#171 Architecture diagram"]:::design
     I155 ~~~ I171
   end
-  subgraph P5["Roubilo"]
+  subgraph P5["Loïs"]
     direction LR
     I175["#175 Firestore mapper and rules"]:::backend
     I176["#176 Firestore repository"]:::backend

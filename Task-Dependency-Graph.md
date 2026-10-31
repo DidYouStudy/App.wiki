@@ -6,6 +6,24 @@ Two pictures of the current Sprint: one showing dependencies by subject, and one
 
 - [Sunday 1 Nov stand-up, Sprint 4](Task-Graph-2026-11-01) (latest)
 
+## Team names
+
+The graphs use first names, which do not always match GitHub usernames.
+
+| Name | GitHub |
+|---|---|
+| Steven | `jisteven-epfl` |
+| Daniel | `Dratak99` |
+| Yuhan | `MinnaMin31` |
+| Tudor | `tudormorenda` |
+| Maria | `mariaTip` |
+| Loïs | `Roubilo` |
+| Arthur | `ArthurR-DD` |
+
+## Assigning tasks
+
+When it makes sense, give a task to someone who already worked on that area, so related work stays with one person. For example, whoever built a model and its in-memory repository is a good fit for its Firestore repository. This is a guide, not a rule: workload still matters.
+
 ## Update your own tasks
 
 Anyone can do this on the latest page:
@@ -27,4 +45,4 @@ Keep older pages as they are, so the history stays readable.
 
 ## Instructions for an AI agent
 
-> Read the Sprint's tasks on the Scrum Board and their blocked-by links with `gh`. Copy the latest `Task-Graph-*` page from the wiki into a new dated page, then update both graphs. In the by-subject graph, use `active` for In Development, `ready` for ready to start, `blocked` for blocked by an open task and `done` for closed tasks, with a solid arrow for a blocked-by link and a dashed arrow for tasks that only need to coordinate. In the by-person graph, use the `small`, `medium` or `large` outline class for low, medium or high effort (no hours), put each person's tasks in one row with no arrows, ordered left to right by suggested working order (the `~~~` line sets the order), keep the invisible `~~~` links that hold the rows in place, and colour each task like its Task Type on the board: `frontend` (blue), `backend` (purple), `wiring` (pink), `design` (yellow, including discussions, architecture and Figma), `quality` (green: config, cleanup, refactor, bug fix, testing) and `team` (grey: Scrum Master, Product Owner and other team work). Include non-code tasks. Check that the Mermaid parses, and show the diff to the Scrum Master before pushing.
+> Read the Sprint's tasks on the Scrum Board and their blocked-by links with `gh`. Copy the latest `Task-Graph-*` page from the wiki into a new dated page, then update both graphs. In the by-subject graph, use `active` for In Development, `ready` for ready to start, `blocked` for blocked by an open task and `done` for closed tasks, with a solid arrow for a blocked-by link and a dashed arrow for tasks that only need to coordinate. In the by-person graph, use the `small`, `medium` or `large` outline class for low, medium or high effort (no hours), put each person's tasks in one row with no arrows, ordered left to right by suggested working order (the `~~~` line sets the order), keep the invisible `~~~` links that hold the rows in place, and colour each task like its Task Type on the board: `frontend` (blue), `backend` (purple), `wiring` (pink), `design` (yellow, including discussions, architecture and Figma), `quality` (green: config, cleanup, refactor, bug fix, testing) and `team` (grey: Scrum Master, Product Owner and other team work). Include non-code tasks. Use the first names from the Team names table, not GitHub usernames. Check that the Mermaid parses, and show the diff to the Scrum Master before pushing.
