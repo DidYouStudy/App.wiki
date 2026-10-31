@@ -77,7 +77,7 @@ graph TB
     I177["#177 Product Backlog"]:::team
     I167["#167 Back navigation bug"]:::quality
     I139["#139 Group session form"]:::frontend
-    I177 ~~~ I167 ~~~ I139
+    I167 ~~~ I177 ~~~ I139
   end
   subgraph P2["Minna"]
     direction LR
@@ -110,7 +110,7 @@ graph TB
     I168["#168 Firebase emulator test"]:::quality
     I126["#126 Hard-coded UI values"]:::quality
     I169["#169 Choose sensor feature"]:::design
-    I174 ~~~ I168 ~~~ I126 ~~~ I169
+    I174 ~~~ I169 ~~~ I168 ~~~ I126
   end
   subgraph P7["No owner yet"]
     direction LR
@@ -124,6 +124,8 @@ graph TB
   classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
   classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
 ```
+
+**Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
 
 **Colours show the type of task, matching the Scrum Board:**
 
