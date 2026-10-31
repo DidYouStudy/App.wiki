@@ -35,8 +35,8 @@ graph LR
   end
   subgraph ORG["Non-code"]
     I177["#177 Product Backlog<br/>Daniel"]:::active
-    I178["#178 Sprint 4 board cleanup<br/>Steven"]:::active
-    I179["#179 Dependency graph<br/>Steven"]:::active
+    I178["#178 Board cleanup and task graph<br/>Steven"]:::active
+    I179["#179 Workflow improvements<br/>Steven"]:::ready
     I171["#171 Architecture diagram<br/>Maria"]:::ready
   end
   I80 --> I79
@@ -66,11 +66,11 @@ graph LR
 graph TB
   subgraph P0["Steven, SM"]
     direction LR
-    I178["#178 Sprint 4 board cleanup"]:::team
-    I179["#179 Dependency graph"]:::team
+    I178["#178 Board cleanup and task graph"]:::team
+    I179["#179 Workflow improvements"]:::team
     I164["#164 Shared validation"]:::backend
     I172["#172 Sonar and dead code"]:::quality
-    I178 ~~~ I179 ~~~ I164 ~~~ I172
+    I178 ~~~ I164 ~~~ I172 ~~~ I179
   end
   subgraph P1["Daniel, PO"]
     direction LR
@@ -126,9 +126,9 @@ graph TB
   classDef small stroke-width:1px
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
-  class I173,I171,I169 small
-  class I164,I172,I177,I167,I165 medium
-  class I178,I179,I139,I80,I30,I79,I155,I175,I176,I174,I168,I126,I166 large
+  class I173,I171,I169,I179 small
+  class I178,I164,I172,I177,I167,I165 medium
+  class I139,I80,I30,I79,I155,I175,I176,I174,I168,I126,I166 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
