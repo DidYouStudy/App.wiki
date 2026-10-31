@@ -20,7 +20,7 @@ graph LR
     I139["#139 Add and edit form<br/>Daniel"]:::ready
     I166["#166 Wire group sessions<br/>Unassigned"]:::blocked
     I165["#165 Host names and time<br/>Loïs"]:::ready
-    I169["#169 Choose sensor feature<br/>Arthur, Tuesday stand-up"]:::ready
+    I169["#169 Choose sensor feature<br/>Daniel, Tuesday stand-up"]:::ready
   end
   subgraph TST["Tests"]
     I174["#174 Repository injection<br/>Arthur"]:::active
@@ -75,9 +75,10 @@ graph TB
   subgraph P1["Daniel, PO"]
     direction LR
     I177["#177 Product Backlog"]:::team
+    I169["#169 Choose sensor feature"]:::design
     I167["#167 Back navigation bug"]:::quality
     I139["#139 Group session form"]:::frontend
-    I177 ~~~ I167 ~~~ I139
+    I177 ~~~ I169 ~~~ I167 ~~~ I139
   end
   subgraph P2["Yuhan"]
     direction LR
@@ -109,8 +110,7 @@ graph TB
     I174["#174 Repository injection"]:::quality
     I168["#168 Firebase emulator test"]:::quality
     I126["#126 Hard-coded UI values"]:::quality
-    I169["#169 Choose sensor feature"]:::design
-    I174 ~~~ I169 ~~~ I168 ~~~ I126
+    I174 ~~~ I168 ~~~ I126
   end
   subgraph P7["No owner yet"]
     direction LR
