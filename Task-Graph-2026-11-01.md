@@ -1,0 +1,58 @@
+# Task graph: Sunday 1 Nov stand-up
+
+Sprint 4 goal is still to be confirmed at this stand-up. [All versions](Task-Dependency-Graph)
+
+```mermaid
+graph LR
+  subgraph CAL["Calendar: create and view events"]
+    I80["#80 Calendar ViewModel and cards<br/>Minna"]:::active
+    I30["#30 Add event pickers<br/>Tudor"]:::active
+    I155["#155 Edit event screen<br/>Maria"]:::active
+    I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
+  end
+  subgraph GRP["Group sessions"]
+    I175["#175 Firestore mapper and rules<br/>Roubilo"]:::ready
+    I176["#176 Firestore repository<br/>Roubilo"]:::blocked
+    I139["#139 Add and edit form<br/>Daniel"]:::ready
+    I166["#166 Wire group sessions<br/>Unassigned"]:::blocked
+    I165["#165 Host names and time<br/>Roubilo"]:::ready
+    I169["#169 Choose sensor feature<br/>Arthur, Tuesday stand-up"]:::ready
+  end
+  subgraph TST["Tests"]
+    I174["#174 Repository injection<br/>Arthur"]:::ready
+    I168["#168 Firebase emulator test<br/>Arthur"]:::blocked
+  end
+  subgraph LEG["Legacy cleanup"]
+    I167["#167 Back navigation bug<br/>Daniel"]:::ready
+    I126["#126 Hard-coded UI values<br/>Arthur"]:::ready
+    I172["#172 Sonar and dead code<br/>Steven"]:::ready
+    I164["#164 Shared validation<br/>Steven"]:::active
+    I173["#173 AGENTS.md<br/>Minna"]:::ready
+  end
+  subgraph ORG["Non-code"]
+    I177["#177 Product Backlog<br/>Daniel"]:::ready
+    I178["#178 Sprint 4 board cleanup<br/>Steven"]:::active
+    I179["#179 Dependency graph<br/>Steven"]:::active
+    I171["#171 Architecture diagram<br/>Maria"]:::ready
+  end
+  I80 --> I79
+  I30 --> I79
+  I155 --> I79
+  I175 --> I176
+  I139 --> I166
+  I174 --> I168
+  I30 -.-> I139
+  I167 -.-> I79
+  I174 -.-> I176
+  I176 -.-> I169
+  I177 -.-> I169
+  classDef active fill:#cfe8ff,stroke:#1f6feb,color:#0b2545
+  classDef ready fill:#d8f5dc,stroke:#2da44e,color:#0f3d1e
+  classDef blocked fill:#ffe1cc,stroke:#d9742b,color:#4a2406
+```
+
+**Boxes:** blue = in progress, green = ready to start, orange = blocked.
+
+**Arrows:** a solid arrow means the first task must finish first. A dashed arrow means the tasks should coordinate, but neither has to wait.
+
+Assignees are flexible and can change during the Sprint.
