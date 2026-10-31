@@ -11,7 +11,7 @@ graph LR
     I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
   end
   subgraph GRP["Group sessions"]
-    I175["#175 Firestore mapper and rules<br/>Roubilo"]:::ready
+    I175["#175 Firestore mapper and rules<br/>Roubilo"]:::active
     I176["#176 Firestore repository<br/>Roubilo"]:::blocked
     I139["#139 Add and edit form<br/>Daniel"]:::ready
     I166["#166 Wire group sessions<br/>Unassigned"]:::blocked
@@ -19,11 +19,11 @@ graph LR
     I169["#169 Choose sensor feature<br/>Arthur, Tuesday stand-up"]:::ready
   end
   subgraph TST["Tests"]
-    I174["#174 Repository injection<br/>Arthur"]:::ready
+    I174["#174 Repository injection<br/>Arthur"]:::active
     I168["#168 Firebase emulator test<br/>Arthur"]:::blocked
   end
   subgraph LEG["Legacy cleanup"]
-    I167["#167 Back navigation bug<br/>Daniel"]:::ready
+    I167["#167 Back navigation bug<br/>Daniel"]:::active
     I126["#126 Hard-coded UI values<br/>Arthur"]:::ready
     I172["#172 Sonar and dead code<br/>Steven"]:::ready
     I164["#164 Shared validation<br/>Steven"]:::active
