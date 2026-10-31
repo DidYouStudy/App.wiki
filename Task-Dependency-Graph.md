@@ -1,10 +1,10 @@
 # Task dependency graph
 
-Two pictures of the current Sprint: one showing dependencies by subject, and one showing each person's tasks in a row, coloured by type. There is one version per stand-up, so the team can see how the Sprint moves.
+Two pictures of the current Sprint: one showing dependencies by subject, and one showing each person's tasks in a row, coloured by type. There is one page per Sprint, kept up to date as the Sprint moves.
 
-## Versions
+## Sprints
 
-- [Sunday 1 Nov stand-up, Sprint 4](Task-Graph-2026-11-01) (latest)
+- [Sprint 4](Task-Graph-Sprint-4) (current)
 
 ## Team names
 
@@ -26,14 +26,14 @@ When it makes sense, give a task to someone who already worked on that area, so 
 
 ## Update your own tasks
 
-Anyone can do this on the latest page:
+Anyone can do this on the current Sprint's page:
 
-1. Open the latest version and click **Edit**.
+1. Open the page and click **Edit**.
 2. In the **By subject** graph, change the end of your task's line: `:::active` (orange, in progress), `:::ready` (yellow), `:::blocked` (red) or `:::done` (green).
 3. In the **By person** graph, the colour shows the task type, so only change it if a task moves to someone else or is added. A new task needs a line in its person's row, and its ID added to that row's `~~~` line.
 4. Save.
 
-The Scrum Master also updates the graphs before each stand-up.
+The Scrum Master also updates the page before each stand-up. To see an earlier state, open the page's history.
 
 ## Effort levels
 
@@ -41,14 +41,14 @@ Effort combines time, complexity and uncertainty, and the highest of the three s
 
 When a task gets an owner, move it from the "Not assigned yet" row to that person's row.
 
-## Start a new version
+## Start a new Sprint
 
-1. Copy the latest version into a new page named `Task-Graph-YYYY-MM-DD`.
-2. Update each task's colour, owner and arrows in both graphs from the Scrum Board and the issues' blocked-by links.
-3. Add the new page at the top of the list above and move "(latest)" to it.
+1. Copy the previous Sprint's page into a new page named `Task-Graph-Sprint-N`.
+2. Replace the tasks with the new Sprint's tasks in both graphs, using the Scrum Board and the issues' blocked-by links.
+3. Add the new page at the top of the list above, and move "(current)" to it.
 
-Keep older pages as they are, so the history stays readable.
+Keep older Sprint pages as they are, so the history stays readable.
 
 ## Instructions for an AI agent
 
-> Read the Sprint's tasks on the Scrum Board and their blocked-by links with `gh`. Copy the latest `Task-Graph-*` page from the wiki into a new dated page, then update both graphs. In the by-subject graph, use `active` for In Development, `ready` for ready to start, `blocked` for blocked by an open task and `done` for closed tasks, with a solid arrow for a blocked-by link and a dashed arrow for tasks that only need to coordinate. In the by-person graph, use the `small`, `medium` or `large` outline class for low, medium or high effort, combining time, complexity and uncertainty (no hours), list all unassigned tasks in the "Not assigned yet" row, put each person's tasks in one row with no arrows, ordered left to right by suggested working order (the `~~~` line sets the order), keep the invisible `~~~` links that hold the rows in place, and colour each task like its Task Type on the board: `frontend` (blue), `backend` (purple), `wiring` (pink), `design` (yellow, including discussions, architecture and Figma), `quality` (green: config, cleanup, refactor, bug fix, testing) and `team` (grey: Scrum Master, Product Owner and other team work). Include non-code tasks. Use the first names from the Team names table, not GitHub usernames. Check that the Mermaid parses, and show the diff to the Scrum Master before pushing.
+> Read the Sprint's tasks on the Scrum Board and their blocked-by links with `gh`. Update the current Sprint's `Task-Graph-Sprint-N` page on the wiki, or copy the previous one into a new page for a new Sprint, then update both graphs. In the by-subject graph, use `active` for In Development, `ready` for ready to start, `blocked` for blocked by an open task and `done` for closed tasks, with a solid arrow for a blocked-by link and a dashed arrow for tasks that only need to coordinate. In the by-person graph, use the `small`, `medium` or `large` outline class for low, medium or high effort, combining time, complexity and uncertainty (no hours), list all unassigned tasks in the "Not assigned yet" row, put each person's tasks in one row with no arrows, ordered left to right by suggested working order (the `~~~` line sets the order), keep the invisible `~~~` links that hold the rows in place, and colour each task like its Task Type on the board: `frontend` (blue), `backend` (purple), `wiring` (pink), `design` (yellow, including discussions, architecture and Figma), `quality` (green: config, cleanup, refactor, bug fix, testing) and `team` (grey: Scrum Master, Product Owner and other team work). Include non-code tasks. Use the first names from the Team names table, not GitHub usernames. Check that the Mermaid parses, and show the diff to the Scrum Master before pushing.

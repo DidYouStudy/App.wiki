@@ -1,6 +1,8 @@
-# Task graph: Sunday 1 Nov stand-up
+# Task graph: Sprint 4
 
-Sprint 4 goal is still to be confirmed at this stand-up. [All versions and how to update](Task-Dependency-Graph)
+Sprint goal: to be confirmed at the Sunday 1 Nov stand-up. [All Sprints and how to update](Task-Dependency-Graph)
+
+This page changes as the Sprint moves. Its history shows earlier states.
 
 Assignees are flexible and can change during the Sprint.
 
