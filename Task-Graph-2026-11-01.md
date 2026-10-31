@@ -77,7 +77,7 @@ graph TB
     I177["#177 Product Backlog"]:::team
     I167["#167 Back navigation bug"]:::quality
     I139["#139 Group session form"]:::frontend
-    I167 ~~~ I177 ~~~ I139
+    I177 ~~~ I167 ~~~ I139
   end
   subgraph P2["Yuhan"]
     direction LR
