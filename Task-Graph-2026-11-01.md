@@ -66,23 +66,23 @@ graph LR
 graph TB
   subgraph P0["Steven: Scrum Master"]
     direction LR
-    I178["#178 Sprint 4 board cleanup"]:::sm
-    I179["#179 Dependency graph"]:::sm
+    I178["#178 Sprint 4 board cleanup"]:::team
+    I179["#179 Dependency graph"]:::team
     I164["#164 Shared validation"]:::backend
-    I172["#172 Sonar and dead code"]:::cleanup
+    I172["#172 Sonar and dead code"]:::quality
     I178 ~~~ I179 ~~~ I164 ~~~ I172
   end
   subgraph P1["Daniel: Product Owner"]
     direction LR
-    I177["#177 Product Backlog"]:::po
-    I167["#167 Back navigation bug"]:::bugfix
+    I177["#177 Product Backlog"]:::team
+    I167["#167 Back navigation bug"]:::quality
     I139["#139 Group session form"]:::frontend
     I177 ~~~ I167 ~~~ I139
   end
   subgraph P2["Minna"]
     direction LR
     I80["#80 Calendar ViewModel and cards"]:::frontend
-    I173["#173 AGENTS.md"]:::docs
+    I173["#173 AGENTS.md"]:::team
     I80 ~~~ I173
   end
   subgraph P3["Tudor"]
@@ -106,9 +106,9 @@ graph TB
   end
   subgraph P6["Arthur"]
     direction LR
-    I174["#174 Repository injection"]:::refactor
-    I168["#168 Firebase emulator test"]:::testing
-    I126["#126 Hard-coded UI values"]:::cleanup
+    I174["#174 Repository injection"]:::quality
+    I168["#168 Firebase emulator test"]:::quality
+    I126["#126 Hard-coded UI values"]:::quality
     I169["#169 Choose sensor feature"]:::design
     I174 ~~~ I168 ~~~ I126 ~~~ I169
   end
@@ -119,42 +119,27 @@ graph TB
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
   classDef backend fill:#e4d7ff,stroke:#7a42d6,color:#1f2328
-  classDef wiring fill:#c9f0ec,stroke:#159a8c,color:#1f2328
-  classDef testing fill:#fff1b8,stroke:#b88a00,color:#1f2328
-  classDef refactor fill:#ffdcb8,stroke:#d9742b,color:#1f2328
-  classDef cleanup fill:#e8ddcf,stroke:#8a6d4b,color:#1f2328
-  classDef bugfix fill:#ffd0d0,stroke:#cf2c2c,color:#1f2328
-  classDef design fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
-  classDef docs fill:#e6e6e6,stroke:#6e7781,color:#1f2328
-  classDef sm fill:#b7ebc0,stroke:#1f8a3b,color:#1f2328
-  classDef po fill:#e2f5a8,stroke:#7f9a12,color:#1f2328
+  classDef wiring fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
+  classDef design fill:#fff1b8,stroke:#b88a00,color:#1f2328
+  classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
+  classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
 ```
 
-**Colours show the type of task:**
+**Colours show the type of task, matching the Scrum Board:**
 
 ```mermaid
 graph LR
   K0["Frontend"]:::frontend
   K1["Backend"]:::backend
   K2["Wiring"]:::wiring
-  K3["Testing"]:::testing
-  K4["Refactor"]:::refactor
-  K5["Cleanup"]:::cleanup
-  K6["Bug fix"]:::bugfix
-  K7["Design"]:::design
-  K8["Documentation"]:::docs
-  K9["Scrum Master"]:::sm
-  K10["Product Owner"]:::po
-  K0 ~~~ K1 ~~~ K2 ~~~ K3 ~~~ K4 ~~~ K5 ~~~ K6 ~~~ K7 ~~~ K8 ~~~ K9 ~~~ K10
+  K3["Design and discussion"]:::design
+  K4["Cleanup, refactor, bug fix, testing"]:::quality
+  K5["Scrum Master, Product Owner, team work"]:::team
+  K0 ~~~ K1 ~~~ K2 ~~~ K3 ~~~ K4 ~~~ K5
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
   classDef backend fill:#e4d7ff,stroke:#7a42d6,color:#1f2328
-  classDef wiring fill:#c9f0ec,stroke:#159a8c,color:#1f2328
-  classDef testing fill:#fff1b8,stroke:#b88a00,color:#1f2328
-  classDef refactor fill:#ffdcb8,stroke:#d9742b,color:#1f2328
-  classDef cleanup fill:#e8ddcf,stroke:#8a6d4b,color:#1f2328
-  classDef bugfix fill:#ffd0d0,stroke:#cf2c2c,color:#1f2328
-  classDef design fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
-  classDef docs fill:#e6e6e6,stroke:#6e7781,color:#1f2328
-  classDef sm fill:#b7ebc0,stroke:#1f8a3b,color:#1f2328
-  classDef po fill:#e2f5a8,stroke:#7f9a12,color:#1f2328
+  classDef wiring fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
+  classDef design fill:#fff1b8,stroke:#b88a00,color:#1f2328
+  classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
+  classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
 ```
