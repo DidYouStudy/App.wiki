@@ -136,8 +136,8 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I164,I172,I179,I173,I171,I126 small
-  class I177,I169,I167,I30,I155,I175,I174,I166,I182,I183 medium
+  class I177,I164,I172,I179,I173,I171,I126 small
+  class I169,I167,I30,I155,I175,I174,I166,I182,I183 medium
   class I178,I139,I80,I79,I176,I165,I168,I181 large
 ```
 
