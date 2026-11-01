@@ -4,7 +4,7 @@ Two pictures of the current Sprint: one showing dependencies by subject, and one
 
 ## Sprints
 
-- [Sprint 4](Task-Graph-Sprint-4) (current)
+- Sprint 4 (current): [Task graph](Task-Graph-Sprint-4), [Review groups](Review-Groups-Sprint-4)
 
 ## Team names
 
