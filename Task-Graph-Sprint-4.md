@@ -40,8 +40,7 @@ graph LR
   end
   subgraph ORG["Non-code"]
     I177["#177 Product Backlog<br/>Daniel"]:::active
-    I178["#178 Board cleanup and task graph<br/>Steven"]:::active
-    I179["#179 Workflow improvements<br/>Steven"]:::ready
+    I178["#178 Board, task graph and review groups<br/>Steven"]:::done
     I171["#171 Architecture diagram<br/>Maria"]:::ready
   end
   I80 --> I79
@@ -70,15 +69,16 @@ graph LR
 
 This shows what is assigned **so far**, not final workload. The last row lists work with no owner yet, and more tasks will be added after Tuesday. Compare people by effort, not by number of tasks.
 
+**Effort is an estimate and might be inaccurate.** Everyone can update the effort (outline) of their own tasks on this page when they know better.
+
 ```mermaid
 graph TB
   subgraph P0["Steven, SM"]
     direction LR
-    I178["#178 Board cleanup and task graph"]:::team
-    I179["#179 Workflow improvements"]:::team
+    I178["#178 Board, task graph and review groups"]:::team
     I164["#164 Shared validation"]:::backend
     I172["#172 Sonar and dead code"]:::quality
-    I178 ~~~ I164 ~~~ I172 ~~~ I179
+    I178 ~~~ I164 ~~~ I172
   end
   subgraph P1["Daniel, PO"]
     direction LR
@@ -141,7 +141,7 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I177,I164,I172,I179,I173,I171,I126,I186 small
+  class I177,I164,I172,I173,I171,I126,I186 small
   class I169,I167,I30,I155,I175,I174,I166,I182,I183 medium
   class I178,I139,I80,I79,I176,I165,I168,I181 large
 ```
