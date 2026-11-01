@@ -34,12 +34,14 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Yuhan | 1 | - | - | - | - |
 | Tudor | 1 | - | - | - | - |
 | Maria | 1 | - | - | - | - |
-| Loïs | 2 | - | - | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - |
-| Daniel | 2 | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - | - | - |
+| Loïs | 2 | - | - | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ (to be confirmed) | - |
+| Daniel | 2 | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ (to be confirmed) | - | - | - |
 | Arthur | 2 | - | - | - | - |
 | Steven | 2 | [#185](https://github.com/DidYouStudy/App/pull/185) (draft) | - | - | - |
 
 Last updated: 2026-11-01. The Scrum Master keeps this table up to date.
+
+(to be confirmed) means the entry is not definitive: it may not count for this Sprint, and the team will check.
 
 **What counts as significant:** the Sprint requirement is two significant PRs and two significant reviews per person.
 - A significant PR changes **more than 100 lines of code**.
