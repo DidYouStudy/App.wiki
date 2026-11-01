@@ -22,6 +22,8 @@ $\color{green}{\text{revert}}$ — Revert a previous change
 
 These work for commit message as well as branch naming.
 
-For commit messages you can for example write “feat(specify): short description” or for branches, just like : feature/feature-name, from main branch of course
+For commit messages, write the prefix first, then a short subject that **starts with a capital letter** and is in the imperative, for example “refactor: Share validation across activities” (the whole subject line is at most 50 characters). An optional scope is fine, for example “feat(calendar): Add event pickers”.
+
+For branches, use the shortened prefix, not the full word: `feat/feature-name`, from main branch of course. Keep the name short and in kebab-case.
 
 Also see: https://github.com/swent-epfl/public/blob/main/bootcamp/docs/CommitMessages.md#writing-good-commit-messages
