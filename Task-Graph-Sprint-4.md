@@ -72,7 +72,7 @@ This shows what is assigned **so far**, not final workload. The last row lists w
 
 **Effort is an estimate and might be inaccurate.** Everyone can update the effort (outline) of their own tasks on this page when they know better.
 
-**Markers:** ✅ done, 🚧 in development, ⭐ the next task to focus on for that person, after what is already in development (it may still be blocked).
+**Markers:** ✅ done, 🚧 in development, ⭐ the logical next task for that person, once what is in development is finished (it may still be blocked today).
 
 ```mermaid
 graph TB
@@ -87,9 +87,9 @@ graph TB
     direction LR
     I177["#177 Product Backlog 🚧"]:::team
     I139["#139 Group session form 🚧"]:::frontend
-    I169["#169 Choose sensor feature ⭐"]:::design
-    I166["#166 Wire group sessions"]:::wiring
-    I177 ~~~ I139 ~~~ I169 ~~~ I166
+    I166["#166 Wire group sessions ⭐"]:::wiring
+    I169["#169 Choose sensor feature"]:::design
+    I177 ~~~ I139 ~~~ I166 ~~~ I169
   end
   subgraph P2["Yuhan"]
     direction LR
@@ -115,16 +115,16 @@ graph TB
   subgraph P5["Loïs"]
     direction LR
     I175["#175 Firestore mapper and rules 🚧"]:::backend
-    I165["#165 Host names and time ⭐"]:::backend
-    I176["#176 Firestore repository"]:::backend
-    I175 ~~~ I165 ~~~ I176
+    I176["#176 Firestore repository ⭐"]:::backend
+    I165["#165 Host names and time"]:::backend
+    I175 ~~~ I176 ~~~ I165
   end
   subgraph P6["Arthur"]
     direction LR
     I174["#174 Repository injection 🚧"]:::quality
-    I126["#126 Hard-coded UI values ⭐"]:::quality
-    I168["#168 Firebase emulator test"]:::quality
-    I174 ~~~ I126 ~~~ I168
+    I168["#168 Firebase emulator test ⭐"]:::quality
+    I126["#126 Hard-coded UI values"]:::quality
+    I174 ~~~ I168 ~~~ I126
   end
   subgraph P7["Not assigned yet"]
     direction LR
@@ -147,7 +147,7 @@ graph TB
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class I164,I172,I177,I169,I173,I186,I171,I126 small
   class I166,I30,I155,I167,I184,I175,I174,I182,I183 medium
-  class I178,I139,I80,I79,I165,I176,I168,I181 large
+  class I178,I139,I80,I79,I176,I165,I168,I181 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
