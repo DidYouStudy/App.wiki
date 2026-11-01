@@ -17,13 +17,13 @@ graph LR
     I30["#30 Add event pickers<br/>Tudor"]:::active
     I155["#155 Edit event screen<br/>Maria"]:::active
     I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
-    I186["#186 Event detail card design<br/>Tudor"]:::ready
+    I186["#186 Event detail card design<br/>Tudor"]:::active
   end
   subgraph GRP["Group sessions"]
     I175["#175 Firestore mapper and rules<br/>Loïs"]:::active
     I176["#176 Firestore repository<br/>Loïs"]:::blocked
-    I139["#139 Add and edit form<br/>Daniel"]:::ready
-    I166["#166 Wire group sessions<br/>Unassigned"]:::blocked
+    I139["#139 Add and edit form<br/>Daniel"]:::active
+    I166["#166 Wire group sessions<br/>Daniel"]:::blocked
     I165["#165 Host names and time<br/>Loïs"]:::ready
     I169["#169 Choose sensor feature<br/>Daniel, Tuesday stand-up"]:::ready
   end
@@ -32,7 +32,7 @@ graph LR
     I168["#168 Firebase emulator test<br/>Arthur"]:::blocked
   end
   subgraph LEG["Legacy cleanup"]
-    I167["#167 Back navigation bug<br/>Daniel"]:::active
+    I167["#167 Back navigation bug<br/>Maria"]:::active
     I126["#126 Hard-coded UI values<br/>Arthur"]:::ready
     I172["#172 Sonar and dead code<br/>Steven"]:::ready
     I164["#164 Shared validation<br/>Steven"]:::active
@@ -42,14 +42,15 @@ graph LR
     I177["#177 Product Backlog<br/>Daniel"]:::active
     I178["#178 Board, task graph and review groups<br/>Steven"]:::done
     I171["#171 Architecture diagram<br/>Maria"]:::ready
+    I184["#184 Wiki feature docs<br/>Maria"]:::ready
   end
+  I155 --> I79
   I80 --> I79
   I30 --> I79
-  I155 --> I79
   I186 --> I80
-  I175 --> I176
   I139 --> I166
   I174 --> I168
+  I175 --> I176
   I30 -.-> I139
   I167 -.-> I79
   I174 -.-> I176
@@ -71,64 +72,67 @@ This shows what is assigned **so far**, not final workload. The last row lists w
 
 **Effort is an estimate and might be inaccurate.** Everyone can update the effort (outline) of their own tasks on this page when they know better.
 
+**Markers:** ✅ done, 🚧 in development, ⭐ the next task to focus on for that person, after what is already in development (it may still be blocked).
+
 ```mermaid
 graph TB
   subgraph P0["Steven, SM"]
     direction LR
-    I178["#178 Board, task graph and review groups"]:::team
-    I164["#164 Shared validation"]:::backend
-    I172["#172 Sonar and dead code"]:::quality
+    I178["#178 Board, task graph and review groups ✅"]:::team
+    I164["#164 Shared validation 🚧"]:::backend
+    I172["#172 Sonar and dead code ⭐"]:::quality
     I178 ~~~ I164 ~~~ I172
   end
   subgraph P1["Daniel, PO"]
     direction LR
-    I177["#177 Product Backlog"]:::team
-    I169["#169 Choose sensor feature"]:::design
-    I167["#167 Back navigation bug"]:::quality
-    I139["#139 Group session form"]:::frontend
-    I177 ~~~ I169 ~~~ I167 ~~~ I139
+    I177["#177 Product Backlog 🚧"]:::team
+    I139["#139 Group session form 🚧"]:::frontend
+    I169["#169 Choose sensor feature ⭐"]:::design
+    I166["#166 Wire group sessions"]:::wiring
+    I177 ~~~ I139 ~~~ I169 ~~~ I166
   end
   subgraph P2["Yuhan"]
     direction LR
-    I80["#80 Calendar ViewModel and cards"]:::frontend
-    I173["#173 AGENTS.md"]:::team
+    I80["#80 Calendar ViewModel and cards 🚧"]:::frontend
+    I173["#173 AGENTS.md ⭐"]:::team
     I80 ~~~ I173
   end
   subgraph P3["Tudor"]
     direction LR
-    I30["#30 Add event pickers"]:::frontend
-    I186["#186 Event detail card design"]:::design
-    I79["#79 Wire calendar and forms"]:::wiring
+    I30["#30 Add event pickers 🚧"]:::frontend
+    I186["#186 Event detail card design 🚧"]:::design
+    I79["#79 Wire calendar and forms ⭐"]:::wiring
     I30 ~~~ I186 ~~~ I79
   end
   subgraph P4["Maria"]
     direction LR
-    I155["#155 Edit event screen"]:::frontend
+    I155["#155 Edit event screen 🚧"]:::frontend
+    I167["#167 Back navigation bug 🚧"]:::quality
+    I184["#184 Wiki feature docs ⭐"]:::team
     I171["#171 Architecture diagram"]:::design
-    I155 ~~~ I171
+    I155 ~~~ I167 ~~~ I184 ~~~ I171
   end
   subgraph P5["Loïs"]
     direction LR
-    I175["#175 Firestore mapper and rules"]:::backend
+    I175["#175 Firestore mapper and rules 🚧"]:::backend
+    I165["#165 Host names and time ⭐"]:::backend
     I176["#176 Firestore repository"]:::backend
-    I165["#165 Host names and time"]:::backend
-    I175 ~~~ I176 ~~~ I165
+    I175 ~~~ I165 ~~~ I176
   end
   subgraph P6["Arthur"]
     direction LR
-    I174["#174 Repository injection"]:::quality
+    I174["#174 Repository injection 🚧"]:::quality
+    I126["#126 Hard-coded UI values ⭐"]:::quality
     I168["#168 Firebase emulator test"]:::quality
-    I126["#126 Hard-coded UI values"]:::quality
-    I174 ~~~ I168 ~~~ I126
+    I174 ~~~ I126 ~~~ I168
   end
   subgraph P7["Not assigned yet"]
     direction LR
-    I166["#166 Wire group sessions"]:::wiring
     I181["#181 Second end-to-end test"]:::quality
     I182["#182 Figma for M2"]:::design
     I183["#183 UX review"]:::design
     N1["Sensor tasks: created after Tuesday"]:::later
-    I166 ~~~ I181 ~~~ I182 ~~~ I183 ~~~ N1
+    I181 ~~~ I182 ~~~ I183 ~~~ N1
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -141,9 +145,9 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I177,I164,I172,I173,I171,I126,I186 small
-  class I169,I167,I30,I155,I175,I174,I166,I182,I183 medium
-  class I178,I139,I80,I79,I176,I165,I168,I181 large
+  class I164,I172,I177,I169,I173,I186,I171,I126 small
+  class I166,I30,I155,I167,I184,I175,I174,I182,I183 medium
+  class I178,I139,I80,I79,I165,I176,I168,I181 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
@@ -183,3 +187,17 @@ graph LR
   classDef medium fill:#ffffff,stroke:#57606a,stroke-width:3px,color:#1f2328
   classDef large fill:#ffffff,stroke:#57606a,stroke-width:6px,color:#1f2328
 ```
+
+## Time reference
+
+A rough guide for estimating, not a rule. Estimates on the board have been too low, so use these as a starting point and correct them with your own experience.
+
+| Effort | Typical time | Estimate on the board |
+|---|---|---|
+| Low | 2 to 3 hours | 3 hours |
+| Medium | 4 to 6 hours | 5 hours |
+| High | 7 to 10 hours | 8 hours |
+
+**Where this comes from.** Few tasks have recorded actual time. Two examples: #156 was estimated at 1 hour and took 2.5 hours, and #178 (board cleanup, task graph and review groups) was estimated at 4 hours and took about 10. Time varies a lot between people for similar tasks.
+
+Please record the **Actual Time** on the board when you finish a task, so this table can be corrected with real numbers.
