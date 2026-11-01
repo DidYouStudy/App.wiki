@@ -32,8 +32,8 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Yuhan | 1 | - | - | - | - |
 | Tudor | 1 | - | - | - | - |
 | Maria | 1 | - | - | - | - |
-| Loïs | 2 | - | - | - | - |
-| Daniel | 2 | - | - | - | - |
+| Loïs | 2 | - | - | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - |
+| Daniel | 2 | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - | - | - |
 | Arthur | 2 | - | - | - | - |
 | Steven | 2 | [#185](https://github.com/DidYouStudy/App/pull/185) (draft) | - | - | - |
 
