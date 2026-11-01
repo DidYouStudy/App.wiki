@@ -11,18 +11,23 @@ Everyone can edit this page (including the Scrum Master). Update your own row wh
 The Scrum Master and Product Owner can regroup at the stand-up.
 
 ```mermaid
-graph LR
+graph TB
   subgraph G1["Group 1"]
+    direction LR
     Yuhan
     Tudor
     Maria
+    Yuhan ~~~ Tudor ~~~ Maria
   end
   subgraph G2["Group 2"]
+    direction LR
     Loïs
     Daniel
     Arthur
     Steven
+    Loïs ~~~ Daniel ~~~ Arthur ~~~ Steven
   end
+  G1 ~~~ G2
 ```
 
 ## Progress
