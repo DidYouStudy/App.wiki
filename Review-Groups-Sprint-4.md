@@ -37,6 +37,8 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Arthur | 2 | - | - | - | - |
 | Steven | 2 | [#185](https://github.com/DidYouStudy/App/pull/185) (draft) | - | - | - |
 
+Last updated: 2026-11-01. The Scrum Master keeps this table up to date.
+
 **What counts as significant:** the Sprint requirement is two significant PRs and two significant reviews per person.
 - A significant PR changes **more than 100 lines of code**.
 - For reviews, leave at least one substantive comment or a change request; only clicking Approve does not count.
