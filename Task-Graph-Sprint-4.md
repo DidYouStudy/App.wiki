@@ -17,6 +17,7 @@ graph LR
     I30["#30 Add event pickers<br/>Tudor"]:::active
     I155["#155 Edit event screen<br/>Maria"]:::active
     I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
+    I186["#186 Event detail card design<br/>Tudor"]:::ready
   end
   subgraph GRP["Group sessions"]
     I175["#175 Firestore mapper and rules<br/>Loïs"]:::active
@@ -46,6 +47,7 @@ graph LR
   I80 --> I79
   I30 --> I79
   I155 --> I79
+  I186 --> I80
   I175 --> I176
   I139 --> I166
   I174 --> I168
@@ -95,8 +97,9 @@ graph TB
   subgraph P3["Tudor"]
     direction LR
     I30["#30 Add event pickers"]:::frontend
+    I186["#186 Event detail card design"]:::design
     I79["#79 Wire calendar and forms"]:::wiring
-    I30 ~~~ I79
+    I30 ~~~ I186 ~~~ I79
   end
   subgraph P4["Maria"]
     direction LR
@@ -138,7 +141,7 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I177,I164,I172,I179,I173,I171,I126 small
+  class I177,I164,I172,I179,I173,I171,I126,I186 small
   class I169,I167,I30,I155,I175,I174,I166,I182,I183 medium
   class I178,I139,I80,I79,I176,I165,I168,I181 large
 ```
