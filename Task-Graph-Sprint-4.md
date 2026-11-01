@@ -146,8 +146,8 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class I164,I172,I177,I169,I173,I186,I171,I126 small
-  class I166,I30,I155,I167,I184,I175,I174,I182,I183 medium
-  class I178,I139,I80,I79,I176,I165,I168,I181 large
+  class I166,I30,I155,I167,I184,I175,I165,I174,I182,I183 medium
+  class I178,I139,I80,I79,I176,I168,I181 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
