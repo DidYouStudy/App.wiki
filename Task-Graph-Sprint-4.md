@@ -128,14 +128,10 @@ graph TB
   subgraph P7["Not assigned yet"]
     direction LR
     I181["#181 Second end-to-end test"]:::quality
-    I182["#182 Figma for M2"]:::design
     I183["#183 UX review"]:::design
     I189["#189 Dashboard add button options"]:::frontend
-    I184["#184 Wiki feature docs"]:::team
-    I180["#180 Extract a common model core"]:::quality
-    I187["#187 Sign-in screen flashing"]:::quality
     N1["Sensor tasks: created after Tuesday"]:::later
-    I181 ~~~ I182 ~~~ I183 ~~~ I189 ~~~ I184 ~~~ I180 ~~~ I187 ~~~ N1
+    I181 ~~~ I183 ~~~ I189 ~~~ N1
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -149,7 +145,7 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class I164,I172,I177,I169,I173,I186,I171,I126 small
-  class I166,I30,I155,I167,I184,I175,I165,I174,I182,I183,I189,I180,I187 medium
+  class I166,I30,I155,I167,I175,I165,I174,I183,I189 medium
   class I178,I139,I80,I79,I176,I168,I181 large
 ```
 
