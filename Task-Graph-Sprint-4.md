@@ -15,9 +15,9 @@ graph LR
   subgraph CAL["Calendar: create and view events"]
     I80["#80 Calendar ViewModel and cards<br/>Yuhan"]:::active
     I30["#30 Add event pickers<br/>Tudor"]:::active
-    I155["#155 Edit event screen<br/>Maria"]:::active
+    I155["#155 Edit event screen<br/>Maria"]:::blocked
     I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
-    I186["#186 Event detail card design<br/>Tudor"]:::active
+    I186["#186 Event detail card design<br/>Tudor"]:::done
   end
   subgraph GRP["Group sessions"]
     I175["#175 Firestore mapper and rules<br/>Loïs"]:::active
@@ -33,7 +33,7 @@ graph LR
   end
   subgraph LEG["Legacy cleanup"]
     I167["#167 Back navigation bug<br/>Maria"]:::active
-    I126["#126 Hard-coded UI values<br/>Arthur"]:::ready
+    I126["#126 Hard-coded UI values<br/>Arthur"]:::active
     I172["#172 Sonar and dead code<br/>Steven"]:::ready
     I164["#164 Shared validation<br/>Steven"]:::active
     I173["#173 AGENTS.md<br/>Yuhan"]:::ready
@@ -41,9 +41,9 @@ graph LR
   subgraph ORG["Non-code"]
     I177["#177 Product Backlog<br/>Daniel"]:::active
     I178["#178 Board, task graph and review groups<br/>Steven"]:::done
-    I171["#171 Architecture diagram<br/>Maria"]:::ready
-    I184["#184 Wiki feature docs<br/>Maria"]:::ready
+    I171["#171 Architecture diagram<br/>Maria"]:::active
   end
+  I30 --> I155
   I155 --> I79
   I80 --> I79
   I30 --> I79
@@ -99,18 +99,17 @@ graph TB
   end
   subgraph P3["Tudor"]
     direction LR
+    I186["#186 Event detail card design ✅"]:::design
     I30["#30 Add event pickers 🚧"]:::frontend
-    I186["#186 Event detail card design 🚧"]:::design
     I79["#79 Wire calendar and forms ⭐"]:::wiring
-    I30 ~~~ I186 ~~~ I79
+    I186 ~~~ I30 ~~~ I79
   end
   subgraph P4["Maria"]
     direction LR
-    I155["#155 Edit event screen 🚧"]:::frontend
+    I171["#171 Architecture diagram 🚧"]:::design
     I167["#167 Back navigation bug 🚧"]:::quality
-    I184["#184 Wiki feature docs ⭐"]:::team
-    I171["#171 Architecture diagram"]:::design
-    I155 ~~~ I167 ~~~ I184 ~~~ I171
+    I155["#155 Edit event screen ⭐"]:::frontend
+    I171 ~~~ I167 ~~~ I155
   end
   subgraph P5["Loïs"]
     direction LR
@@ -122,9 +121,9 @@ graph TB
   subgraph P6["Arthur"]
     direction LR
     I174["#174 Repository injection 🚧"]:::quality
+    I126["#126 Hard-coded UI values 🚧"]:::quality
     I168["#168 Firebase emulator test ⭐"]:::quality
-    I126["#126 Hard-coded UI values"]:::quality
-    I174 ~~~ I168 ~~~ I126
+    I174 ~~~ I126 ~~~ I168
   end
   subgraph P7["Not assigned yet"]
     direction LR
@@ -132,8 +131,11 @@ graph TB
     I182["#182 Figma for M2"]:::design
     I183["#183 UX review"]:::design
     I189["#189 Dashboard add button options"]:::frontend
+    I184["#184 Wiki feature docs"]:::team
+    I180["#180 Extract a common model core"]:::quality
+    I187["#187 Sign-in screen flashing"]:::quality
     N1["Sensor tasks: created after Tuesday"]:::later
-    I181 ~~~ I182 ~~~ I183 ~~~ I189 ~~~ N1
+    I181 ~~~ I182 ~~~ I183 ~~~ I189 ~~~ I184 ~~~ I180 ~~~ I187 ~~~ N1
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -147,7 +149,7 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class I164,I172,I177,I169,I173,I186,I171,I126 small
-  class I166,I30,I155,I167,I184,I175,I165,I174,I182,I183,I189 medium
+  class I166,I30,I155,I167,I184,I175,I165,I174,I182,I183,I189,I180,I187 medium
   class I178,I139,I80,I79,I176,I168,I181 large
 ```
 
