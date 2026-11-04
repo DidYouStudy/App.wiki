@@ -89,3 +89,8 @@ graph TD
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
   classDef done fill:#d0f0d6,stroke:#2da44e,color:#0f3d1e
 ```
+
+Parallel Execution Tracks
+Track 1 (Infrastructure & GPS): FusedLocationProvider Implementation and Campus CSV/JSON Local Repository can be implemented simultaneously without blocking the UI.
+Track 2 (UI & Permissions): GPS Runtime Permission Handling can be scaffolded in parallel with repository development.
+Track 3 (Pure Logic & Unit Tests): Pure Kotlin Distance Calculator and its unit tests have zero dependencies on Android or Firebase and can be developed and validated immediately.
