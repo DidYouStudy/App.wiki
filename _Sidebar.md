@@ -16,3 +16,4 @@
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
+- [M2 GPS features & implementation breakdown](M2-GPS-features-&-implementation-breakdown)
