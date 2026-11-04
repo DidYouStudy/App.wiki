@@ -39,7 +39,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Yuhan | 1 | [#190](https://github.com/DidYouStudy/App/pull/190) | - | - | - |
 | Tudor | 1 | [#188](https://github.com/DidYouStudy/App/pull/188) | - | - | - |
 | Maria | 1 | - | - | - | - |
-| Loïs | 2 | [#191](https://github.com/DidYouStudy/App/pull/191) (draft) | - | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - |
+| Loïs | 2 | [#191](https://github.com/DidYouStudy/App/pull/191) ✅ | - | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - |
 | Daniel | 2 | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - | - | - |
 | Arthur | 2 | [#192](https://github.com/DidYouStudy/App/pull/192) (draft) | - | - | - |
 | Steven | 2 | [#185](https://github.com/DidYouStudy/App/pull/185) | - | - | - |
