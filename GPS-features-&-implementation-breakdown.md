@@ -21,7 +21,6 @@ Location click handler to open the location pin (launching an external Maps geo:
 Testing:
 Unit tests with FakeLocationProvider and FakeCampusLocationRepository checking distance filtering and edge cases (GPS disabled, permissions denied).
 
-Here is the reorganized **vertical (`graph TD`)** task dependency diagram. The vertical orientation gives each module subgraph more horizontal breathing room so that the labels and task blocks are clear and easily readable:
 
 ```mermaid
 graph TD
