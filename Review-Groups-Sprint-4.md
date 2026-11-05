@@ -36,10 +36,10 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
-| Yuhan | 1 | [#190](https://github.com/DidYouStudy/App/pull/190) ✅ | [#205](https://github.com/DidYouStudy/App/pull/205) ✅ (expected) | [#206](https://github.com/DidYouStudy/App/pull/206) ✅ | [#208](https://github.com/DidYouStudy/App/pull/208) ✅ |
+| Yuhan | 1 | [#190](https://github.com/DidYouStudy/App/pull/190) ✅ | [#205](https://github.com/DidYouStudy/App/pull/205) ✅ (expected tonight) | [#206](https://github.com/DidYouStudy/App/pull/206) ✅ | [#208](https://github.com/DidYouStudy/App/pull/208) ✅ |
 | Tudor | 1 | [#188](https://github.com/DidYouStudy/App/pull/188) ✅ | [#206](https://github.com/DidYouStudy/App/pull/206) ✅ | [#190](https://github.com/DidYouStudy/App/pull/190) ✅ | [#195](https://github.com/DidYouStudy/App/pull/195) ✅ |
 | Maria | 1 | [#204](https://github.com/DidYouStudy/App/pull/204) ✅ | [#208](https://github.com/DidYouStudy/App/pull/208) ✅ | [#188](https://github.com/DidYouStudy/App/pull/188) ✅ | [#200](https://github.com/DidYouStudy/App/pull/200) ✅ |
-| Loïs | 2 | [#191](https://github.com/DidYouStudy/App/pull/191) ✅ | [#193](https://github.com/DidYouStudy/App/pull/193) ✅ | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | [#205](https://github.com/DidYouStudy/App/pull/205) ✅ (expected) |
+| Loïs | 2 | [#191](https://github.com/DidYouStudy/App/pull/191) ✅ | [#193](https://github.com/DidYouStudy/App/pull/193) ✅ | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | [#205](https://github.com/DidYouStudy/App/pull/205) ✅ (expected tonight) |
 | Daniel | 2 | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | [#200](https://github.com/DidYouStudy/App/pull/200) ✅ | [#204](https://github.com/DidYouStudy/App/pull/204) ✅ | [#197](https://github.com/DidYouStudy/App/pull/197) ✅ |
 | Arthur | 2 | [#192](https://github.com/DidYouStudy/App/pull/192) ✅ | [#210](https://github.com/DidYouStudy/App/pull/210) ✅ | [#203](https://github.com/DidYouStudy/App/pull/203) ✅ | [#193](https://github.com/DidYouStudy/App/pull/193) ✅ |
 | Steven | 2 | [#195](https://github.com/DidYouStudy/App/pull/195) ✅ | [#197](https://github.com/DidYouStudy/App/pull/197) ✅ | [#191](https://github.com/DidYouStudy/App/pull/191) ✅ | [#192](https://github.com/DidYouStudy/App/pull/192) ✅ |
