@@ -10,6 +10,7 @@ We will also capture things like code review processes, communication protocols,
 - [Task dependency graph](https://github.com/DidYouStudy/App/wiki/Task-Dependency-Graph)
 - [Scrum Master guide](https://github.com/DidYouStudy/App/wiki/Scrum-Master)
 - [Scrum Master agent skill](https://github.com/DidYouStudy/App/wiki/Scrum-Master-Agent-Skill)
+- [Product Owner guide (draft)](https://github.com/DidYouStudy/App/wiki/Product-Owner)
 - [Review groups: Sprint 4](https://github.com/DidYouStudy/App/wiki/Review-Groups-Sprint-4)
 
 ## Links:

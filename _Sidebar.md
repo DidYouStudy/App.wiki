@@ -18,6 +18,7 @@
 - [Task dependency graph](Task-Dependency-Graph)
 - [Scrum Master guide](Scrum-Master)
 - [Scrum Master agent skill](Scrum-Master-Agent-Skill)
+- [Product Owner guide (draft)](Product-Owner)
 - [M2 GPS features & implementation breakdown](M2-GPS-features-&-implementation-breakdown)
 
 **Coding guidelines**

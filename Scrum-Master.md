@@ -14,7 +14,7 @@ The SM makes sure the team's work is arranged well: tasks are assigned, ordered 
 
 | The SM does | The SM does not |
 |---|---|
-| Proposes rough tasks, assigns them and rebalances the load | Decide what to build or how a feature works (the Product Owner decides) |
+| Proposes rough tasks, assigns them and rebalances the load | Decide what to build or how a feature works (the [Product Owner](Product-Owner) decides) |
 | Keeps the Scrum Board, task graph and review groups up to date | Open PRs for others or follow every PR (authors add their own PR boxes) |
 | Spots blocked or unassigned work and coordinates the people involved | Compare people by hours or call a distribution "fair" |
 | Discusses flags and suggestions from teammates, updates the tasks and informs everyone when needed | Reassign or edit someone's task without telling them |
