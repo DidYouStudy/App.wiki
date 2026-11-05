@@ -41,6 +41,25 @@ Effort combines time, complexity and uncertainty, and the highest of the three s
 
 When a task gets an owner, move it from the "Not assigned yet" row to that person's row.
 
+## Calibrating effort with actual time
+
+Actual Time, recorded on the board when a task is done, is used to make estimates better over time and to help the Scrum Master distribute tasks and plan the Sprint. It is **not** used to compare people, and no hours are shown per person.
+
+- **Who:** each person records the Actual Time of their own tasks. For an issue with several PRs, note roughly how long each PR took.
+- **When:** when a task or PR is done, check whether its effort level still fits. At the end of each Sprint, the Scrum Master updates the table below.
+- **How:** group by task type. Once a type has about five tasks, compare the typical estimate with the typical actual (use the median) and correct the effort reference on the Sprint page if it is off. With fewer tasks, only list them.
+
+| Task type | Tasks with actual time | Estimated, then actual | Reading |
+|---|---|---|---|
+| Frontend | 2 | #30: 5h, 4h. #156: 1h, 2.5h | Too few to conclude |
+| Backend | 0 | | |
+| Wiring | 0 | | |
+| Design and discussion | 1 | #169: 3h, 3h | Too few to conclude |
+| Cleanup, refactor, bug fix, testing | 0 | | |
+| Scrum Master, Product Owner, team work | 1 | #178: 4h, 10h | Too few to conclude |
+
+Last updated: 2026-11-05.
+
 ## Start a new Sprint
 
 1. Copy the previous Sprint's page into a new page named `Task-Graph-Sprint-N`.
