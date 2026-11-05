@@ -37,6 +37,7 @@ Teammates are expected to flag any problem (a blocked task, an uneven load, a wr
 4. Prepare one or two points for the stand-up (a blocker, an unassigned task, a proposed move).
 
 **During the Sprint**
+- Whenever a Sprint task is added or edited, update the task graph (and the review table if a PR is involved) in the same go.
 - Answer flags and suggestions from teammates, and inform the team of changes that concern everyone.
 - Re-rate effort when a task or PR is done, and ask for its Actual Time.
 

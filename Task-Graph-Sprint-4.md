@@ -45,6 +45,7 @@ graph LR
     I177["#177 Product Backlog<br/>Daniel"]:::active
     I178["#178 Board, task graph and review groups<br/>Steven"]:::done
     I171["#171 Architecture diagram<br/>Maria"]:::active
+    I207["#207 Scrum Master guide and process wiki<br/>Steven"]:::done
   end
   I30 --> I155
   I155 --> I79
@@ -86,10 +87,11 @@ graph TB
   subgraph P0["Steven, SM"]
     direction LR
     I178["#178 Board, task graph and review groups ✅"]:::team
+    I207["#207 Scrum Master guide and process wiki ✅"]:::team
     PR195["#195 Rename to PersonalEvent (for #180) ✅"]:::quality
     PR197["#197 Shared EventDetails (for #180) 🚧"]:::quality
     I172["#172 Sonar and dead code (planned) ⭐"]:::quality
-    I178 ~~~ PR195 ~~~ PR197 ~~~ I172
+    I178 ~~~ I207 ~~~ PR195 ~~~ PR197 ~~~ I172
   end
   subgraph P1["Daniel, PO"]
     direction LR
@@ -157,7 +159,7 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I172,I177,I169,I173,I186,I171,PR195,PR157,PR204 small
+  class I172,I177,I169,I173,I186,I171,I207,PR195,PR157,PR204 small
   class I166,I155,I165,I174,I183,I189,I182,PR200,PR203,PR192,PR205,PR206,PR188 medium
   class I178,I139,I168,I181,PR197,PR190,PR191,PR193 large
 ```

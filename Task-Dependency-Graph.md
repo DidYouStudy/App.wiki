@@ -58,7 +58,7 @@ Actual Time, recorded on the board when a task is done, is used to make estimate
 | Wiring | 0 | | |
 | Design and discussion | 1 | #169: 3h, 3h | Too few to conclude |
 | Cleanup, refactor, bug fix, testing | 0 | | |
-| Scrum Master, Product Owner, team work | 1 | #178: 4h, 10h | Too few to conclude |
+| Scrum Master, Product Owner, team work | 2 | #178: 4h, 10h. #207: 5h, 2h | Too few to conclude, and the two went in opposite directions |
 
 Last updated: 2026-11-05.
 
