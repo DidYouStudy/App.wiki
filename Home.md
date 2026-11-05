@@ -8,6 +8,8 @@ We will also capture things like code review processes, communication protocols,
 - [Code review process](https://github.com/DidYouStudy/App/wiki/Code-review-process)
 - [Communication protocol for handling complex merges of potential conflicts](https://github.com/DidYouStudy/App/wiki/Communication-protocol-for-handling-complex-merges-or-potential-conflicts)
 - [Task dependency graph](https://github.com/DidYouStudy/App/wiki/Task-Dependency-Graph)
+- [Scrum Master guide](https://github.com/DidYouStudy/App/wiki/Scrum-Master)
+- [Scrum Master agent skill](https://github.com/DidYouStudy/App/wiki/Scrum-Master-Agent-Skill)
 - [Review groups: Sprint 4](https://github.com/DidYouStudy/App/wiki/Review-Groups-Sprint-4)
 
 ## Links:

@@ -2,6 +2,8 @@
 
 Two pictures of the current Sprint: one showing dependencies by subject, and one showing each person's tasks in a row, coloured by type. There is one page per Sprint, kept up to date as the Sprint moves.
 
+The Scrum Master role and its tools are described in the [Scrum Master guide](Scrum-Master).
+
 ## Sprints
 
 - Sprint 4 (current): [Task graph](Task-Graph-Sprint-4), [Review groups](Review-Groups-Sprint-4)
