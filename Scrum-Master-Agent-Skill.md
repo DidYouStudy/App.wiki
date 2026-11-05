@@ -4,7 +4,24 @@
 
 This page is the full text of the instructions given to the AI agent that helps the Scrum Master (the skill file `.claude/skills/scrum-master/SKILL.md`). It is also a detailed handbook for the role. For a shorter overview, see the [Scrum Master guide](Scrum-Master).
 
-To use it with Claude Code, copy the text below into `.claude/skills/scrum-master/SKILL.md` (with the front matter `name: scrum-master` and a short description), then ask for example: "check the current dev state and propose a task graph update".
+## Install
+
+**For a person:** copy the text from "The role rotates, so this file is also the handover" to the end of this page into a file `.claude/skills/scrum-master/SKILL.md` in your clone of the repository, starting with the front matter below. Then start a Claude Code session and ask, for example, "check the current dev state and propose a task graph update", or just say hi to get the menu. Do not commit the file unless the team decides to.
+
+**Instructions for an AI agent:** if the user asks you to install the Scrum Master skill:
+1. Get this page's source, for example by cloning the wiki into a scratch folder (`git clone https://github.com/DidYouStudy/App.wiki.git`) and reading `Scrum-Master-Agent-Skill.md`. Do not clone it into the app repository.
+2. Create `.claude/skills/scrum-master/SKILL.md` in the user's app repository. Its content is the front matter below, followed by the heading `# Scrum Master` and then the text from "The role rotates, so this file is also the handover" to the end of the page. Do not include the experimental note or this install section.
+3. Show the user the file's first lines and ask before writing it. Do not stage or commit it; `.claude/` may be untracked on purpose.
+4. Check that the skill appears in the list of available skills (you may need to start a new session), then tell the user to say hi to the Scrum Master to get the menu.
+
+Front matter to put at the top of the file:
+
+```
+---
+name: scrum-master
+description: Helps the DidYouStudy Scrum Master with three jobs on the Scrum Board and wiki: distributing and rebalancing tasks, keeping the Sprint task graph up to date, and maintaining the review groups and PR/review progress table. Use when the user is the Scrum Master and asks about task assignments, estimates, the task graph or the review groups.
+---
+```
 
 *Snapshot of 2026-11-05. If this page and the skill file differ, update the page.*
 
