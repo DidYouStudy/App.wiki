@@ -19,6 +19,7 @@ graph LR
     I79["#79 Wire calendar, dashboard and forms<br/>Tudor"]:::done
     I189["#189 Dashboard add button options<br/>Tudor"]:::done
     I186["#186 Event detail card design<br/>Tudor"]:::done
+    I156["#156 Modularize add button<br/>Daniel"]:::done
   end
   subgraph GRP["Group sessions"]
     I175["#175 Firestore mapper and rules<br/>Loïs"]:::done
