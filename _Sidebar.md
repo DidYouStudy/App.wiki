@@ -17,3 +17,6 @@
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
 - [M2 GPS features & implementation breakdown](M2-GPS-features-&-implementation-breakdown)
+
+**Coding guidelines**
+- [Adding ressources to the UI](Adding-strings-and-numbers-to-the-UI)
