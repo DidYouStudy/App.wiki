@@ -13,36 +13,36 @@ Assignees are flexible and can change during the Sprint.
 ```mermaid
 graph LR
   subgraph CAL["Calendar and Dashboard: create and view events"]
-    I80["#80 Calendar ViewModel and cards<br/>Yuhan"]:::active
+    I80["#80 Calendar ViewModel and cards<br/>Yuhan"]:::done
     I30["#30 Add event pickers<br/>Tudor"]:::done
-    I155["#155 Edit event screen<br/>Maria"]:::active
-    I79["#79 Wire calendar, dashboard and forms<br/>Tudor"]:::active
-    I189["#189 Dashboard add button options<br/>Tudor"]:::ready
+    I155["#155 Edit event screen<br/>Maria"]:::done
+    I79["#79 Wire calendar, dashboard and forms<br/>Tudor"]:::done
+    I189["#189 Dashboard add button options<br/>Tudor"]:::done
     I186["#186 Event detail card design<br/>Tudor"]:::done
   end
   subgraph GRP["Group sessions"]
     I175["#175 Firestore mapper and rules<br/>Loïs"]:::done
-    I176["#176 Firestore repository<br/>Loïs"]:::active
+    I176["#176 Firestore repository<br/>Loïs"]:::done
     I199["#199 Shared form components<br/>Daniel"]:::done
-    I202["#202 Group session form ViewModel<br/>Daniel"]:::active
+    I202["#202 Group session form ViewModel<br/>Daniel"]:::done
     I139["#139 Add and edit form<br/>Daniel"]:::active
     I166["#166 Wire group sessions<br/>Daniel"]:::blocked
     I165["#165 Host names and time<br/>Loïs"]:::ready
     I169["#169 Choose sensor feature<br/>Daniel"]:::done
   end
   subgraph TST["Tests"]
-    I174["#174 Repository injection<br/>Arthur"]:::active
-    I168["#168 Firebase emulator test<br/>Arthur"]:::blocked
+    I174["#174 Repository injection<br/>Arthur"]:::done
+    I168["#168 Firebase emulator test<br/>Arthur"]:::ready
   end
   subgraph LEG["Legacy cleanup"]
     I167["#167 Back navigation bug<br/>Maria"]:::done
-    I126["#126 Hard-coded UI values<br/>Arthur"]:::active
+    I126["#126 Hard-coded UI values<br/>Arthur"]:::done
     I172["#172 Sonar and dead code<br/>Steven"]:::ready
-    I180["#180 Common model core<br/>Steven"]:::active
+    I180["#180 Common model core<br/>Steven"]:::done
     I173["#173 AGENTS.md<br/>Yuhan"]:::ready
   end
   subgraph ORG["Non-code"]
-    I177["#177 Product Backlog<br/>Daniel"]:::active
+    I177["#177 Product Backlog<br/>Daniel"]:::done
     I178["#178 Board, task graph and review groups<br/>Steven"]:::done
     I171["#171 Architecture diagram<br/>Maria"]:::active
     I207["#207 Scrum Master guide and process wiki<br/>Steven"]:::done
@@ -89,7 +89,7 @@ graph TB
     I178["#178 Board, task graph and review groups ✅"]:::team
     I207["#207 Scrum Master guide and process wiki ✅"]:::team
     PR195["#195 Rename to PersonalEvent (for #180) ✅"]:::quality
-    PR197["#197 Shared EventDetails (for #180) 🚧"]:::quality
+    PR197["#197 Shared EventDetails (for #180) ✅"]:::quality
     I172["#172 Sonar and dead code (planned) ⭐"]:::quality
     I178 ~~~ I207 ~~~ PR195 ~~~ PR197 ~~~ I172
   end
@@ -98,8 +98,8 @@ graph TB
     I169["#169 Choose sensor feature ✅"]:::design
     PR157["#157 Shared add button (for #156) ✅"]:::frontend
     PR200["#200 Shared form components (for #199) ✅"]:::quality
-    I177["#177 Product Backlog 🚧"]:::team
-    PR203["#203 Group session ViewModel (for #202) 🚧"]:::backend
+    I177["#177 Product Backlog ✅"]:::team
+    PR203["#203 Group session ViewModel (for #202) ✅"]:::backend
     I139["#139 Group session form (planned) 🚧"]:::frontend
     I166["#166 Wire group sessions (planned) ⭐"]:::wiring
     I169 ~~~ PR157 ~~~ PR200 ~~~ I177 ~~~ PR203 ~~~ I139 ~~~ I166
@@ -107,7 +107,7 @@ graph TB
   subgraph P2["Yuhan"]
     direction LR
     PR190["#190 Calendar ViewModel (for #80) ✅"]:::frontend
-    PR205["#205 Calendar event cards (for #80) 🚧"]:::frontend
+    PR205["#205 Calendar event cards (for #80) ✅"]:::frontend
     I173["#173 AGENTS.md (planned) ⭐"]:::team
     PR190 ~~~ PR205 ~~~ I173
   end
@@ -115,37 +115,36 @@ graph TB
     direction LR
     I186["#186 Event detail card design ✅"]:::design
     PR188["#188 Add event screen (for #30) ✅"]:::frontend
-    PR206["#206 Wire calendar and dashboard (for #79) 🚧"]:::wiring
-    I189["#189 Dashboard add button options (planned) ⭐"]:::frontend
-    I186 ~~~ PR188 ~~~ PR206 ~~~ I189
+    PR206["#206 Wire calendar and dashboard (for #79 and #189) ✅"]:::wiring
+    I186 ~~~ PR188 ~~~ PR206
   end
   subgraph P4["Maria"]
     direction LR
     PR204["#204 Back navigation fix (for #167) ✅"]:::quality
+    PR208["#208 Edit event screen (for #155) ✅"]:::frontend
     I171["#171 Architecture diagram 🚧"]:::design
-    I155["#155 Edit event screen (planned) 🚧"]:::frontend
-    PR204 ~~~ I171 ~~~ I155
+    PR204 ~~~ PR208 ~~~ I171
   end
   subgraph P5["Loïs"]
     direction LR
     PR191["#191 Group session rules (for #175) ✅"]:::backend
-    PR193["#193 Group session repository (for #176) 🚧"]:::backend
+    PR193["#193 Group session repository (for #176) ✅"]:::backend
     I165["#165 Host names and time (planned) ⭐"]:::backend
     PR191 ~~~ PR193 ~~~ I165
   end
   subgraph P6["Arthur"]
     direction LR
-    PR192["#192 UI values to resources (for #126) 🚧"]:::quality
-    I174["#174 Repository injection (planned) 🚧"]:::quality
+    PR192["#192 UI values to resources (for #126) ✅"]:::quality
+    PR210["#210 Repository injection (for #174) ✅"]:::quality
     I168["#168 Firebase emulator test (planned) ⭐"]:::quality
-    PR192 ~~~ I174 ~~~ I168
+    PR192 ~~~ PR210 ~~~ I168
   end
   subgraph P7["Not assigned yet"]
     direction LR
     I181["#181 Second end-to-end test"]:::quality
     I183["#183 UX review"]:::design
     I182["#182 Figma for M2"]:::design
-    N1["Location tasks: to be created after #169"]:::later
+    N1["Location tasks #213, #216, #217: next Sprint"]:::later
     I181 ~~~ I183 ~~~ I182 ~~~ N1
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
@@ -160,7 +159,7 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class I172,I177,I169,I173,I186,I171,I207,PR195,PR157,PR204 small
-  class I166,I155,I165,I174,I183,I189,I182,PR200,PR203,PR192,PR205,PR206,PR188 medium
+  class I166,I165,I183,I182,PR200,PR203,PR192,PR205,PR206,PR188,PR208,PR210 medium
   class I178,I139,I168,I181,PR197,PR190,PR191,PR193 large
 ```
 
