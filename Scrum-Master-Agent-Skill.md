@@ -8,28 +8,7 @@ This page is the full text of the instructions given to the AI agent that helps 
 
 ## Install
 
-**For a person:** copy the text from "The role rotates, so this file is also the handover" to the end of this page into a file `.claude/skills/scrum-master/SKILL.md` in your clone of the repository, starting with the front matter below. Then start a Claude Code session and ask, for example, "check the current dev state and propose a task graph update", or just say hi to get the menu. Do not commit the file unless the team decides to.
-
-**Instructions for an AI agent:** if the user asks you to install the Scrum Master skill:
-1. Get this page's source, for example by cloning the wiki into a scratch folder (`git clone https://github.com/DidYouStudy/App.wiki.git`) and reading `Scrum-Master-Agent-Skill.md`. Do not clone it into the app repository.
-2. Create `.claude/skills/scrum-master/SKILL.md` in the user's app repository. Its content is the front matter below, followed by the heading `# Scrum Master` and then the text from "The role rotates, so this file is also the handover" to the end of the page. Do not include the experimental note or this install section.
-3. Show the user the file's first lines and ask before writing it. Do not stage or commit it; `.claude/` may be untracked on purpose.
-4. Check that the skill appears in the list of available skills (you may need to start a new session), then tell the user to say hi to the Scrum Master to get the menu.
-
-Front matter to put at the top of the file:
-
-```
----
-name: scrum-master
-description: Helps the DidYouStudy Scrum Master with three jobs on the Scrum Board and wiki: distributing and rebalancing tasks, keeping the Sprint task graph up to date, and maintaining the review groups and PR/review progress table. Use when the user is the Scrum Master and asks about task assignments, estimates, the task graph or the review groups.
----
-```
-
-*Snapshot of 2026-11-05. If this page and the skill file differ, update the page.*
-
----
-
-The role rotates, so this file is also the handover. Team-wide rules (commits, branches, AI credit, review process) are in AGENTS.md and the wiki, not here.
+**For a person:** copy the text from "The role rotates, so this file is also the handover. Team-wide rules (commits, branches, AI credit, review process) are in AGENTS.md and the wiki, not here.
 
 ## Start of a conversation
 
@@ -83,7 +62,7 @@ Update `Task-Graph-Sprint-N` before each stand-up. Keep the page's text and repl
 
 1. **Collect.** Sprint tasks from the board, plus planned tasks with no owner. Tell the user about assigned tasks outside the Sprint, but leave them out of the graphs.
 2. **State of a task.** Closed or Done is `done` (green) with ✅. In Development is `active` (orange) with 🚧, even if it has an open blocker. Not started with an open blocker is `blocked` (red). Otherwise `ready` (yellow).
-3. **By subject.** One box per task: `#N Short title<br/>FirstName`, in subgraphs by subject. The only arrows are solid blocked-by links from GitHub. There are no dashed "should coordinate" links (they were dropped as not useful): coordination goes in the issue text. No emoji markers here.
+3. **By subject.** One box per task: `#N Short title<br/>FirstName`, in subgraphs by subject. A solid arrow is a blocked-by link. A dashed arrow is a "should coordinate" link: GitHub does not hold these, so keep the ones already on the page. They also give the graph its map-like grouping, so do not remove them (removing them once made the groups stack vertically). No emoji markers here.
 4. **By person.** One row per person, no arrows. One box per **significant PR** (more than 100 lines of code changed, the same rule as the review table) for code work, and one box per **issue** for non-code work or code with no PR yet. A PR box reads `#PR Short title (for #issue)`, with ✅ when merged and 🚧 when open. An issue with no PR yet reads `#N Short title (planned)`, with the same outline classes (no new style without asking). Small PRs (for example under 100 lines, or trivial fixes) get no box. A closed-as-not-planned or superseded issue or PR is left out (say so to the user). This way one issue with two large PRs shows as two large boxes, so the row reflects the real work. Authors add their own PR boxes when they open a PR; the Scrum Master only proposes the tasks and keeps the rows in line with the review table. Colour is the Task Type of the PR's issue: frontend blue, backend purple, wiring pink, design yellow (including discussions, architecture, Figma), quality green (config, cleanup, refactor, bug fix, testing), team grey (Scrum Master, Product Owner, other team work). Outline is the effort (see "Judging effort" below). Unassigned planned tasks go in the "Not assigned yet" row.
 5. **Order.** Within a row, the suggested working order: done, in development, what the next tasks depend on, then the rest. The invisible `~~~` line sets it, and the `~~~` line between rows holds the rows in place.
 6. **⭐ marker.** One per person: the logical next task once their in-development work is finished, even if it is blocked today. Markers (✅ 🚧 ⭐) appear on the by-person graph only. Keep the "Markers" legend and the note "Effort is an estimate and might be inaccurate. Everyone can update the effort of their own tasks".
@@ -98,7 +77,7 @@ Mermaid places boxes automatically from the order of nodes and edges, so the sha
 
 1. **Never remove or reorder during a Sprint.** Finished tasks stay as green boxes. Only the class changes (`:::done`, `:::active`, ...), never the box's position in the file.
 2. **Fixed declaration order.** Subgraphs always appear in the same order, and a new task goes at the end of the closest existing subgraph.
-3. **Edges at the bottom, in a fixed order,** with new ones appended at the end. Draw only real blocked-by links, and avoid extra links between the same two groups, since each one pulls the groups together.
+3. **Edges at the bottom, in a fixed order,** with new ones appended at the end. Keep the existing dashed links, since they hold the groups together; add a new one only for real coordination.
 4. **No new subgraph mid-Sprint.** Create or split groups only when starting a new Sprint.
 5. **New Sprint: copy the previous page and remove the tasks that are already done** (and any link that only touched them), keeping everything else in the same order. Add the new Sprint's tasks at the end of their subgraphs.
 6. **Pin if it drifts.** An invisible `~~~` link between subgraphs can hold their relative position, but check the render first because it can also stretch the picture.
@@ -148,7 +127,7 @@ Page `Review-Groups-Sprint-N`: a Mermaid picture of the groups (members in a hor
 
 ## Open suggestions (not rules yet)
 
-- **Script the graphs.** Today they are rebuilt by hand each time. A script in `scripts/` that reads the board and prints both Mermaid blocks would be repeatable.
+- **Script the graphs.** Today they are rebuilt by hand each time. A script in `scripts/` that reads the board and prints both Mermaid blocks would be repeatable. The dashed coordination links would need a small config file.
 - **Handover notes.** Add a short "last Scrum Master's notes" list below, updated at the end of each rotation (open decisions, people who need help).
 - **Sprint length.** Fix the board's iteration durations so end dates are not guessed.
 - **Team rules** (branch and commit naming, AI credit, review and merge process) belong in AGENTS.md, tracked in #173.
