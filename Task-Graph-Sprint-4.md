@@ -12,30 +12,33 @@ Assignees are flexible and can change during the Sprint.
 
 ```mermaid
 graph LR
-  subgraph CAL["Calendar: create and view events"]
+  subgraph CAL["Calendar and Dashboard: create and view events"]
     I80["#80 Calendar ViewModel and cards<br/>Yuhan"]:::active
-    I30["#30 Add event pickers<br/>Tudor"]:::active
-    I155["#155 Edit event screen<br/>Maria"]:::blocked
-    I79["#79 Wire calendar and forms<br/>Tudor"]:::blocked
+    I30["#30 Add event pickers<br/>Tudor"]:::done
+    I155["#155 Edit event screen<br/>Maria"]:::active
+    I79["#79 Wire calendar, dashboard and forms<br/>Tudor"]:::active
+    I189["#189 Dashboard add button options<br/>Tudor"]:::ready
     I186["#186 Event detail card design<br/>Tudor"]:::done
   end
   subgraph GRP["Group sessions"]
-    I175["#175 Firestore mapper and rules<br/>Loïs"]:::active
-    I176["#176 Firestore repository<br/>Loïs"]:::blocked
+    I175["#175 Firestore mapper and rules<br/>Loïs"]:::done
+    I176["#176 Firestore repository<br/>Loïs"]:::active
+    I199["#199 Shared form components<br/>Daniel"]:::done
+    I202["#202 Group session form ViewModel<br/>Daniel"]:::active
     I139["#139 Add and edit form<br/>Daniel"]:::active
     I166["#166 Wire group sessions<br/>Daniel"]:::blocked
     I165["#165 Host names and time<br/>Loïs"]:::ready
-    I169["#169 Choose sensor feature<br/>Daniel, Tuesday stand-up"]:::ready
+    I169["#169 Choose sensor feature<br/>Daniel"]:::done
   end
   subgraph TST["Tests"]
     I174["#174 Repository injection<br/>Arthur"]:::active
     I168["#168 Firebase emulator test<br/>Arthur"]:::blocked
   end
   subgraph LEG["Legacy cleanup"]
-    I167["#167 Back navigation bug<br/>Maria"]:::active
+    I167["#167 Back navigation bug<br/>Maria"]:::done
     I126["#126 Hard-coded UI values<br/>Arthur"]:::active
     I172["#172 Sonar and dead code<br/>Steven"]:::ready
-    I164["#164 Shared validation<br/>Steven"]:::active
+    I180["#180 Common model core<br/>Steven"]:::active
     I173["#173 AGENTS.md<br/>Yuhan"]:::ready
   end
   subgraph ORG["Non-code"]
@@ -53,6 +56,10 @@ graph LR
   I175 --> I176
   I30 -.-> I139
   I167 -.-> I79
+  I189 -.-> I79
+  I202 -.-> I139
+  I202 -.-> I166
+  I176 -.-> I180
   I174 -.-> I176
   I176 -.-> I169
   I177 -.-> I169
@@ -68,7 +75,7 @@ graph LR
 
 ## By person
 
-This shows what is assigned **so far**, not final workload. The last row lists work with no owner yet, and more tasks will be added after Tuesday. Compare people by effort, not by number of tasks.
+This shows what is assigned **so far**, not final workload. Code work is shown as **PRs** (more than 100 lines of code changed), so a task with two large PRs counts twice; non-code work and code with no PR yet are shown as issues marked *(planned)*. The last row lists work with no owner yet. Compare people by effort, not by number of boxes.
 
 **Effort is an estimate and might be inaccurate.** Everyone can update the effort (outline) of their own tasks on this page when they know better.
 
@@ -79,59 +86,65 @@ graph TB
   subgraph P0["Steven, SM"]
     direction LR
     I178["#178 Board, task graph and review groups ✅"]:::team
-    I164["#164 Shared validation 🚧"]:::backend
-    I172["#172 Sonar and dead code ⭐"]:::quality
-    I178 ~~~ I164 ~~~ I172
+    PR195["#195 Rename to PersonalEvent (for #180) ✅"]:::quality
+    PR197["#197 Shared EventDetails (for #180) 🚧"]:::quality
+    I172["#172 Sonar and dead code (planned) ⭐"]:::quality
+    I178 ~~~ PR195 ~~~ PR197 ~~~ I172
   end
   subgraph P1["Daniel, PO"]
     direction LR
+    I169["#169 Choose sensor feature ✅"]:::design
+    PR157["#157 Shared add button (for #156) ✅"]:::frontend
+    PR200["#200 Shared form components (for #199) ✅"]:::quality
     I177["#177 Product Backlog 🚧"]:::team
-    I139["#139 Group session form 🚧"]:::frontend
-    I166["#166 Wire group sessions ⭐"]:::wiring
-    I169["#169 Choose sensor feature"]:::design
-    I177 ~~~ I139 ~~~ I166 ~~~ I169
+    PR203["#203 Group session ViewModel (for #202) 🚧"]:::backend
+    I139["#139 Group session form (planned) 🚧"]:::frontend
+    I166["#166 Wire group sessions (planned) ⭐"]:::wiring
+    I169 ~~~ PR157 ~~~ PR200 ~~~ I177 ~~~ PR203 ~~~ I139 ~~~ I166
   end
   subgraph P2["Yuhan"]
     direction LR
-    I80["#80 Calendar ViewModel and cards 🚧"]:::frontend
-    I173["#173 AGENTS.md ⭐"]:::team
-    I80 ~~~ I173
+    PR190["#190 Calendar ViewModel (for #80) ✅"]:::frontend
+    PR205["#205 Calendar event cards (for #80) 🚧"]:::frontend
+    I173["#173 AGENTS.md (planned) ⭐"]:::team
+    PR190 ~~~ PR205 ~~~ I173
   end
   subgraph P3["Tudor"]
     direction LR
     I186["#186 Event detail card design ✅"]:::design
-    I30["#30 Add event pickers 🚧"]:::frontend
-    I79["#79 Wire calendar and forms ⭐"]:::wiring
-    I186 ~~~ I30 ~~~ I79
+    PR188["#188 Add event screen (for #30) ✅"]:::frontend
+    PR206["#206 Wire calendar and dashboard (for #79) 🚧"]:::wiring
+    I189["#189 Dashboard add button options (planned) ⭐"]:::frontend
+    I186 ~~~ PR188 ~~~ PR206 ~~~ I189
   end
   subgraph P4["Maria"]
     direction LR
+    PR204["#204 Back navigation fix (for #167) ✅"]:::quality
     I171["#171 Architecture diagram 🚧"]:::design
-    I167["#167 Back navigation bug 🚧"]:::quality
-    I155["#155 Edit event screen ⭐"]:::frontend
-    I171 ~~~ I167 ~~~ I155
+    I155["#155 Edit event screen (planned) 🚧"]:::frontend
+    PR204 ~~~ I171 ~~~ I155
   end
   subgraph P5["Loïs"]
     direction LR
-    I175["#175 Firestore mapper and rules 🚧"]:::backend
-    I176["#176 Firestore repository ⭐"]:::backend
-    I165["#165 Host names and time"]:::backend
-    I175 ~~~ I176 ~~~ I165
+    PR191["#191 Group session rules (for #175) ✅"]:::backend
+    PR193["#193 Group session repository (for #176) 🚧"]:::backend
+    I165["#165 Host names and time (planned) ⭐"]:::backend
+    PR191 ~~~ PR193 ~~~ I165
   end
   subgraph P6["Arthur"]
     direction LR
-    I174["#174 Repository injection 🚧"]:::quality
-    I126["#126 Hard-coded UI values 🚧"]:::quality
-    I168["#168 Firebase emulator test ⭐"]:::quality
-    I174 ~~~ I126 ~~~ I168
+    PR192["#192 UI values to resources (for #126) 🚧"]:::quality
+    I174["#174 Repository injection (planned) 🚧"]:::quality
+    I168["#168 Firebase emulator test (planned) ⭐"]:::quality
+    PR192 ~~~ I174 ~~~ I168
   end
   subgraph P7["Not assigned yet"]
     direction LR
     I181["#181 Second end-to-end test"]:::quality
     I183["#183 UX review"]:::design
-    I189["#189 Dashboard add button options"]:::frontend
-    N1["Sensor tasks: created after Tuesday"]:::later
-    I181 ~~~ I183 ~~~ I189 ~~~ N1
+    I182["#182 Figma for M2"]:::design
+    N1["Location tasks: to be created after #169"]:::later
+    I181 ~~~ I183 ~~~ I182 ~~~ N1
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -144,9 +157,9 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I164,I172,I177,I169,I173,I186,I171,I126 small
-  class I166,I30,I155,I167,I175,I165,I174,I183,I189 medium
-  class I178,I139,I80,I79,I176,I168,I181 large
+  class I172,I177,I169,I173,I186,I171,PR195,PR157,PR204 small
+  class I166,I155,I165,I174,I183,I189,I182,PR200,PR203,PR192,PR205,PR206 medium
+  class I178,I139,I168,I181,PR197,PR190,PR188,PR191,PR193 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
