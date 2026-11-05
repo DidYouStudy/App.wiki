@@ -1,6 +1,8 @@
 # Scrum Master guide
 
 > **Experimental.** This skill and the Scrum Master workflow are a work in progress. Every suggestion for improvement is welcome: tell the Scrum Master, open an issue, or edit the page.
+>
+> You are **not required** to follow this page or use the skill. It is proposed to help, and it might fit you or not. Feel free to work in your own way. You can try it, see if it helps, and keep, change or drop whatever you like.
 
 The Scrum Master (SM) role rotates, so this page explains what the role does, the tools we use, a simple working rhythm, and ideas to improve how we work. The full instructions for the AI agent that can help the SM are on [Scrum Master agent skill](Scrum-Master-Agent-Skill).
 
