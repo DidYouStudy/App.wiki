@@ -101,5 +101,5 @@ These are suggestions, not rules. The SM proposes, the team decides, and each id
 The outgoing SM updates this list at the end of a rotation. State as of 2026-11-05:
 - Actual Time is still missing on a few finished tasks; ask their owners.
 - The calibration table has too little data to conclude anything yet.
-- Sprint 4 starts on 30 Oct; the board's iteration length (7 days) is not reliable, so use the next start date as the end.
-- Open question: whether to keep the agent skill in the repository for the whole team.
+- A Sprint ends on the following Friday at 9AM (Sprint 4: Fri 30 Oct to Fri 6 Nov); the board's iteration length (7 days) is not reliable. On the board, In Review counts as in progress.
+- The agent skill lives on the wiki only, not in AGENTS.md or git: each Scrum Master reads the guide and creates the skill locally if they want.

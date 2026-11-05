@@ -8,7 +8,7 @@ This page is the full text of the instructions given to the AI agent that helps 
 
 ## Install
 
-**For a person:** copy the text from "The role rotates, so this file is also the handover. Team-wide rules (commits, branches, AI credit, review process) are in AGENTS.md and the wiki, not here.
+**For a person:** copy the text from "The role rotates, so this file is also the handover. Team-wide rules (commits, branches, AI credit, review process) are in AGENTS.md and the wiki, not here. This skill itself lives on the wiki only (not in AGENTS.md, not tracked in git): each Scrum Master reads the wiki guide and creates the skill locally if they want.
 
 ## Start of a conversation
 
@@ -43,7 +43,7 @@ The user can also pick something else (a question, rebalancing tasks, closing a 
 | Blockers | `gh issue view N --json state,blockedBy`. Only OPEN blockers count |
 | Wiki | `https://github.com/DidYouStudy/App.wiki.git`, branch `master`. Clone it into a scratch folder, not into the app repo |
 | Pages | `Task-Graph-Sprint-N`, `Review-Groups-Sprint-N`, `Task-Dependency-Graph` (hub, team names, how to update), `_Sidebar`, `Home` |
-| Sprint dates | The board's Sprint iterations. The configured length says 7 days, but Sprints run from one start date to the next, so use the next start as the end |
+| Sprint dates | The board's Sprint iterations give the start. A Sprint ends on the following Friday at 9AM (Sprint 4: from Fri 30 Oct to Fri 6 Nov, 9AM), whatever the configured length says |
 
 ## 1. Distribute and rebalance tasks
 
@@ -62,7 +62,7 @@ Update `Task-Graph-Sprint-N` before each stand-up. Keep the page's text and repl
 **Stay consistent with the existing page.** The exact colours, outline widths and line styles are the `classDef` lines at the bottom of each Mermaid block (`active`, `ready`, `blocked`, `done`, `frontend`, `backend`, `wiring`, `design`, `quality`, `team`, `small`, `medium`, `large`, `later`). Copy those blocks and the three legend blocks (task type colours, effort outlines, state colours) from the current Sprint's page, and never invent new colours or change the existing ones without asking. When in doubt about how something is drawn, open the current page (and its history) and imitate it. A new Sprint page starts as a copy of the previous one for this reason.
 
 1. **Collect.** Sprint tasks from the board, plus planned tasks with no owner. Tell the user about assigned tasks outside the Sprint, but leave them out of the graphs.
-2. **State of a task.** Closed or Done is `done` (green) with ✅. In Development is `active` (orange) with 🚧, even if it has an open blocker. Not started with an open blocker is `blocked` (red). Otherwise `ready` (yellow).
+2. **State of a task.** Closed or Done is `done` (green) with ✅. In Development or In Review is `active` (orange) with 🚧 (review counts as in progress), even if it has an open blocker. Not started with an open blocker is `blocked` (red). Otherwise `ready` (yellow).
 3. **By subject.** One box per task: `#N Short title<br/>FirstName`, in subgraphs by subject. A solid arrow is a blocked-by link. A dashed arrow is a "should coordinate" link: GitHub does not hold these, so keep the ones already on the page. They also give the graph its map-like grouping, so do not remove them (removing them once made the groups stack vertically). No emoji markers here.
 4. **By person.** One row per person, no arrows. One box per **significant PR** (more than 100 lines of code changed, the same rule as the review table) for code work, and one box per **issue** for non-code work or code with no PR yet. A PR box reads `#PR Short title (for #issue)`, with ✅ when merged and 🚧 when open. An issue with no PR yet reads `#N Short title (planned)`, with the same outline classes (no new style without asking). Small PRs (for example under 100 lines, or trivial fixes) get no box. A closed-as-not-planned or superseded issue or PR is left out (say so to the user). This way one issue with two large PRs shows as two large boxes, so the row reflects the real work. Authors add their own PR boxes when they open a PR; the Scrum Master only proposes the tasks and keeps the rows in line with the review table. Colour is the Task Type of the PR's issue: frontend blue, backend purple, wiring pink, design yellow (including discussions, architecture, Figma), quality green (config, cleanup, refactor, bug fix, testing), team grey (Scrum Master, Product Owner, other team work). Outline is the effort (see "Judging effort" below). Unassigned planned tasks go in the "Not assigned yet" row.
 5. **Order.** Within a row, the suggested working order: done, in development, what the next tasks depend on, then the rest. The invisible `~~~` line sets it, and the `~~~` line between rows holds the rows in place.
@@ -130,5 +130,5 @@ Page `Review-Groups-Sprint-N`: a Mermaid picture of the groups (members in a hor
 
 - **Script the graphs.** Today they are rebuilt by hand each time. A script in `scripts/` that reads the board and prints both Mermaid blocks would be repeatable. The dashed coordination links would need a small config file.
 - **Handover notes.** Add a short "last Scrum Master's notes" list below, updated at the end of each rotation (open decisions, people who need help).
-- **Sprint length.** Fix the board's iteration durations so end dates are not guessed.
+- **Sprint length.** Make the board's iteration durations match the real end (Friday 9AM).
 - **Team rules** (branch and commit naming, AI credit, review and merge process) belong in AGENTS.md, tracked in #173.
