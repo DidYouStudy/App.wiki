@@ -54,15 +54,6 @@ graph LR
   I139 --> I166
   I174 --> I168
   I175 --> I176
-  I30 -.-> I139
-  I167 -.-> I79
-  I189 -.-> I79
-  I202 -.-> I139
-  I202 -.-> I166
-  I176 -.-> I180
-  I174 -.-> I176
-  I176 -.-> I169
-  I177 -.-> I169
   classDef active fill:#ffd9b0,stroke:#d9742b,color:#4a2406
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
@@ -71,7 +62,7 @@ graph LR
 
 **Boxes:** orange = in progress, yellow = ready to start, red = blocked, green = done.
 
-**Arrows:** a solid arrow means the first task must finish first. A dashed arrow means the tasks should coordinate, but neither has to wait.
+**Arrows:** a solid arrow means the first task must finish first.
 
 ## By person
 
