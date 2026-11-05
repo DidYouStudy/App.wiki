@@ -149,8 +149,8 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class I172,I177,I169,I173,I186,I171,PR195,PR157,PR204 small
-  class I166,I155,I165,I174,I183,I189,I182,PR200,PR203,PR192,PR205,PR206 medium
-  class I178,I139,I168,I181,PR197,PR190,PR188,PR191,PR193 large
+  class I166,I155,I165,I174,I183,I189,I182,PR200,PR203,PR192,PR205,PR206,PR188 medium
+  class I178,I139,I168,I181,PR197,PR190,PR191,PR193 large
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
@@ -201,6 +201,6 @@ A rough guide for estimating, not a rule. Estimates on the board have been too l
 | Medium | 4 to 6 hours | 5 hours |
 | High | 7 to 10 hours | 8 hours |
 
-**Where this comes from.** Few tasks have recorded actual time. Two examples: #156 was estimated at 1 hour and took 2.5 hours, and #178 (board cleanup, task graph and review groups) was estimated at 4 hours and took about 10. Time varies a lot between people for similar tasks.
+**Where this comes from.** Few tasks have recorded actual time, so these are only four examples: #156 was estimated at 1 hour and took 2.5 hours, #178 (board cleanup, task graph and review groups) was estimated at 4 hours and took about 10, #30 (add event screen) was estimated at 5 hours and took 4, and #169 (location discussion) was estimated at 3 hours and took 3. So estimates were too low for two tasks, right for one and a little high for one. Time varies a lot between people for similar tasks, and a large PR is not always a long one: #188 changed about 1,450 lines (many of them tests) as part of #30, which took 4 hours, so we rated it Medium.
 
 Please record the **Actual Time** on the board when you finish a task, so this table can be corrected with real numbers.
