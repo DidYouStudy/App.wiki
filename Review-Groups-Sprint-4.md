@@ -41,7 +41,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Maria | 1 | - | - | - | - |
 | Loïs | 2 | [#191](https://github.com/DidYouStudy/App/pull/191) ✅ | - | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - |
 | Daniel | 2 | [#157](https://github.com/DidYouStudy/App/pull/157) ✅ | - | - | - |
-| Arthur | 2 | [#192](https://github.com/DidYouStudy/App/pull/192) (draft) | - | - | - |
+| Arthur | 2 | [#192](https://github.com/DidYouStudy/App/pull/192) | - | - | - |
 | Steven | 2 | [#185](https://github.com/DidYouStudy/App/pull/185) | - | - | - |
 
 Last updated: 2026-11-03. The Scrum Master keeps this table up to date.
