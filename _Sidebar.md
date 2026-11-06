@@ -17,7 +17,6 @@
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
 - [Scrum Master guide](Scrum-Master)
-- [Scrum Master agent skill](Scrum-Master-Agent-Skill)
 - [Product Owner guide (draft)](Product-Owner)
 - [M2 GPS features & implementation breakdown](M2-GPS-features-&-implementation-breakdown)
 
@@ -25,9 +24,11 @@
 - [Adding ressources to the UI](Adding-strings-and-numbers-to-the-UI)
 
 **Agents Skills**
+- [Steven's agent workflow](Steven's-agent-workflow)
 - [Arthur's feature flow](Task-Feature-flow)
 - [Figma linking](Figma-linking)
 - [Split PR agent skill](Split-PR-Agent-Skill)
 - [PR description agent skill](PR-description-Agent-Skill)
 - [PR review comment agent skill](PR-review-comment-Agent-Skill)
+- [Scrum Master agent skill](Scrum-Master-Agent-Skill)
 - [Claude multi-agent](Arthur's-multi-agent-guidelines)
