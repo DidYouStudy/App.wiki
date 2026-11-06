@@ -29,7 +29,7 @@ They are the current, temporary result of my work with Claude. The skills and th
 ## Models and tools matter
 
 - **In my experience, models behave differently,** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too.
-- **Claude is not the only good choice.** GPT is also known for being good, and for being better than Claude at backends, and Gemini has very good multimodal capabilities. I think everyone can find the agent they like and that fits their needs. I also use Claude for other personal things, so I prefer it over the others.
+- **Claude is not the only good choice.** GPT is also known for being good, and for being better than Claude at backends (wait that sounds kinda contradictory cause I work mostly on backend in the project haha 😂), and Gemini has very good multimodal capabilities. I think everyone can find the agent they like and that fits their needs. I also use Claude for other personal things, so I prefer it over the others.
 - **Agents also felt different** in different IDEs and workspaces. At the beginning I only used the Android Studio built-in Gemini chat. I am not sure about the details, but it felt like it gave me less choice and a less convenient experience. For example, it did not offer the latest Gemini models. Antigravity is a better choice if you work with Gemini.
 - **My setup:** the Claude Code desktop app, not a terminal interface. Its side panel shows not only code but also drafted messages and descriptions, and these days I give more space to the chat than to the code.
 - **My rule of thumb:** Sonnet for routine or deterministic work, Opus at medium or high effort for discussions and hard problems.
