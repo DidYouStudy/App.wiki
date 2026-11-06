@@ -36,7 +36,7 @@ Create the branch from an up-to-date `main`, named `type/feature`:
 
 ## 4. Implement
 
-If you chose a multi-agent flow in step 2, follow `references/multi-agent.md` for roles, file ownership, briefings, and review; the rules below still apply to every agent. Otherwise implement directly:
+If you chose a multi-agent flow in step 2, follow [multi-agent.md](https://github.com/DidYouStudy/App/wiki/Arthur's-multi-agent-guidelines) for roles, file ownership, briefings, and review; the rules below still apply to every agent. Otherwise implement directly:
 
 - Follow the MVVM separation from step 2.
 - Never edit anything under `sigchecks/` or generated code.
