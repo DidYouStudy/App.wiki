@@ -29,3 +29,30 @@ graph TB
   end
   G1 ~~~ G2
 ```
+
+## Progress
+
+Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet.
+
+| Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
+|---|---|---|---|---|---|
+| Yuhan | 2 | | | | |
+| Tudor | 1 | | | | |
+| Maria | 1 | | | | |
+| Loïs | 2 | | | | |
+| Daniel | 2 | | | | |
+| Arthur | 1 | | | | |
+| Steven | 1 | | | | |
+
+Last updated: 2026-11-06 21:30 CET. The Scrum Master keeps this table up to date.
+
+Tags used in the table:
+- **(waiting review):** the PR is open, not a draft, and has no approval yet.
+- **(planned):** the PR does not exist yet.
+- **(suggested):** the Scrum Master proposed this review and it is not done yet.
+- **(to be confirmed):** the entry is not definitive: it may not count for this Sprint, and the team will check.
+
+**What counts as significant:** the Sprint requirement is two significant PRs and two significant reviews per person.
+- A significant PR changes **more than 100 lines of code**.
+- For reviews, leave at least one substantive comment or a change request; only clicking Approve does not count.
+- **Only one reviewer counts per PR:** the person who gave the last approval before the merge. Other commenters on that PR do not get credit.
