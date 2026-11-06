@@ -64,3 +64,8 @@ graph LR
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
   classDef done fill:#d0f0d6,stroke:#2da44e,color:#0f3d1e
+
+
+Boxes: orange = in progress, yellow = ready to start, red = blocked, green = done.
+
+Arrows: a solid arrow means the first task must finish first. A dashed arrow means the tasks should coordinate, but neither has to wait.
