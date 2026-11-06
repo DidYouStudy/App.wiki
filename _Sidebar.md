@@ -10,9 +10,12 @@
 - [Architecture](Home#architecture-design)
 - [M1 APK](Home#m1)
 
-**Sprint 4 (current)**
+**Sprint 4**
 - [Task graph](Task-Graph-Sprint-4)
 - [Review groups](Review-Groups-Sprint-4)
+
+**Sprint 5 (current)**
+- [Task graph](Task-Graph-Sprint-5)
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
