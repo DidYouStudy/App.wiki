@@ -1,6 +1,3 @@
-### Page 2: `Review-Groups-Sprint-5.md`
-
-```markdown
 # Review groups: Sprint 5
 
 Sprint 5: [Task graph](Task-Graph-Sprint-5) | **Review groups**
