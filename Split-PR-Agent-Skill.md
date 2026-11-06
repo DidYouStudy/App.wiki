@@ -15,7 +15,7 @@ This page is the full text of an AI agent skill (`SKILL.md`) that helps you **sp
 - **The human decides:** the agent never requests reviewers, posts to teammates, marks a PR ready, or merges. It opens PRs only when you ask, as drafts, linked as a GitHub stack. Review and merging are yours.
 - A prototype, if used, is only a measuring tool. The final result is shaped by reviews and new ideas.
 
-It works well with two companion skills for the PR description and the review comment. They are not on the wiki yet.
+It works with the [PR description agent skill](PR-description-Agent-Skill), which writes the description of each PR in the stack.
 
 ## Install
 
