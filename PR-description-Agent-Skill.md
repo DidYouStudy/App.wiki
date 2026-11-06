@@ -14,7 +14,7 @@ This page is the full text of an AI agent skill (`SKILL.md`) that helps you **wr
 - **Is honest about checks:** exact commands, test counts, what CI confirmed, and what was not run.
 - Includes tips for how things render on GitHub (diagram size, table width, page caching).
 
-It works with the [Split PR agent skill](Split-PR-Agent-Skill), which uses it to write the description of each PR in a stack. For review comments, see the [PR review agent skill](PR-review-Agent-Skill).
+It works with the [Split PR agent skill](Split-PR-Agent-Skill), which uses it to write the description of each PR in a stack. For review comments, see the [PR review comment agent skill](PR-review-comment-Agent-Skill).
 
 ## Install
 
