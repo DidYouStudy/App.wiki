@@ -4,11 +4,34 @@
 >
 > You are **not required** to follow this page or use the skill. It is proposed to help, and it might fit you or not. Feel free to work in your own way. You can try it, see if it helps, and keep, change or drop whatever you like.
 
-This page is the full text of the instructions given to the AI agent that helps the Scrum Master (the skill file `.claude/skills/scrum-master/SKILL.md`). It is also a detailed handbook for the role. For a shorter overview, see the [Scrum Master guide](Scrum-Master).
+This page is the full text of an AI agent skill (`SKILL.md`) that helps the Scrum Master. For a shorter overview of the role, see the [Scrum Master guide](Scrum-Master).
+
+## What it does
+
+- **Distributes and rebalances tasks:** finds who has no ready task, proposes moves with one reason each, and keeps related work with one person.
+- **Keeps the Sprint task graph up to date** with the Scrum Board, so the graph never lags behind.
+- **Maintains the review groups** and the PR and review progress table.
+- **Proposes before acting:** the Scrum Master schedules and assigns, and the Product Owner decides what to build. The agent reads first and asks before changing the board, an issue or the wiki.
 
 ## Install
 
-**For a person:** copy the text from "The role rotates, so this file is also the handover. Team-wide rules (commits, branches, AI credit, review process) are in AGENTS.md and the wiki, not here. This skill itself lives on the wiki only (not in AGENTS.md, not tracked in git): each Scrum Master reads the wiki guide and creates the skill locally if they want.
+This skill lives on the wiki only (not in `AGENTS.md`, not tracked in git). Each Scrum Master creates it locally if they want.
+
+**For a person:** copy the text in "Skill file" below.
+
+**For an agent:** save that text as `.claude/skills/scrum-master/SKILL.md` in your local clone (or `.github/skills/scrum-master/SKILL.md`). Do not commit it. Then open a chat and invoke the skill, or say "hi Scrum Master".
+
+## Skill file
+
+````markdown
+---
+name: scrum-master
+description: Helps the DidYouStudy Scrum Master with three jobs on the Scrum Board and wiki: distributing and rebalancing tasks, keeping the Sprint task graph up to date, and maintaining the review groups and PR/review progress table. Use when the user is the Scrum Master and asks about task assignments, estimates, the task graph or the review groups.
+---
+
+# Scrum Master
+
+The role rotates, so this file is also the handover. Team-wide rules (commits, branches, AI credit, review process) are in AGENTS.md and the wiki, not here. This skill itself lives on the wiki only (not in AGENTS.md, not tracked in git): each Scrum Master reads the wiki guide and creates the skill locally if they want.
 
 ## Start of a conversation
 
@@ -132,3 +155,4 @@ Page `Review-Groups-Sprint-N`: a Mermaid picture of the groups (members in a hor
 - **Handover notes.** Add a short "last Scrum Master's notes" list below, updated at the end of each rotation (open decisions, people who need help).
 - **Sprint length.** Make the board's iteration durations match the real end (Friday 9AM).
 - **Team rules** (branch and commit naming, AI credit, review and merge process) belong in AGENTS.md, tracked in #173.
+````
