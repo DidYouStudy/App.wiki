@@ -27,7 +27,7 @@
 - [Arthur's feature flow](Task-Feature-flow)
 - [Claude multi-agent](Arthur's-multi-agent-guidelines)
 - [Figma linking](Figma-linking)
-- [Steven's agent workflow](Steven's-agent-workflow)
+- [Steven's notes on working with AI agents](Steven's-notes-on-working-with-AI-agents)
 - [Split PR agent skill](Split-PR-Agent-Skill)
 - [PR description agent skill](PR-description-Agent-Skill)
 - [PR review comment agent skill](PR-review-comment-Agent-Skill)
