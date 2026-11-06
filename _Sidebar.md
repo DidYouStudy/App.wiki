@@ -23,3 +23,6 @@
 
 **Coding guidelines**
 - [Adding ressources to the UI](Adding-strings-and-numbers-to-the-UI)
+
+**Agents Skills**
+- [Arthur's feature flow](Task-Feature-flow)
