@@ -24,11 +24,11 @@
 - [Adding ressources to the UI](Adding-strings-and-numbers-to-the-UI)
 
 **Agents Skills**
-- [Steven's agent workflow](Steven's-agent-workflow)
 - [Arthur's feature flow](Task-Feature-flow)
+- [Claude multi-agent](Arthur's-multi-agent-guidelines)
 - [Figma linking](Figma-linking)
+- [Steven's agent workflow](Steven's-agent-workflow)
 - [Split PR agent skill](Split-PR-Agent-Skill)
 - [PR description agent skill](PR-description-Agent-Skill)
 - [PR review comment agent skill](PR-review-comment-Agent-Skill)
 - [Scrum Master agent skill](Scrum-Master-Agent-Skill)
-- [Claude multi-agent](Arthur's-multi-agent-guidelines)
