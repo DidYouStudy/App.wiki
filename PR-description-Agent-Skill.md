@@ -14,7 +14,7 @@ This page is the full text of an AI agent skill (`SKILL.md`) that helps you **wr
 - **Is honest about checks:** exact commands, test counts, what CI confirmed, and what was not run.
 - Includes tips for how things render on GitHub (diagram size, table width, page caching).
 
-It works with the [Split PR agent skill](Split-PR-Agent-Skill), which uses it to write the description of each PR in a stack.
+It works with the [Split PR agent skill](Split-PR-Agent-Skill), which uses it to write the description of each PR in a stack. For review comments, see the [PR review agent skill](PR-review-Agent-Skill).
 
 ## Install
 
@@ -52,7 +52,7 @@ Rules of thumb for choosing:
 
 ## Sections to choose from
 
-1. **Banner.** `> [!WARNING]` for experimental or do-not-merge, `> [!NOTE]` for "part 2 of 3" or "draft, comments welcome". One or two sentences.
+1. **Banner.** A GitHub alert (callout), one or two sentences: `> [!WARNING]` for experimental, do-not-merge or a real risk; `> [!IMPORTANT]` for what every reviewer must read (a behavior change, breaking for other branches); `> [!NOTE]` for context such as "part 2 of 3" or "draft, comments welcome". `[!TIP]` and `[!CAUTION]` also exist and are rarely needed.
 2. **Index.** One line of links to the sections. Only when the description is long.
 3. **Summary.** What and why, in 1 to 3 bullets, and what it deliberately does not change.
 4. **Related issue.** The task, the other parts if it is one of several PRs, the original large PR if this replaces it (as a reference only).
