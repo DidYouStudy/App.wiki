@@ -27,3 +27,4 @@
 **Agents Skills**
 - [Arthur's feature flow](Task-Feature-flow)
 - [Figma linking](Figma-linking)
+- [Claude multi-agent](Arthur's-multi-agent-guidelines)
