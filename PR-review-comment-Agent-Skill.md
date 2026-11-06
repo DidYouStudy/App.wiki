@@ -101,7 +101,7 @@ Approving. One sentence on what the PR does and why that is good.
 
 ## Personal touch
 
-The opening and the closing are deliberately plain. The reviewer will add their own words there (a greeting, a joke, a sign-off). Do not invent jokes or personal remarks.
+The opening and the closing are deliberately plain. The reviewer will add their own words there (a greeting, a sign-off). Do not invent personal remarks.
 
 ## Language
 
