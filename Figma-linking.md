@@ -1,3 +1,5 @@
+# Needs a Figma MCP connection 
+
 # Checking UI work against Figma
 
 Run this check on any change that adds or modifies a screen, a composable the user sees, or navigation. The PR template has a "UI matches Figma" checkbox, and this is how you earn the right to tick it. Skip it for changes with no UI.
