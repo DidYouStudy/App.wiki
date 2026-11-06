@@ -27,4 +27,5 @@
 **Agents Skills**
 - [Arthur's feature flow](Task-Feature-flow)
 - [Figma linking](Figma-linking)
+- [Split PR agent skill](Split-PR-Agent-Skill)
 - [Claude multi-agent](Arthur's-multi-agent-guidelines)
