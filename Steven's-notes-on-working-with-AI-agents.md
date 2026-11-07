@@ -50,12 +50,6 @@ They are the current, temporary result of my work with Claude. The skills and th
 - Even with Opus, which is already very capable, I have not managed to get what I want from one chat or one sentence.
 - I spent a lot of time on all this. I really like software engineering and I am passionate about it, but it was too much: around 25 to 30 hours a week. I should reduce it, because I left my other courses behind 😭.
 
-## Still figuring out
-
-- **Reading the code less and less.** I look at the actual code much less now. I don't know if that is a good thing. Over the next few sprints I will experiment to see what is really essential: what I should keep checking myself, and what can be left to the agent.
-- **Testing.** I haven't thought much about it (unit tests, behaviors, integration tests). I will try to be more aware of what the tests actually test, because a lot of review comments are about test cases. The goal is to make that better, so we can ship faster and focus on higher-level decisions.
-- **Mutation testing.** It is valuable, but I did not have the time and energy for it yet.
-
 ## What I have learned so far
 
 - **Trying the best models at least once was worth it for me,** to see what they can do. Many problems I had were solved just by using a bigger, better model, and that saved me a lot of time.
