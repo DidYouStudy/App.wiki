@@ -37,14 +37,14 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
 | Yuhan | 2 | | | | |
-| Tudor | 1 | | | | |
+| Tudor | 1 | [#236](https://github.com/DidYouStudy/App/pull/236) (waiting review)| | | |
 | Maria | 1 | | | | |
 | Loïs | 2 | | | | |
 | Daniel | 2 | | | | |
 | Arthur | 1 | | | | |
 | Steven | 1 | [#232](https://github.com/DidYouStudy/App/pull/232) (waiting review)| | | |
 
-Last updated: 2026-11-06 21:30 CET. The Scrum Master keeps this table up to date.
+Last updated: 2026-11-07 14:07 CET. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
