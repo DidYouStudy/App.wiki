@@ -42,7 +42,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Loïs | 2 | | | | |
 | Daniel | 2 | | | | |
 | Arthur | 1 | | | | |
-| Steven | 1 | | | | |
+| Steven | 1 | [#232](https://github.com/DidYouStudy/App/pull/232) (waiting review)| | | |
 
 Last updated: 2026-11-06 21:30 CET. The Scrum Master keeps this table up to date.
 
