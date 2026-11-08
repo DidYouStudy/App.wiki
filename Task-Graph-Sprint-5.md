@@ -82,36 +82,37 @@ This shows what is assigned **so far**, not final workload. Code work is shown a
 graph TB
   subgraph P0["Tudor, SM"]
     direction LR
-    I216["#216 Geodesic Calculator & Models (planned) ⭐"]:::backend
+    I216["#216 Geodesic Calculator & Models ✅"]:::backend
     I215["#215 Event details backend (planned)"]:::backend
     I212["#212 Landscape time picker fix (planned)"]:::quality
-    I182["#182 Update Figma for M2 (planned)"]:::design
+    I182["#182 Update Figma for M2 🚧"]:::design
     I216 ~~~ I215 ~~~ I212 ~~~ I182
   end
   subgraph P1["Arthur, PO"]
     direction LR
-    I217["#217 LocationProvider & Fused Impl (planned) ⭐"]:::backend
+    I217["#217 LocationProvider & Fused Impl 🚧"]:::backend
     I168["#168 Firebase emulator test (planned)"]:::quality
     I181["#181 Second end-to-end test (planned)"]:::quality
     I217 ~~~ I168 ~~~ I181
   end
   subgraph P2["Steven"]
     direction LR
-    I219["#219 Campus Locations Repository (planned) 🚧"]:::backend
+    I219["#219 Campus Locations Repository 🚧"]:::backend
     I211["#211 Wire Event cards to Details (planned) ⭐"]:::wiring
     I172["#172 Sonar and dead code (planned)"]:::quality
     I219 ~~~ I211 ~~~ I172
   end
   subgraph P3["Maria"]
     direction LR
-    I171["#171 Architecture diagram (planned) 🚧"]:::design
+    I171["#171 Architecture diagram 🚧"]:::design
     I220["#220 ViewModel Proximity Filtering (planned) ⭐"]:::backend
     I214["#214 Event details frontend (planned)"]:::frontend
     I171 ~~~ I220 ~~~ I214
   end
   subgraph P4["Daniel"]
     direction LR
-    I139["#139 Group session form (planned) ⭐"]:::frontend
+    I139["#139 Group session form 🚧"]:::frontend
+    I235["#235 Extract Common Form State 🚧"]:::quality
     I166["#166 Wire group sessions (planned)"]:::wiring
     I222["#222 Distance Badge & Navigation (planned)"]:::frontend
     I139 ~~~ I166 ~~~ I222
@@ -124,7 +125,7 @@ graph TB
   end
   subgraph P6["Yuhan"]
     direction LR
-    I223["#223 In-App Campus Map Screen (planned) ⭐"]:::frontend
+    I223["#223 In-App Campus Map Screen 🚧"]:::frontend
     I213["#213 Searchable Location Picker (planned)"]:::frontend
     I173["#173 Review and improve AGENTS.md (planned)"]:::team
     I223 ~~~ I213 ~~~ I173
@@ -135,7 +136,6 @@ graph TB
     I183["#183 Review UX"]:::design
     I233["#233 Server-side Firestore queries"]:::quality
     I234["#234 Offline user preferences"]:::backend
-    I235["#235 Extract Common Form State"]:::quality
     I229 ~~~ I183 ~~~ I233 ~~~ I234 ~~~ I235
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
