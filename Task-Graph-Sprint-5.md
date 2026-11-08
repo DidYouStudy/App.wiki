@@ -13,8 +13,8 @@ Assignees are flexible and can change during the Sprint.
 ```mermaid
 graph LR
   subgraph LOC["Location, GPS and Maps"]
-    I216["#216 Geodesic Calculator & Domain Models<br/>Tudor"]:::ready
-    I217["#217 LocationProvider & Fused Implementation<br/>Arthur"]:::ready
+    I216["#216 Geodesic Calculator & Domain Models<br/>Tudor"]:::done
+    I217["#217 LocationProvider & Fused Implementation<br/>Arthur"]:::active
     I219["#219 Campus Locations JSON & Repository<br/>Steven"]:::active
     I220["#220 ViewModel Proximity & Radius Pipeline<br/>Maria"]:::blocked
     I221["#221 GPS Permission & Filter Bar Controls<br/>Loïs"]:::blocked
@@ -29,7 +29,7 @@ graph LR
     I212["#212 Fix time picker landscape UI<br/>Tudor"]:::ready
   end
   subgraph GRP["Group sessions"]
-    I139["#139 Add and edit form<br/>Daniel"]:::ready
+    I139["#139 Add and edit form<br/>Daniel"]:::active
     I166["#166 Wire group sessions<br/>Daniel"]:::blocked
     I165["#165 Host names and time<br/>Loïs"]:::ready
   end
