@@ -19,7 +19,7 @@ graph LR
     I220["#220 ViewModel Proximity & Radius Pipeline<br/>Maria"]:::blocked
     I221["#221 GPS Permission & Filter Bar Controls<br/>Loïs"]:::blocked
     I222["#222 Distance Badge & Navigation Intent<br/>Daniel"]:::blocked
-    I223["#223 In-App Campus Map Screen<br/>Yuhan"]:::ready
+    I223["#223 In-App Campus Map Screen<br/>Yuhan"]:::active
     I213["#213 Searchable Location Picker Dialog<br/>Yuhan"]:::ready
   end
   subgraph EVT["Event Details and Wiring"]
@@ -40,7 +40,7 @@ graph LR
   end
   subgraph ORG["Design and Non-code"]
     I171["#171 Update architecture diagram<br/>Maria"]:::active
-    I182["#182 Update Figma for M2<br/>Tudor"]:::ready
+    I182["#182 Update Figma for M2<br/>Tudor"]:::active
     I173["#173 Review and improve AGENTS.md<br/>Yuhan"]:::ready
     I229["#229 Add app icon<br/>Unassigned"]:::ready
     I183["#183 Review UX<br/>Unassigned"]:::ready
