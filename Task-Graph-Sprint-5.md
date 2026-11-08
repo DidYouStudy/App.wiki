@@ -115,7 +115,7 @@ graph TB
     I235["#235 Extract Common Form State 🚧"]:::quality
     I166["#166 Wire group sessions (planned)"]:::wiring
     I222["#222 Distance Badge & Navigation (planned)"]:::frontend
-    I139 ~~~ I235 ~~~ I166 ~~~ I222
+    I139 ~~~ I166 ~~~ I222 ~~~ I235
   end
   subgraph P5["Loïs"]
     direction LR
