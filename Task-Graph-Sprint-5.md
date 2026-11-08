@@ -136,7 +136,7 @@ graph TB
     I183["#183 Review UX"]:::design
     I233["#233 Server-side Firestore queries"]:::quality
     I234["#234 Offline user preferences"]:::backend
-    I229 ~~~ I183 ~~~ I233 ~~~ I234 ~~~ I235
+    I229 ~~~ I183 ~~~ I233 ~~~ I234
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
