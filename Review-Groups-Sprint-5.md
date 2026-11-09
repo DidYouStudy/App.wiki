@@ -44,7 +44,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Arthur | 1 | [#244](https://github.com/DidYouStudy/App/pull/244) (waiting review)| | | |
 | Steven | 1 | [#232](https://github.com/DidYouStudy/App/pull/232)✅| [#237](https://github.com/DidYouStudy/App/pull/237)✅| [#236](https://github.com/DidYouStudy/App/pull/236)✅| [#246](https://github.com/DidYouStudy/App/pull/246) (in progress)|
 
-Last updated: 2026-11-07 14:07 CET. The Scrum Master keeps this table up to date.
+Last updated: 2026-11-09 19:48 CET. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
