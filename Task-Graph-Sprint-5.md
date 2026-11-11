@@ -91,8 +91,8 @@ graph TB
   subgraph P1["Arthur, PO"]
     direction LR
     I217["#217 LocationProvider & Fused Impl 🚧"]:::backend
-    I168["#168 Firebase emulator test (planned)"]:::quality
-    I181["#181 Second end-to-end test (planned)"]:::quality
+    I168["#168 Firebase emulator test 🚧"]:::quality
+    I181["#181 Second end-to-end test 🚧"]:::quality
     I217 ~~~ I168 ~~~ I181
   end
   subgraph P2["Steven"]
