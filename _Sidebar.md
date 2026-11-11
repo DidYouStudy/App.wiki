@@ -19,6 +19,8 @@
 - [Review groups](Review-Groups-Sprint-5)
 
 **Sprint 6**
+- [Task graph](Task-graph-Sprint-6)
+- [Review groups](Review-Groups-Sprint-6
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
