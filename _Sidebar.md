@@ -18,6 +18,8 @@
 - [Task graph](Task-Graph-Sprint-5)
 - [Review groups](Review-Groups-Sprint-5)
 
+**Sprint 6**
+
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
 - [Scrum Master guide](Scrum-Master)
