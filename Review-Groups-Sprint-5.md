@@ -41,7 +41,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Maria | 1 | [#259](https://github.com/DidYouStudy/App/pull/259)✅| [#271](https://github.com/DidYouStudy/App/pull/271) (in review)| [#247](https://github.com/DidYouStudy/App/pull/247)✅| [#240](https://github.com/DidYouStudy/App/pull/240)✅|
 | Loïs | 2 | [#248](https://github.com/DidYouStudy/App/pull/248)✅| [#251](https://github.com/DidYouStudy/App/pull/251) (waiting review)| [#245](https://github.com/DidYouStudy/App/pull/245)✅| [#253](https://github.com/DidYouStudy/App/pull/253)✅|
 | Daniel | 2 | [#240](https://github.com/DidYouStudy/App/pull/240)✅| [#241](https://github.com/DidYouStudy/App/pull/241)✅| [#248](https://github.com/DidYouStudy/App/pull/248)✅| |
-| Arthur | 1 | [#244](https://github.com/DidYouStudy/App/pull/244)✅ | [#263](https://github.com/DidYouStudy/App/pull/263)✅| | |
+| Arthur | 1 | [#244](https://github.com/DidYouStudy/App/pull/244)✅ | [#263](https://github.com/DidYouStudy/App/pull/263)✅|[#271](https://github.com/DidYouStudy/App/pull/271) (in progress) | |
 | Steven | 1 | [#232](https://github.com/DidYouStudy/App/pull/232)✅| [#237](https://github.com/DidYouStudy/App/pull/237)✅| [#236](https://github.com/DidYouStudy/App/pull/236)✅| [#246](https://github.com/DidYouStudy/App/pull/246) (in progress)|
 
 Last updated: 2026-11-09 19:48 CET. The Scrum Master keeps this table up to date.
