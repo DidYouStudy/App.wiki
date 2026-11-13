@@ -12,23 +12,32 @@ Assignees are flexible and can change during the Sprint.
 
 ```mermaid
 graph LR
-  subgraph LOC["Location, GPS and Maps"]
-    LOC0["(no task yet)"]:::ready
-  end
-  subgraph EVT["Event Details and Wiring"]
-    EVT0["(no task yet)"]:::ready
-  end
   subgraph GRP["Group sessions"]
-    GRP0["(no task yet)"]:::ready
+    I299["#299 Missing filter rows<br/>Loïs"]:::ready
+    I300["#300 Unique username<br/>Arthur"]:::ready
+  end
+  subgraph CAL["Calendar and Dashboard"]
+    I303["#303 Combine events and joined sessions<br/>Tudor"]:::ready
+    I304["#304 Group sessions in the Calendar<br/>Steven"]:::blocked
+    I71["#71 Weekly sessions on the dashboard<br/>Daniel"]:::blocked
+    I77["#77 Current session on the dashboard<br/>Yuhan"]:::blocked
+  end
+  subgraph OFF["Offline"]
+    I305["#305 Cached group sessions offline<br/>Maria"]:::ready
+    I306["#306 Block group session actions offline<br/>Unassigned"]:::blocked
+    I234["#234 Preferences offline<br/>Yuhan"]:::ready
+  end
+  subgraph PRF["Profile and Settings"]
+    I97["#97 Profile picture cloud storage<br/>Unassigned"]:::ready
   end
   subgraph TST["Tests and Quality"]
-    TST0["(no task yet)"]:::ready
+    I111["#111 Fix CI flakiness<br/>Unassigned"]:::ready
   end
-  subgraph ORG["Design and Non-code"]
-    ORG0["(no task yet)"]:::ready
-  end
-  %% Replace each placeholder with tasks, e.g. I123["#123 Task title<br/>Name"]:::ready
-  %% Solid arrow: I123 --> I124 (blocked by). Dashed arrow: I123 -.-> I124 (coordinate).
+  I303 --> I304
+  I303 --> I71
+  I71 --> I77
+  I305 --> I306
+  I299 -.-> I305
   classDef active fill:#ffd9b0,stroke:#d9742b,color:#4a2406
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
@@ -51,39 +60,48 @@ This shows what is assigned **so far**, not final workload. Code work is shown a
 graph TB
   subgraph P0["Loïs, SM"]
     direction LR
-    P0T0["(tasks to add)"]:::later
+    I299["#299 Missing filter rows (planned) ⭐"]:::frontend
+    I299
   end
   subgraph P1["Tudor"]
     direction LR
-    P1T0["(tasks to add)"]:::later
+    I303["#303 Combine events and joined sessions (planned) ⭐"]:::backend
+    I303
   end
   subgraph P2["Arthur"]
     direction LR
-    P2T0["(tasks to add)"]:::later
+    I300["#300 Unique username (planned) ⭐"]:::backend
+    I300
   end
-  subgraph P3["Steven"]
+  subgraph P3["Steven, PO"]
     direction LR
-    P3T0["(tasks to add)"]:::later
+    I304["#304 Group sessions in the Calendar (planned) ⭐"]:::frontend
+    I304
   end
   subgraph P4["Maria"]
     direction LR
-    P4T0["(tasks to add)"]:::later
+    I305["#305 Cached group sessions offline (planned) ⭐"]:::backend
+    I305
   end
   subgraph P5["Daniel"]
     direction LR
-    P5T0["(tasks to add)"]:::later
+    I71["#71 Weekly sessions on the dashboard (planned) ⭐"]:::frontend
+    I71
   end
   subgraph P6["Yuhan"]
     direction LR
-    P6T0["(tasks to add)"]:::later
+    I234["#234 Preferences offline (planned) ⭐"]:::backend
+    I77["#77 Current session on the dashboard (planned)"]:::frontend
+    I234 ~~~ I77
   end
   subgraph P7["Not assigned yet"]
     direction LR
-    P7T0["(tasks to add)"]:::later
+    I306["#306 Block group session actions offline"]:::frontend
+    I97["#97 Profile picture cloud storage"]:::frontend
+    I111["#111 Fix CI flakiness"]:::quality
+    I306 ~~~ I97 ~~~ I111
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
-  %% Add the Product Owner role next to their name, e.g. "Arthur, PO".
-  %% Replace each placeholder with tasks, e.g. I123["#123 Task title (planned)"]:::frontend, then order them with I123 ~~~ I124
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
   classDef backend fill:#e4d7ff,stroke:#7a42d6,color:#1f2328
   classDef wiring fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
@@ -94,9 +112,8 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  %% class I123,I124 small
-  %% class I125 medium
-  %% class I126 large
+  class I299,I303,I300,I305,I77,I306,I97,I111 small
+  class I304,I71,I234 medium
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.

@@ -2,7 +2,7 @@
 
 Sprint 6: [Task graph](Task-Graph-Sprint-6) | **Review groups**
 
-Every sprint each person needs **2 significant PRs** and **2 significant reviews**. To make reviewing easy, we split into review groups. Anyone in a group can review any PR from the same group, so the groups are just pools of reviewers. A group can have three or four people, so reviews stay flexible.
+From Sprint 6 (M3), each person needs **1 significant PR** and **1 significant review** per Sprint; the PR 2 and Review 2 columns are for extra work. To make reviewing easy, we split into review groups. Anyone in a group can review any PR from the same group, so the groups are just pools of reviewers. A group can have three or four people, so reviews stay flexible.
 
 Everyone can edit this page (including the Scrum Master). Update your own row when a PR is opened or a review is done.
 
@@ -44,7 +44,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Arthur | 1 | - | - | - | - |
 | Steven | 1 | - | - | - | - |
 
-Last updated: -. The Scrum Master keeps this table up to date.
+Last updated: 2026-11-13. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
@@ -52,7 +52,7 @@ Tags used in the table:
 - **(suggested):** the Scrum Master proposed this review and it is not done yet.
 - **(to be confirmed):** the entry is not definitive: it may not count for this Sprint, and the team will check.
 
-**What counts as significant:** the Sprint requirement is two significant PRs and two significant reviews per person.
+**What counts as significant:** the Sprint requirement is one significant PR and one significant review per person.
 - A significant PR changes **more than 100 lines of code**.
 - For reviews, leave at least one substantive comment or a change request; only clicking Approve does not count.
 - **Only one reviewer counts per PR:** the person who gave the last approval before the merge. Other commenters on that PR do not get credit.

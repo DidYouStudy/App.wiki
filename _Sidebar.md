@@ -15,13 +15,13 @@
 - [Task graph](Task-Graph-Sprint-4)
 - [Review groups](Review-Groups-Sprint-4)
 
-**Sprint 5 (current)**
+**Sprint 5**
 - [Task graph](Task-Graph-Sprint-5)
 - [Review groups](Review-Groups-Sprint-5)
 
-**Sprint 6**
+**Sprint 6 (current)**
 - [Task graph](Task-Graph-Sprint-6)
-- [Review groups](Review-Group-Sprint-6)
+- [Review groups](Review-Groups-Sprint-6)
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
