@@ -30,3 +30,8 @@ You can access the APK deliverable for the M1 deadline in the Artifacts section 
 
 The following [branch](https://github.com/DidYouStudy/App/releases/tag/v0.1.0) is the release branch for M1.
 
+### M2
+You can access the APK deliverable for the M1 deadline in the Artifacts section of the following run.
+
+The following branch is the release branch for M2.
+
