@@ -9,6 +9,7 @@
 - [Figma](Home#figma)
 - [Architecture](Home#architecture-design)
 - [M1 APK](Home#m1)
+- [M2 APK](Home#m2)
 
 **Sprint 4**
 - [Task graph](Task-Graph-Sprint-4)
