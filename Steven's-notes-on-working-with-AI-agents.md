@@ -32,7 +32,7 @@ I think everyone can find the assistant that fits their needs and tastes.
 
 * My setup: I used to work in Claude Desktop, and now I'm moving to the CLI to experiment with agent orchestration and other features.
 
-## How I work
+## Working habits
 
 - **Finding the balance on upfront discussion:** There's no clear boundary for how deep to discuss before coding, and I'm still experimenting with it. Discussing every detail in the abstract is tough without code in front of you—and for routine plumbing (like wiring or standard repository implementations), talking through every line takes longer than just writing it. For those clear tasks, I let the agent read the sprint ticket, give a short summary, and implement while I review the code at the end. I save the deeper upfront discussions for core design decisions—like shaping our calendar Event data class or figuring out offline behavior—where I'll investigate with the agent and open PRs to align with teammates first.
 - **Dictate messy thoughts, read clean output (highest I/O throughput):** Whenever possible, I use speech-to-text (not live voice chat). Speaking unstructured thoughts and quickly reading the model's organized response gives me the highest input/output throughput—especially when my idea is already clear. I don't have to waste time structuring my sentences beforehand, which saves a ton of effort.
@@ -44,22 +44,21 @@ I think everyone can find the assistant that fits their needs and tastes.
   - _Testing & next experiments:_ I used to let the same agent write tests after the implementation, though recently I've started having it write tests before coding—especially when the interfaces are already defined. That said, applying TDD blindly isn't great, so I still need to refine how I use it. Right now, I don't closely track every edge case the agent covers, and I realize I'm missing a clear mental model or checklist of common Android edge cases (e.g., offline/online transitions, screen rotation, spamming buttons). We don't have a team-wide edge-case checklist yet, which might actually be a great thing to put together. Beyond that, I want to take some time to explore stronger verification techniques—like mutation testing—to build higher confidence in our test suite.
 
 
-## No silver bullet
+## No Silver Bullet
 
-- Even with Opus, which is already very capable, I have not managed to get what I want from one chat or one sentence.
-- I spent a lot of time on all this. I really like software engineering and I am passionate about it, but it was too much: around 25 to 30 hours a week. I should reduce it, because I left my other courses behind 😭.
+- Even with a model as capable as Opus, I still can't get everything I want in a single prompt or one-shot chat—iteration and human steering are still essential.
+- I ended up pouring a ton of time into all of this. I genuinely love software engineering and get really into it, but spending 25 to 30 hours a week on it was way too much—I definitely need to dial it back since I've been neglecting my other courses 😭.
 
-## What I have learned so far
+## General Takeways
 
-- **Trying the best models at least once was worth it for me,** to see what they can do. Many problems I had were solved just by using a bigger, better model, and that saved me a lot of time.
-- **Many early problems seem to have moved into the models and agents themselves.** Careful prompting, a custom harness and manual context handling were things I worried about, and the companies now handle a lot of that. When the agent felt like the bottleneck, trying another agent or model helped me more than adding workarounds.
-- This is only my experience, and it may not apply to everyone.
+- **Trying the best models at least once is worth it** just to see what they are actually capable of. A lot of roadblocks I ran into disappeared simply by switching to a stronger model, which ended up saving me hours of frustration.
+- **Models and harnesses are absorbing the tricks we used to rely on.** Agents are smart enough now to infer your intent and plan on their own, so a lot of early prompt engineering, manual context tricks, and even popular custom skills/plugins are gradually becoming obsolete—providers naturally bake common workflows straight into the harness to make the tool easier for everyone. As the saying goes: "If you learn slowly enough, you don't have to learn."
 
-## What I will learn next
+## What I Want to Explore Next
+- Multi-agent orchestration (subagents, parallel workflows, and CLI setups)
 
-- multi-agent orchestration
-- explore and use some popular (and still useful) skills
-- …
+- Popular, high-leverage agent skills that actually hold up in day-to-day work
 
+- Stronger verification & testing workflows (like mutation testing and a shared Android edge-case checklist)
 
-I am still exploring. Feedback and ideas are welcome.
+I'm still exploring and figuring things out as I go—feedback and ideas from everyone are always welcome!
