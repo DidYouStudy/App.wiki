@@ -13,18 +13,16 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 | [PR review comment agent skill](PR-review-comment-Agent-Skill) | A readable template for review comments |
 | [Scrum Master agent skill](Scrum-Master-Agent-Skill) | Help the Scrum Master with task assignment, the task graph and the review groups |
 
-- **I prefer visual things.** Large blocks of text are tedious to read, and so some of these skills are what is left of those discussions.
-
 ## What I've learned about choice of AI model
 (still draft, updating)
 
-- **From what I heard on web and my own experience, models behave differently,** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
+- **From what I heard on web and my own experience, models do behave differently ** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
 - **Each one have their own charateristics**. 
   - People generally say that GPT performs very well for well-defined tasks, but often tend to be too defensive, and also its sentences feels too mechanical and a bit unnatural to me. Oh also great Computer Use on mac.
-  - Gemini has strong multimodal capabilities, generous usage limits, and a SOTA writing taste, most natural and human-friendly (from what I’ve heard, though I haven’t used it in a while). 
-  - Claude is also known for being very good at visuals in front-end work and games, so maybe that is why it communicates visually well too.
+  - Gemini has strong multimodal capabilities, generous usage limits, and a SOTA writing taste apparently (see TEXT ARENA), the most natural and human-friendly. Also have generous student discount :)
+  - Claude is . Also known for being very good at visuals in front-end work and games, so maybe that is why it communicates visually well too.
 I think everyone can find the assistant that fits their needs and tastes. 
-- Personally, I prefer Claude because best model, and I also use it for other things in my life, so I’ve simply stuck with it for everything. its answers feel better to me: colours, diagrams, and sentences that read well.
+- Personally, I prefer Claude, and I also use it for other things in my life, its answers feel better to me: colours, diagrams, and sentences that read well. I now enjoy more working within Claude ecosystem.
 - **My rule of thumb:** Opus 5.5 at medium or high effort usual tasks (discussion, coding and reviewing), Sonnet 5.5 medium/high only for small fixes.
 
 - **Agents also felt different** in different IDEs and workspaces. At the beginning I only used the Android Studio built-in Gemini chat. I am not sure about the details, but it felt like it gave me less choice and a less convenient experience. For example, it did not offer the latest Gemini models. Antigravity is a better choice if you work with Gemini.
