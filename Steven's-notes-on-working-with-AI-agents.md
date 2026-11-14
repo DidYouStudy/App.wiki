@@ -1,10 +1,10 @@
 # Steven's notes on working with AI agents
 
-> **Personal and still evolving.** This is how I currently work with AI agents, and the skills that came out of it. It is not a rule for the team: take what helps, change what doesn't, and tell me what to improve.
+> **Personal and still evolving.** This is how I currently work with AI agents, and the skills that came out of it. Take what helps, change what doesn't, and tell me what to improve.
 
 ## My skills
 
-I did not have explicit skills at first. Then I realized I was repeating the same things to the agent over and over. Thanks to my teammates' feedback, I took the time to write them down as explicit files, so they can be reused and shared.
+I did not have explicit skills at first. Then I realized I might be repeating the same things to the agent over and over. Thanks to my teammates' feedback, I took the time to write them down as explicit files, so they can be reused and shared.
 
 | Skill | What it helps with |
 |---|---|
