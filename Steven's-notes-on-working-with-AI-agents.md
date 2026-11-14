@@ -1,4 +1,5 @@
 # Steven's notes on working with AI agents
+(Outdated, currently updating)
 
 > **Personal and still evolving.** This is how I currently work with AI agents, and the skills that came out of it. Take what helps, change what doesn't, and tell me what to improve.
 
@@ -13,14 +14,16 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 | [PR review comment agent skill](PR-review-comment-Agent-Skill) | A readable template for review comments |
 | [Scrum Master agent skill](Scrum-Master-Agent-Skill) | Help the Scrum Master with task assignment, the task graph and the review groups |
 
-## What I've learned about choice of AI model
+## Models & Agents choice
 (still draft, updating)
 
 - **From what I heard on web and my own experience, models do behave differently ** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
 - **Each one have their own charateristics**. 
-  - People generally say that GPT performs very well for well-defined tasks, but often tend to be too defensive, and also its sentences feels too mechanical and a bit unnatural to me. Oh also great Computer Use on mac.
-  - Gemini has strong multimodal capabilities, generous usage limits, and a SOTA writing taste apparently (see TEXT ARENA), the most natural and human-friendly. Also have generous student discount :)
-  - Claude is . Also known for being very good at visuals in front-end work and games, so maybe that is why it communicates visually well too.
+  - **GPT (OpenAI)**: Widely praised for excelling at well-defined backend tasks, deep scientific knowledge, and strong Computer Use capabilities on macOS. However, its prose can sometimes feel overly defensive, mechanical, and slightly unnatural.
+  - **Gemini (Google)**: Stands out for its strong multimodal capabilities, generous usage limits (plus a great student discount), and a remarkably natural, human-friendly writing style—consistently ranking at the top of Text Arena. Their latest frontier lineup (Carbon, Argon, Hydrogen) has also become fiercely competitive.
+  - **Claude (Anthropic):** Widely praised among developers for both back-end logic and front-end visuals. A big part of the appeal is the harness (Claude Code, especially the CLI)—it feels very mature, communicates clearly, and has powerful features like subagents and dynamic workflows (I'm still learning my way around them, though). For me personally, it's the ecosystem I enjoy working in the most.
+
+
 I think everyone can find the assistant that fits their needs and tastes. 
 - Personally, I prefer Claude, and I also use it for other things in my life, its answers feel better to me: colours, diagrams, and sentences that read well. I now enjoy more working within Claude ecosystem.
 - **My rule of thumb:** Opus 5.5 at medium or high effort usual tasks (discussion, coding and reviewing), Sonnet 5.5 medium/high only for small fixes.
