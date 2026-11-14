@@ -2,8 +2,6 @@
 
 > **Personal and still evolving.** This is how I currently work with AI agents, and the skills that came out of it. It is not a rule for the team: take what helps, change what doesn't, and tell me what to improve.
 
-Thank you to my teammates for your feedback. It is the reason these skills exist and are shared on the wiki, open to improvement.
-
 ## My skills
 
 I did not have explicit skills at first. Then I realized I was repeating the same things to the agent over and over. Thanks to my teammates' feedback, I took the time to write them down as explicit files, so they can be reused and shared.
@@ -14,8 +12,6 @@ I did not have explicit skills at first. Then I realized I was repeating the sam
 | [PR description agent skill](PR-description-Agent-Skill) | Clear, visual PR descriptions |
 | [PR review comment agent skill](PR-review-comment-Agent-Skill) | A readable template for review comments |
 | [Scrum Master agent skill](Scrum-Master-Agent-Skill) | Help the Scrum Master with task assignment, the task graph and the review groups |
-
-They are the current, temporary result of my work with Claude. The skills and this list may keep changing.
 
 ## Why they look the way they do
 
@@ -55,5 +51,11 @@ They are the current, temporary result of my work with Claude. The skills and th
 - **Trying the best models at least once was worth it for me,** to see what they can do. Many problems I had were solved just by using a bigger, better model, and that saved me a lot of time.
 - **Many early problems seem to have moved into the models and agents themselves.** Careful prompting, a custom harness and manual context handling were things I worried about, and the companies now handle a lot of that. When the agent felt like the bottleneck, trying another agent or model helped me more than adding workarounds.
 - This is only my experience, and it may not apply to everyone.
+
+## What I will learn next
+
+- multi-agent orchestration
+- explore and use some popular (and still useful) skills
+
 
 I am still exploring. Feedback and ideas are welcome.
