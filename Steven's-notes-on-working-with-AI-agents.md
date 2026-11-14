@@ -13,20 +13,22 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 | [PR review comment agent skill](PR-review-comment-Agent-Skill) | A readable template for review comments |
 | [Scrum Master agent skill](Scrum-Master-Agent-Skill) | Help the Scrum Master with task assignment, the task graph and the review groups |
 
-## Why they look the way they do
+- **I prefer visual things.** Large blocks of text are tedious to read, and so some of these skills are what is left of those discussions.
 
-- **I prefer visual things.** Large blocks of text are tedious to read.
-- **In my experience, GPT's writing** (for example in Codex) is not as good as Claude's. It feels too mechanical and a bit unnatural to me.
-- **I moved to Claude,** and its answers feel better to me: colours, diagrams, and sentences that read well. Claude is also known for being very good at visuals in front-end work and games, so maybe that is why it communicates visually well too. It may just be a personal bias.
-- **I told it my preferences,** again and again: bullet points, diagrams, sections. These skills are what is left of those discussions.
+## What I've learned about choice of AI model
+(still draft, updating)
 
-## Models and tools matter
+- **From what I heard on web and my own experience, models behave differently,** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
+- **Each one have their own charateristics**. 
+  - People generally say that GPT performs very well for well-defined tasks, but often tend to be too defensive, and also its sentences feels too mechanical and a bit unnatural to me. Oh also great Computer Use on mac.
+  - Gemini has strong multimodal capabilities, generous usage limits, and a SOTA writing taste, most natural and human-friendly (from what I’ve heard, though I haven’t used it in a while). 
+  - Claude is also known for being very good at visuals in front-end work and games, so maybe that is why it communicates visually well too.
+I think everyone can find the assistant that fits their needs and tastes. 
+- Personally, I prefer Claude because best model, and I also use it for other things in my life, so I’ve simply stuck with it for everything. its answers feel better to me: colours, diagrams, and sentences that read well.
+- **My rule of thumb:** Opus 5.5 at medium or high effort usual tasks (discussion, coding and reviewing), Sonnet 5.5 medium/high only for small fixes.
 
-- **In my experience, models behave differently,** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too.
-- **Claude is not the only good choice.** People generally say that GPT also performs very well, especially for well-defined tasks. Gemini has strong multimodal capabilities, generous usage limits, and a writing style that many find even more natural and human-friendly (from what I’ve heard, though I haven’t used it in a while). I think everyone can find the assistant that fits their needs and tastes. Personally, I prefer brainstorming with Claude, and I also use it for other things in my life, so I’ve simply stuck with it for everything.
 - **Agents also felt different** in different IDEs and workspaces. At the beginning I only used the Android Studio built-in Gemini chat. I am not sure about the details, but it felt like it gave me less choice and a less convenient experience. For example, it did not offer the latest Gemini models. Antigravity is a better choice if you work with Gemini.
-- **My setup:** the Claude Code desktop app, not a terminal interface. Its side panel shows not only code but also drafted messages and descriptions, and these days I give more space to the chat than to the code.
-- **My rule of thumb:** Sonnet for routine or deterministic work, Opus at medium or high effort for discussions and hard problems.
+- **My setup:** I used to work in Claude Desktop, now I'll try moving to cli to experiment agent orchestration. Also I forgot to stop GPT subscription, but anyway it turns out that it's still useful, but I would probably
 
 ## How I work
 
