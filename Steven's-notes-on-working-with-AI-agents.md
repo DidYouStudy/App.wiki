@@ -15,32 +15,34 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 | [Scrum Master agent skill](Scrum-Master-Agent-Skill) | Help the Scrum Master with task assignment, the task graph and the review groups |
 
 ## Models & Agents choice
-(still draft, updating)
 
-- **From what I heard on web and my own experience, models do behave differently ** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
+- **From what I heard on web and my own experience, models do behave differently** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
 - **Each one have their own charateristics**. 
   - **GPT (OpenAI)**: Widely praised for excelling at well-defined backend tasks, deep scientific knowledge, and strong Computer Use capabilities on macOS. However, its prose can sometimes feel overly defensive, mechanical, and slightly unnatural.
   - **Gemini (Google)**: Stands out for its strong multimodal capabilities, generous usage limits (plus a great student discount), and a remarkably natural, human-friendly writing style—consistently ranking at the top of Text Arena. Their latest frontier lineup (Carbon, Argon, Hydrogen) has also become fiercely competitive.
   - **Claude (Anthropic):** Widely praised among developers for both back-end logic and front-end visuals. A big part of the appeal is the harness (Claude Code, especially the CLI)—it feels very mature, communicates clearly, and has powerful features like subagents and dynamic workflows (I'm still learning my way around them, though). For me personally, it's the ecosystem I enjoy working in the most.
 
+I think everyone can find the assistant that fits their needs and tastes.
 
-I think everyone can find the assistant that fits their needs and tastes. 
-- Personally, I prefer Claude, and I also use it for other things in my life, its answers feel better to me: colours, diagrams, and sentences that read well. I now enjoy more working within Claude ecosystem.
-- **My rule of thumb:** Opus 5.5 at medium or high effort usual tasks (discussion, coding and reviewing), Sonnet 5.5 medium/high only for small fixes.
+* Personally, I prefer Claude, and I also use it for other things in my life. Its answers just feel better to me—the formatting, diagrams, and natural phrasing read really well. Overall, I enjoy working within the Claude ecosystem the most (plus, Claude Pro's usage limits feel noticeably more durable than Codex on ChatGPT Plus). I've also tried Codex—it's pretty good too, though I'll probably cancel that subscription since I use Claude way more, and maybe replace it with Gemini (thanks to the student discount).
 
-- **Agents also felt different** in different IDEs and workspaces. At the beginning I only used the Android Studio built-in Gemini chat. I am not sure about the details, but it felt like it gave me less choice and a less convenient experience. For example, it did not offer the latest Gemini models. Antigravity is a better choice if you work with Gemini.
-- **My setup:** I used to work in Claude Desktop, now I'll try moving to cli to experiment agent orchestration. Also I forgot to stop GPT subscription, but anyway it turns out that it's still useful, but I would probably
+* My rule of thumb: Opus 5.5 at medium or high effort for usual tasks (discussions, coding, and reviewing), and Sonnet 5.5 (medium/high) only for small fixes.
+
+* Agents/Harnesses also feel different across IDEs and workspaces. At the beginning, I only used the built-in Gemini chat in Android Studio. I'm not sure about all the details, but it felt like it gave me fewer choices and a less convenient experience—for example, it didn't offer the latest Gemini models. Antigravity is clearly a better choice if you're working with Gemini.
+
+* My setup: I used to work in Claude Desktop, and now I'm moving to the CLI to experiment with agent orchestration and other features.
 
 ## How I work
 
-- **How much I discuss varies.** When I have time, I like to align my thinking with the model: I say what I want, discuss, and give feedback. When I run out of time, I just ask it to implement and that's it. It depends on the task and on my time.
-  - In my experience, when I only said "implement", design questions (MVVM, navigation, a provider, a factory) often did not come up on their own. Discussing at the beginning helped with those.
-- **I give context and try not to repeat myself.** I tell the agent to read the Scrum board, the PR and issue descriptions and the codebase itself, instead of explaining everything again.
-- **I dictate when possible,** because typing is slow and inefficient. Speech-to-text, not a live voice chat. Speaking is faster than typing and reading the answer is fast, which helps most when my idea is already clear.
-- **I can speak without much structure.** The model understands it and organizes it for me, so I don't have to, and that saves a lot of time.
-- **I discuss first, but it is not always long.** When something is unclear, ambiguous, obscure or needs investigation, I spend more time on it. Once the initial discussion is done, I mostly let the agent go and see what it does, because it usually does well.
-- **I ask more where I don't understand the mechanics.** For example Firestore's offline behavior: I keep asking until I understand what is going on.
-- **I review with a more capable agent in a fresh context:** high reasoning effort, or Opus. I tried two smaller sub-agents for reviewing, and the result was not very good.
+- **Finding the balance on upfront discussion:** There's no clear boundary for how deep to discuss before coding, and I'm still experimenting with it. Discussing every detail in the abstract is tough without code in front of you—and for routine plumbing (like wiring or standard repository implementations), talking through every line takes longer than just writing it. For those clear tasks, I let the agent read the sprint ticket, give a short summary, and implement while I review the code at the end. I save the deeper upfront discussions for core design decisions—like shaping our calendar Event data class or figuring out offline behavior—where I'll investigate with the agent and open PRs to align with teammates first.
+- **Dictate messy thoughts, read clean output (highest I/O throughput):** Whenever possible, I use speech-to-text (not live voice chat). Speaking unstructured thoughts and quickly reading the model's organized response gives me the highest input/output throughput—especially when my idea is already clear. I don't have to waste time structuring my sentences beforehand, which saves a ton of effort.
+- **Let AI handle PR descriptions & team communication:** Instead of writing or editing PR descriptions manually, I let the agent draft them using our PR description skill (linked on this page) and just tell it what to tweak—like adding more visuals or clarifying a point.
+- **Dig deeper into unfamiliar mechanics:** Whenever I hit something I don't fully understand under the hood—like Firestore's offline behavior—I keep asking follow-up questions until I actually grasp how it works.
+- **Code review, ownership & testing:**
+  - _Fresh-context review:_ Since I already implement with Opus, I spin up a fresh session with Opus (high effort) to review without bias—I tried two smaller subagents once and the results weren't great. I have it sort findings by priority so I can cherry-pick what actually matters (usually P0, P1, and a few P2s), and I use the PR review comment skill on this page when reviewing teammates' PRs.
+  - _Balancing ownership:_ When we aren't pressed for time, I actually enjoy digging into detailed code reviews. Lately, though, with heavier sprints and less time and energy to dissect everything, I've caught myself skimming over complex logic more than I'd like—something I want to be more intentional about going forward.
+  - _Testing & next experiments:_ I used to let the same agent write tests after the implementation, though recently I've started having it write tests before coding—especially when the interfaces are already defined. That said, applying TDD blindly isn't great, so I still need to refine how I use it. Right now, I don't closely track every edge case the agent covers, and I realize I'm missing a clear mental model or checklist of common Android edge cases (e.g., offline/online transitions, screen rotation, spamming buttons). We don't have a team-wide edge-case checklist yet, which might actually be a great thing to put together. Beyond that, I want to take some time to explore stronger verification techniques—like mutation testing—to build higher confidence in our test suite.
+
 
 ## No silver bullet
 
