@@ -15,12 +15,10 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 
 ## Why they look the way they do
 
-- **I prefer visual things.** Large blocks of text are tedious for me to read.
+- **I prefer visual things.** Large blocks of text are tedious to read.
 - **In my experience, GPT's writing** (for example in Codex) is not as good as Claude's. It feels too mechanical and a bit unnatural to me.
 - **I moved to Claude,** and its answers feel better to me: colours, diagrams, and sentences that read well. Claude is also known for being very good at visuals in front-end work and games, so maybe that is why it communicates visually well too. It may just be a personal bias.
 - **I told it my preferences,** again and again: bullet points, diagrams, sections. These skills are what is left of those discussions.
-- **Claude has memory,** so my preferences carry over between sessions. This may differ from other tools: I am not sure whether Copilot or the Android Studio Gemini chat have one (Antigravity does).
-- So "better" here means better *for me*. Your taste may well be different.
 
 ## Models and tools matter
 
@@ -56,6 +54,7 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 
 - multi-agent orchestration
 - explore and use some popular (and still useful) skills
+- …
 
 
 I am still exploring. Feedback and ideas are welcome.
