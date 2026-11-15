@@ -23,9 +23,7 @@ You can access it using this [link](https://www.figma.com/design/6Gggv7H9nuavBmq
 ### Architecture Design
 You can access the architecture design of the app in the same Figma project, or using the following [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=127-449&t=cvg3umobGP4bajTg-1).
 
-<img width="2160" alt="Architecture Design" src="https://github.com/user-attachments/assets/58e05ea7-4753-4870-870c-c6fa6389a126" />
-
-
+<img width="32768" height="16853" alt="DidYouStudy_" src="https://github.com/user-attachments/assets/764abb8f-f4a2-49f4-81e4-6cf984e05100" />
 
 ### M1
 You can access the APK deliverable for the M1 deadline in the Artifacts section of the following [run](https://github.com/DidYouStudy/App/actions/runs/38747832194).
