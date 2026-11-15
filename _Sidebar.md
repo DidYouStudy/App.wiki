@@ -8,6 +8,8 @@
 **Design**
 - [Figma](Home#figma)
 - [Architecture](Home#architecture-design)
+
+**Releases**
 - [M1 APK](Home#m1)
 - [M2 APK](Home#m2)
 
