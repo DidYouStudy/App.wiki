@@ -21,11 +21,11 @@ Group sessions, the calendar and the dashboard work fully and show the right dat
 | Task | Owner | Depends on |
 |---|---|---|
 | #300 Unique username in the profile (fixes "Unknown host") | Arthur | |
-| Show who joined a group session (new) | Arthur | #300 for real names |
+| Edit my username in Settings (new) | Arthur | #300 |
 | #299 Missing filter rows in the sheet | Loïs | |
 | Show progress on join and leave (new) | Loïs | |
 | #304 Group sessions in the Calendar | Steven | (in review) |
-| #273 Keep host names fresh | Steven | #300 |
+| Show who joined a group session (new) | Steven | #300 for real names |
 | #71 Sessions on the dashboard (replaces the empty list) | Daniel | #303 (done) |
 | #310 My location on the map | Daniel | |
 | #77 Current session on the dashboard | Yuhan | #71 (start with a fake) |
@@ -49,9 +49,7 @@ The app stays useful without a connection.
 | Task | Theme | Suggested | Depends on |
 |---|---|---|---|
 | #76 Compute weekly study statistics | Statistics (the one new feature) | Tudor | #303 (done) |
-| Show my cached profile offline (new) | Offline | Yuhan | #300, same approach as #234 |
-
-#75 (show the statistics on the dashboard) follows #76 in Sprint 7.
+| #75 Show weekly stats on the dashboard | Statistics | Daniel | #76, #71 |
 
 ### Small fixes, for anyone
 
@@ -84,11 +82,11 @@ gantt
     299 Missing filter rows              :p7, 2026-11-15, 2026-11-17
     Join and leave progress              :p8, 2026-11-16, 2026-11-18
     Who joined a session                 :p9, 2026-11-16, 2026-11-19
-    273 Fresh host names                 :p10, 2026-11-17, 2026-11-19
+    Edit my username                     :p12, after p2, 2026-11-19
     77 Current session                   :p11, 2026-11-16, 2026-11-19
   section Extra
     76 Weekly statistics                 :x1, 2026-11-17, 2026-11-19
-    Cached profile offline               :x2, 2026-11-17, 2026-11-19
+    75 Stats on the dashboard            :x2, after x1, 2026-11-19
   section Offline
     234 Preferences offline              :active, o1, 2026-11-13, 2026-11-17
     305 Cached group sessions            :crit, o2, 2026-11-15, 2026-11-17
@@ -106,7 +104,7 @@ Key dates:
 
 ## What we want to show at the Sprint review
 
-1. Group sessions: real host names, the participants list, every filter row, join and leave show their progress, and the map shows my location.
+1. Group sessions and profile: real host names, editing my username, the participants list, every filter row, join and leave show their progress, and the map shows my location.
 2. Calendar: joined group sessions appear next to my events.
 3. Dashboard: today's sessions and the current session instead of an empty card.
 4. Turn on airplane mode: cached group sessions are still listed, and join, leave, create and edit say "you're offline" instead of hanging.
@@ -117,6 +115,8 @@ Kept in **Tasks planned** for Sprint 7:
 
 | Task | Why it waits |
 |---|---|
-| #75 stats on the dashboard, weekly statistics screen, post-session feedback | Statistics start with #76 this Sprint |
-| #97 Profile picture, edit my username in Settings | New features with a new dependency (Firebase Storage) |
+| Weekly statistics screen, post-session feedback | Statistics start with #76 and #75 this Sprint |
+| #97 Profile picture | New feature with a new dependency (Firebase Storage) |
+| #273 Keep host names fresh | Only matters once people rename themselves, after the username edit ships |
+| Profile offline (#293) | Firestore already serves a cached profile offline; test it at the bug bash first |
 | #233 Server-side group session filtering | Would conflict with #305 in the same repository |
