@@ -23,7 +23,7 @@ Group sessions, the calendar and the dashboard work fully and show the right dat
 | #300 Unique username in the profile (fixes "Unknown host") | Arthur | |
 | Show who joined a group session (new) | Arthur | #300 for real names |
 | #299 Missing filter rows in the sheet | Loïs | |
-| Fix group session filter edge cases (new) | Loïs | |
+| Show progress on join and leave (new) | Loïs | |
 | #304 Group sessions in the Calendar | Steven | (in review) |
 | #273 Keep host names fresh | Steven | #300 |
 | #71 Sessions on the dashboard (replaces the empty list) | Daniel | #303 (done) |
@@ -40,7 +40,7 @@ The app stays useful without a connection.
 |---|---|---|
 | #234 Preferences offline | Yuhan | (in review) |
 | #305 Cached group sessions offline | Maria | |
-| #306 Block group session actions offline | Maria | #305 |
+| #306 Block group session actions offline | Maria | #305, join and leave progress |
 
 ### 3. Two extra tasks, for whoever finishes first
 
@@ -62,6 +62,7 @@ Under 100 lines, so they do not count as a significant PR, but they are good for
 | Delete the unused `SessionPlaceResolver` and `groupByRoom` | `RoomSessions.kt:28` |
 | TalkBack does not say whether List or Map is selected | List/Map switch, `GroupSessionScreen.kt` |
 | #280 (Yuhan) has waited for a review since 12 Nov | needs a reviewer and a linked issue |
+| Distance filter keeps sessions it cannot place (old data only); "m"/"km" not in strings.xml | `GroupSessionsViewModel.kt:531`, `:592-594` |
 | #111 CI flakiness, #128 profile error message, #209 double "Save" test | see each issue |
 
 ## Timeline
@@ -81,7 +82,7 @@ gantt
     310 My location on the map           :active, p5, 2026-11-13, 2026-11-17
     71 Sessions on the dashboard         :crit, p6, 2026-11-15, 2026-11-18
     299 Missing filter rows              :p7, 2026-11-15, 2026-11-17
-    Filter edge cases                    :p8, after p7, 2026-11-19
+    Join and leave progress              :p8, 2026-11-16, 2026-11-18
     Who joined a session                 :p9, 2026-11-16, 2026-11-19
     273 Fresh host names                 :p10, 2026-11-17, 2026-11-19
     77 Current session                   :p11, 2026-11-16, 2026-11-19
@@ -105,7 +106,7 @@ Key dates:
 
 ## What we want to show at the Sprint review
 
-1. Group sessions: real host names, the participants list, every filter row, the distance filter hides sessions it cannot place, and the map shows my location.
+1. Group sessions: real host names, the participants list, every filter row, join and leave show their progress, and the map shows my location.
 2. Calendar: joined group sessions appear next to my events.
 3. Dashboard: today's sessions and the current session instead of an empty card.
 4. Turn on airplane mode: cached group sessions are still listed, and join, leave, create and edit say "you're offline" instead of hanging.
