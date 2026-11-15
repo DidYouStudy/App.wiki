@@ -42,14 +42,16 @@ The app stays useful without a connection.
 | #305 Cached group sessions offline | Maria | |
 | #306 Block group session actions offline | Maria | #305 |
 
-### 3. Stretch: statistics
+### 3. Two extra tasks, for whoever finishes first
 
-Only once your two tasks are ready for review.
+16 tasks in total: 2 per person, plus these two once your own are ready for review.
 
-| Task | Depends on |
-|---|---|
-| #76 Compute weekly study statistics | #303 (done) |
-| #75 Show weekly stats on the dashboard | #76, #71 |
+| Task | Theme | Suggested | Depends on |
+|---|---|---|---|
+| #76 Compute weekly study statistics | Statistics (the one new feature) | Tudor | #303 (done) |
+| Show my cached profile offline (new) | Offline | Yuhan | #300, same approach as #234 |
+
+#75 (show the statistics on the dashboard) follows #76 in Sprint 7.
 
 ### Small fixes, for anyone
 
@@ -83,6 +85,9 @@ gantt
     Who joined a session                 :p9, 2026-11-16, 2026-11-19
     273 Fresh host names                 :p10, 2026-11-17, 2026-11-19
     77 Current session                   :p11, 2026-11-16, 2026-11-19
+  section Extra
+    76 Weekly statistics                 :x1, 2026-11-17, 2026-11-19
+    Cached profile offline               :x2, 2026-11-17, 2026-11-19
   section Offline
     234 Preferences offline              :active, o1, 2026-11-13, 2026-11-17
     305 Cached group sessions            :crit, o2, 2026-11-15, 2026-11-17
@@ -111,6 +116,6 @@ Kept in **Tasks planned** for Sprint 7:
 
 | Task | Why it waits |
 |---|---|
-| Weekly statistics screen, post-session feedback | New features; statistics start with the stretch tasks above |
+| #75 stats on the dashboard, weekly statistics screen, post-session feedback | Statistics start with #76 this Sprint |
 | #97 Profile picture, edit my username in Settings | New features with a new dependency (Firebase Storage) |
 | #233 Server-side group session filtering | Would conflict with #305 in the same repository |
