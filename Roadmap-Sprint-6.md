@@ -21,11 +21,11 @@ Group sessions, the calendar and the dashboard work fully and show the right dat
 | Task | Owner | Depends on |
 |---|---|---|
 | #300 Unique username in the profile (fixes "Unknown host") | Arthur | |
-| Edit my username in Settings (new) | Arthur | #300 |
+| #322 Edit my username in Settings | Arthur | #300 |
 | #299 Missing filter rows in the sheet | Loïs | |
-| Show progress on join and leave (new) | Loïs | |
+| #321 Show progress on join and leave | Loïs | |
 | #304 Group sessions in the Calendar | Steven | (in review) |
-| Show who joined a group session (new) | Steven | #300 for real names |
+| #319 Show who joined a group session | Steven | #300 for real names |
 | #71 Sessions on the dashboard (replaces the empty list) | Daniel | #303 (done) |
 | #310 My location on the map | Daniel | |
 | #77 Current session on the dashboard | Yuhan | #71 (start with a fake) |
@@ -40,7 +40,7 @@ The app stays useful without a connection.
 |---|---|---|
 | #234 Preferences offline | Yuhan | (in review) |
 | #305 Cached group sessions offline | Maria | |
-| #306 Block group session actions offline | Maria | #305, join and leave progress |
+| #306 Block group session actions offline | Maria | #305, #321 |
 
 ### 3. Two extra tasks, for whoever finishes first
 
@@ -49,7 +49,7 @@ The app stays useful without a connection.
 | Task | Theme | Suggested | Depends on |
 |---|---|---|---|
 | #76 Compute weekly study statistics | Statistics (the one new feature) | Tudor | #303 (done) |
-| #75 Show weekly stats on the dashboard | Statistics | Daniel | #76, #71 |
+| #75 Show weekly stats on the dashboard | Statistics | Tudor | #76, #71 |
 
 ### Small fixes, for anyone
 
@@ -80,9 +80,9 @@ gantt
     310 My location on the map           :active, p5, 2026-11-13, 2026-11-17
     71 Sessions on the dashboard         :crit, p6, 2026-11-15, 2026-11-18
     299 Missing filter rows              :p7, 2026-11-15, 2026-11-17
-    Join and leave progress              :p8, 2026-11-16, 2026-11-18
-    Who joined a session                 :p9, 2026-11-16, 2026-11-19
-    Edit my username                     :p12, after p2, 2026-11-19
+    321 Join and leave progress          :p8, 2026-11-16, 2026-11-18
+    319 Who joined a session             :p9, 2026-11-16, 2026-11-19
+    322 Edit my username                 :p12, after p2, 2026-11-19
     77 Current session                   :p11, 2026-11-16, 2026-11-19
   section Extra
     76 Weekly statistics                 :x1, 2026-11-17, 2026-11-19
