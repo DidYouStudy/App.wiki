@@ -1,6 +1,6 @@
 # Task graph: Sprint 6
 
-Sprint 6: **Task graph** | [Review groups](Review-Groups-Sprint-6)
+Sprint 6: [Roadmap](Roadmap-Sprint-6) | **Task graph** | [Review groups](Review-Groups-Sprint-6)
 
 Sprint dates: Fri 13 Nov to Fri 20 Nov 2026, 9AM. [All Sprints and how to update](Task-Dependency-Graph)
 
