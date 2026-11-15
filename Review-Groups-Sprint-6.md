@@ -36,19 +36,21 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
-| Yuhan | 2 | - | - | - | - |
-| Tudor | 1 | - | - | - | - |
-| Maria | 1 | - | - | - | - |
-| Loïs | 2 | - | - | - | - |
-| Daniel | 2 | - | - | - | - |
-| Arthur | 1 | - | - | - | - |
-| Steven | 1 | - | - | - | - |
+| Yuhan | 2 | [#318](https://github.com/DidYouStudy/App/pull/318) (waiting review) | #77 (planned) | - | - |
+| Tudor | 1 | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#312](https://github.com/DidYouStudy/App/pull/312) (waiting review) | - | - |
+| Maria | 1 | #305 (planned) | #306 (planned) | [#317](https://github.com/DidYouStudy/App/pull/317) (in progress) | - |
+| Loïs | 2 | #299 (planned) | #321 (planned) | - | - |
+| Daniel | 2 | #71 (planned) | #310 (planned) | - | - |
+| Arthur | 1 | [#320](https://github.com/DidYouStudy/App/pull/320) (draft) | #322 (planned) | - | - |
+| Steven | 1 | [#317](https://github.com/DidYouStudy/App/pull/317) (waiting review) | #319 (planned) | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | - |
 
 Last updated: 2026-11-15. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
 - **(planned):** the PR does not exist yet.
+- **(draft):** the PR is open as a draft, not ready for review yet.
+- **(in progress):** the review has started (comments) but is not submitted yet.
 - **(suggested):** the Scrum Master proposed this review and it is not done yet.
 - **(to be confirmed):** the entry is not definitive: it may not count for this Sprint, and the team will check.
 

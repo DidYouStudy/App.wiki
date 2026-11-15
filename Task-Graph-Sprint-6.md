@@ -12,32 +12,38 @@ Assignees are flexible and can change during the Sprint.
 
 ```mermaid
 graph LR
-  subgraph GRP["Group sessions"]
+  subgraph FIX["Fix and polish"]
+    I300["#300 Unique username<br/>Arthur"]:::active
+    I322["#322 Edit username in Settings<br/>Arthur"]:::blocked
+    I319["#319 Who joined a group session<br/>Steven"]:::ready
+    I304["#304 Group sessions in the Calendar<br/>Steven"]:::active
     I299["#299 Missing filter rows<br/>Loïs"]:::ready
-    I300["#300 Unique username<br/>Arthur"]:::ready
-  end
-  subgraph CAL["Calendar and Dashboard"]
-    I303["#303 Combine events and joined sessions<br/>Tudor"]:::ready
-    I304["#304 Group sessions in the Calendar<br/>Steven"]:::blocked
-    I71["#71 Weekly sessions on the dashboard<br/>Daniel"]:::blocked
+    I321["#321 Join and leave progress<br/>Loïs"]:::ready
+    I71["#71 Sessions on the dashboard<br/>Daniel"]:::ready
     I77["#77 Current session on the dashboard<br/>Yuhan"]:::blocked
+    I310["#310 My location on the map<br/>Daniel"]:::active
+    I311["#311 Extract the top app bars<br/>Tudor"]:::active
+    I303["#303 Combine events and joined sessions<br/>Tudor"]:::done
   end
   subgraph OFF["Offline"]
+    I234["#234 Preferences offline<br/>Yuhan"]:::active
     I305["#305 Cached group sessions offline<br/>Maria"]:::ready
-    I306["#306 Block group session actions offline<br/>Unassigned"]:::blocked
-    I234["#234 Preferences offline<br/>Yuhan"]:::ready
+    I306["#306 Block group session actions offline<br/>Maria"]:::blocked
   end
-  subgraph PRF["Profile and Settings"]
-    I97["#97 Profile picture cloud storage<br/>Unassigned"]:::ready
-  end
-  subgraph TST["Tests and Quality"]
-    I111["#111 Fix CI flakiness<br/>Unassigned"]:::ready
+  subgraph EXT["Extra, if time: statistics"]
+    I76["#76 Weekly study statistics<br/>Unassigned"]:::ready
+    I75["#75 Stats on the dashboard<br/>Unassigned"]:::blocked
   end
   I303 --> I304
   I303 --> I71
   I71 --> I77
+  I300 --> I322
+  I300 -.-> I319
   I305 --> I306
-  I299 -.-> I305
+  I321 --> I306
+  I299 -.-> I321
+  I76 --> I75
+  I71 --> I75
   classDef active fill:#ffd9b0,stroke:#d9742b,color:#4a2406
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
@@ -61,45 +67,54 @@ graph TB
   subgraph P0["Loïs, SM"]
     direction LR
     I299["#299 Missing filter rows (planned) ⭐"]:::frontend
-    I299
+    I321["#321 Join and leave progress (planned)"]:::frontend
+    I299 ~~~ I321
   end
   subgraph P1["Tudor"]
     direction LR
-    I303["#303 Combine events and joined sessions (planned) ⭐"]:::backend
-    I303
+    I303["#303 Combine events and sessions, PR #316 ✅"]:::backend
+    I311["#311 Extract top app bars, PR #312 (waiting review)"]:::quality
+    I303 ~~~ I311
   end
   subgraph P2["Arthur"]
     direction LR
-    I300["#300 Unique username (planned) ⭐"]:::backend
-    I300
+    I300["#300 Unique username, PR #320 (draft) 🚧"]:::backend
+    I322["#322 Edit username in Settings (planned) ⭐"]:::wiring
+    I300 ~~~ I322
   end
   subgraph P3["Steven, PO"]
     direction LR
-    I304["#304 Group sessions in the Calendar (planned) ⭐"]:::frontend
-    I304
+    I304["#304 Group sessions in the Calendar, PR #317 (waiting review)"]:::frontend
+    I319["#319 Who joined a group session (planned) ⭐"]:::frontend
+    I304 ~~~ I319
   end
   subgraph P4["Maria"]
     direction LR
     I305["#305 Cached group sessions offline (planned) ⭐"]:::backend
-    I305
+    I306["#306 Block group session actions offline (planned)"]:::frontend
+    I305 ~~~ I306
   end
   subgraph P5["Daniel"]
     direction LR
-    I71["#71 Weekly sessions on the dashboard (planned) ⭐"]:::frontend
-    I71
+    I313["#313 CI emulator size, PR #314 ✅ (under 100 lines)"]:::quality
+    I310["#310 My location on the map 🚧"]:::frontend
+    I71["#71 Sessions on the dashboard (planned) ⭐"]:::frontend
+    I313 ~~~ I310 ~~~ I71
   end
   subgraph P6["Yuhan"]
     direction LR
-    I234["#234 Preferences offline (planned) ⭐"]:::backend
-    I77["#77 Current session on the dashboard (planned)"]:::frontend
-    I234 ~~~ I77
+    I234["#234 Preferences offline, PR #318 (waiting review)"]:::backend
+    I77["#77 Current session on the dashboard (planned) ⭐"]:::frontend
+    I173["#173 AGENTS.md, PR #289 (Sprint 5, waiting review)"]:::team
+    I234 ~~~ I77 ~~~ I173
   end
   subgraph P7["Not assigned yet"]
     direction LR
-    I306["#306 Block group session actions offline"]:::frontend
-    I97["#97 Profile picture cloud storage"]:::frontend
+    I76["#76 Weekly study statistics (extra)"]:::backend
+    I75["#75 Stats on the dashboard (extra)"]:::frontend
     I111["#111 Fix CI flakiness"]:::quality
-    I306 ~~~ I97 ~~~ I111
+    I97["#97 Profile picture (back to Tasks planned)"]:::later
+    I76 ~~~ I75 ~~~ I111 ~~~ I97
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -112,8 +127,8 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I299,I303,I300,I305,I77,I306,I97,I111 small
-  class I304,I71,I234 medium
+  class I299,I303,I311,I300,I322,I319,I305,I306,I313,I310,I77,I173,I76,I75,I111 small
+  class I321,I304,I71,I234 medium
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
