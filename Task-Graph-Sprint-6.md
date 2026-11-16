@@ -13,37 +13,37 @@ Assignees are flexible and can change during the Sprint.
 ```mermaid
 graph LR
   subgraph FIX["Fix and polish"]
+    I303["#303 Combine events and joined sessions<br/>Tudor"]:::done
+    I304["#304 Group sessions in the Calendar<br/>Steven"]:::done
     I300["#300 Unique username<br/>Arthur"]:::active
     I322["#322 Edit username in Settings<br/>Arthur"]:::blocked
-    I319["#319 Who joined a group session<br/>Steven"]:::ready
-    I304["#304 Group sessions in the Calendar<br/>Steven"]:::active
-    I299["#299 Missing filter rows<br/>Loïs"]:::ready
+    I319["#319 Who joined a group session<br/>Steven"]:::active
+    I299["#299 Missing filter rows<br/>Loïs"]:::active
     I321["#321 Join and leave progress<br/>Loïs"]:::ready
     I71["#71 Sessions on the dashboard<br/>Daniel"]:::ready
     I77["#77 Current session on the dashboard<br/>Yuhan"]:::blocked
     I310["#310 My location on the map<br/>Daniel"]:::active
     I311["#311 Extract the top app bars<br/>Tudor"]:::active
-    I303["#303 Combine events and joined sessions<br/>Tudor"]:::done
+    I325["#325 Group sessions in Event Details<br/>Unassigned"]:::ready
+    I327["#327 Calendar loading indicator<br/>Unassigned"]:::ready
   end
   subgraph OFF["Offline"]
     I234["#234 Preferences offline<br/>Yuhan"]:::active
     I305["#305 Cached group sessions offline<br/>Maria"]:::ready
     I306["#306 Block group session actions offline<br/>Maria"]:::blocked
-  end
-  subgraph EXT["Extra, if time: statistics"]
-    I76["#76 Weekly study statistics<br/>Unassigned"]:::ready
-    I75["#75 Stats on the dashboard<br/>Unassigned"]:::blocked
+    I323["#323 Offline banner in the top bars<br/>Tudor"]:::ready
   end
   I303 --> I304
   I303 --> I71
   I71 --> I77
+  I304 --> I327
   I300 --> I322
   I300 -.-> I319
+  I319 -.-> I325
   I305 --> I306
   I321 --> I306
   I299 -.-> I321
-  I76 --> I75
-  I71 --> I75
+  I311 -.-> I323
   classDef active fill:#ffd9b0,stroke:#d9742b,color:#4a2406
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
@@ -66,15 +66,16 @@ This shows what is assigned **so far**, not final workload. Code work is shown a
 graph TB
   subgraph P0["Loïs, SM"]
     direction LR
-    I299["#299 Missing filter rows (planned) ⭐"]:::frontend
-    I321["#321 Join and leave progress (planned)"]:::frontend
+    I299["#299 Missing filter rows, PR #324 (approved)"]:::frontend
+    I321["#321 Join and leave progress (planned) ⭐"]:::frontend
     I299 ~~~ I321
   end
   subgraph P1["Tudor"]
     direction LR
     I303["#303 Combine events and sessions, PR #316 ✅"]:::backend
     I311["#311 Extract top app bars, PR #312 (waiting review)"]:::quality
-    I303 ~~~ I311
+    I323["#323 Offline banner in the top bars (planned) ⭐"]:::frontend
+    I303 ~~~ I311 ~~~ I323
   end
   subgraph P2["Arthur"]
     direction LR
@@ -84,8 +85,8 @@ graph TB
   end
   subgraph P3["Steven, PO"]
     direction LR
-    I304["#304 Group sessions in the Calendar, PR #317 (waiting review)"]:::frontend
-    I319["#319 Who joined a group session (planned) ⭐"]:::frontend
+    I304["#304 Group sessions in the Calendar, PR #317 ✅"]:::frontend
+    I319["#319 Who joined a group session, PR #328 (waiting review)"]:::frontend
     I304 ~~~ I319
   end
   subgraph P4["Maria"]
@@ -110,11 +111,11 @@ graph TB
   end
   subgraph P7["Not assigned yet"]
     direction LR
-    I76["#76 Weekly study statistics (extra)"]:::backend
-    I75["#75 Stats on the dashboard (extra)"]:::frontend
-    I111["#111 Fix CI flakiness"]:::quality
+    I325["#325 Group sessions in Event Details (extra)"]:::backend
+    I327["#327 Calendar loading indicator (small fix)"]:::frontend
+    I111["#111 Fix CI flakiness (small fix)"]:::quality
     I97["#97 Profile picture (back to Tasks planned)"]:::later
-    I76 ~~~ I75 ~~~ I111 ~~~ I97
+    I325 ~~~ I327 ~~~ I111 ~~~ I97
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -127,8 +128,8 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I299,I303,I311,I300,I322,I319,I305,I306,I313,I310,I77,I173,I76,I75,I111 small
-  class I321,I304,I71,I234 medium
+  class I299,I303,I311,I323,I300,I322,I319,I305,I306,I313,I310,I77,I173,I327,I111 small
+  class I321,I304,I71,I234,I325 medium
 ```
 
 **Order:** each row reads left to right in suggested working order: what is already started, then what the next tasks depend on, then the rest.
