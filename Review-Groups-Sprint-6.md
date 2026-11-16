@@ -8,43 +8,50 @@ Everyone can edit this page (including the Scrum Master). Update your own row wh
 
 ## Groups
 
-The Scrum Master and Product Owner can regroup at the stand-up. Theses group are placeholder, not definitive
+Groups follow the code each person changes this Sprint, so reviewers already know the code they read, and people who change the same files review each other (which also helps agree on the merge order). The Scrum Master and Product Owner can regroup at the stand-up.
 
 ```mermaid
 graph TB
-  subgraph G1["Group 1"]
+  subgraph G1["Group 1: Group sessions"]
+    direction LR
+    Loïs
+    Maria
+    Steven
+    Loïs ~~~ Maria ~~~ Steven
+  end
+  subgraph G2["Group 2: Dashboard, profile and shared code"]
     direction LR
     Tudor
-    Arthur
-    Steven
-    Maria
-    Tudor ~~~ Arthur ~~~ Steven ~~~ Maria
-  end
-  subgraph G2["Group 2"]
-    direction LR
     Daniel
-    Loïs
     Yuhan
-    Daniel ~~~ Loïs ~~~ Yuhan
+    Arthur
+    Tudor ~~~ Daniel ~~~ Yuhan ~~~ Arthur
   end
   G1 ~~~ G2
 ```
 
+| Group | Members | Their tasks | Shared code |
+|---|---|---|---|
+| 1. Group sessions | Loïs, Maria, Steven | #299, #321, #305, #306, #304, #319 | `GroupSessionsViewModel`, group session screen and filter sheet |
+| 2. Dashboard, profile and shared code | Tudor, Daniel, Yuhan, Arthur | #303, #311, #71, #310, #234, #77, #300, #322 | Dashboard (#71 then #77, built on #303), profile and preferences, shared components |
+
+Groups are pools, not strict rules: a review across groups still counts.
+
 ## Progress
 
-Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet.
+Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet. Reviews marked *(suggested)* are a starting point: swap them at the stand-up if it suits you better, but keep one reviewer per PR.
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
-| Yuhan | 2 | [#318](https://github.com/DidYouStudy/App/pull/318) (waiting review) | #77 (planned) | - | - |
-| Tudor | 1 | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#312](https://github.com/DidYouStudy/App/pull/312) (waiting review) | - | - |
-| Maria | 1 | #305 (planned) | #306 (planned) | [#317](https://github.com/DidYouStudy/App/pull/317) (in progress) | - |
-| Loïs | 2 | #299 (planned) | #321 (planned) | - | - |
-| Daniel | 2 | #71 (planned) | #310 (planned) | - | - |
-| Arthur | 1 | [#320](https://github.com/DidYouStudy/App/pull/320) (draft) | #322 (planned) | - | - |
-| Steven | 1 | [#317](https://github.com/DidYouStudy/App/pull/317) (waiting review) | #319 (planned) | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | - |
+| Yuhan | 2 | [#318](https://github.com/DidYouStudy/App/pull/318) (waiting review) | #77 (planned) | #310 (suggested) | #322 (suggested) |
+| Tudor | 2 | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#312](https://github.com/DidYouStudy/App/pull/312) (waiting review) | [#320](https://github.com/DidYouStudy/App/pull/320) (suggested) | #71 (suggested) |
+| Maria | 1 | #305 (planned) | #306 (planned) | [#317](https://github.com/DidYouStudy/App/pull/317) (in progress) | #321 (suggested) |
+| Loïs | 1 | [#324](https://github.com/DidYouStudy/App/pull/324) (draft) | #321 (planned) | #305 (suggested) | #319 (suggested) |
+| Daniel | 2 | #71 (planned) | #310 (planned) | [#312](https://github.com/DidYouStudy/App/pull/312) (suggested) | #77 (suggested) |
+| Arthur | 2 | [#320](https://github.com/DidYouStudy/App/pull/320) (draft) | #322 (planned) | [#318](https://github.com/DidYouStudy/App/pull/318) (suggested) | #306 (suggested) |
+| Steven | 1 | [#317](https://github.com/DidYouStudy/App/pull/317) (waiting review) | #319 (planned) | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#324](https://github.com/DidYouStudy/App/pull/324) (suggested) |
 
-Last updated: 2026-11-15. The Scrum Master keeps this table up to date.
+Last updated: 2026-11-16. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
