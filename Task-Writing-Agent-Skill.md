@@ -10,15 +10,16 @@ Until Sprint 6, tasks had a Goal and Acceptance criteria, sometimes Coordination
 
 ## The standard
 
-Every task has six sections, in this order:
+Every task has six sections, in this order, plus a short warning block at the top when needed:
 
 | Section | What goes in it |
 |---|---|
+| **Before you start** (only when needed) | Two or three lines on open `Decision (PO)` items and blockers, so nobody misses them. |
 | **Goal** | What the user cannot do or sees wrong today, and what changes. Feat or fix. |
-| **Context** | Files and functions involved, what already exists and must be reused, the PRs and decisions that built it, the Figma frame, the tests to copy, the team rules that apply. Copied in, not only linked. |
-| **Size** | Low (180), Medium (300) or High (480); expected production and test lines; files that change and files that must not. |
+| **Context** | Files and exact function, composable and test tag names (no line numbers: they move), what already exists and must be reused, the PRs and decisions that built it, the Figma frame, the tests to copy, the team rules that apply. Copied in, not only linked. |
+| **Size** | Low (180), Medium (300) or High (480); the functions and composables to create or change; files that must not change; production and test lines as a range (a PR counts above 100 lines, stays under 1,000). |
 | **Out of scope** | What the task must not do, and where it belongs instead. |
-| **Acceptance criteria** | Numbered, testable checkboxes with real values; open product questions as `Decision (PO): ...`. |
+| **Acceptance criteria** | Numbered, testable checkboxes with real values; open product questions as `Decision (PO): ...` with the default the task ships with if nobody answers. |
 | **Coordination and blockers** | Blocked by, blocks, open PRs on the same files and the merge order. |
 
 ## Install
@@ -67,6 +68,19 @@ Do this first, on current `origin/main` (`git fetch origin main`):
 Every task issue uses these six sections, in this order. Write in English, in plain
 words, with short sentences.
 
+### 0. Before you start (only when needed)
+
+If the task has an open `Decision (PO)` or a blocker, start the issue with a short block,
+two or three lines at most, so a reviewer skimming the issue cannot miss them:
+
+```markdown
+> [!IMPORTANT]
+> **Before you start:** blocked by #317 (not merged). Open decision: which actions the
+> screen offers; this task ships with none.
+```
+
+Leave it out when there is nothing to flag. Do not repeat the rest of the issue in it.
+
 ### 1. Goal
 
 Two or three sentences: what the user cannot do or sees wrong today, and what changes
@@ -77,9 +91,10 @@ after this task. Say whether it is a new ability (feat) or a fix of wrong behavi
 Everything the implementer needs, copied into the issue rather than only linked,
 because an agent may not open links:
 
-- **Where the code is:** file paths and the names of the functions, classes or
-  composables involved. Add line numbers only as a hint ("around line 530"), since
-  they move.
+- **Where the code is:** file paths and the exact names of the functions (with their
+  parameters), classes, composables, state fields and test tags involved, so they can be
+  found with a search. **No line numbers:** they change with every merge while the issue
+  stays open for days. (Line numbers are fine in a PR review, which is tied to a commit.)
 - **What already exists and must be reused:** helpers, shared components, ViewModel
   functions, string resources, test fakes. Name them exactly.
 - **History:** the PRs and issues that built this part, each with one line on what it
@@ -95,10 +110,16 @@ because an agent may not open links:
 
 - Effort: **Low** (about 3 h, board value 180), **Medium** (about 5 h, 300) or
   **High** (about 8 h, 480). The highest of time, complexity and uncertainty sets it.
-- Expected lines: production and tests separately, for example "about 120 production
-  lines, 250 test lines".
-- Files that will change, and files that must not.
-- Over 1,000 lines or High with unknowns: split instead.
+- **What to create or change:** the functions, composables, state fields and test files,
+  by exact name ("add `EventDetailsViewModel.loadGroupSession`", "change
+  `CalendarEventCard`"). This is the most useful part for the implementer.
+- **Files that must not change**, when it matters.
+- **Lines, as a range:** production and tests separately, for example "100-200 production
+  lines, 200-300 test lines". It only checks the team rules: a PR counts as significant
+  above 100 changed lines, and stays under 1,000.
+- Over 1,000 lines, or High with unknowns: split instead. Do not split on the number of
+  files: an Android feature touches the screen, the ViewModel, strings.xml, Dimens and
+  tests even when it is small.
 
 ### 4. Out of scope
 
@@ -113,7 +134,11 @@ Numbered checkboxes. Each one is testable and concrete:
 - Real values, not vague words: "Study, Course, Exercise, Lab, Project, Exam, Other, in
   this order", not "all session types".
 - Normal path, empty and error states, signed-out, offline if relevant, boundaries.
-- Open product questions as their own line: `Decision (PO): ...`, with the options.
+- Open product questions as their own line: `Decision (PO): ...`, with the options and
+  **the default this task ships with if nobody answers** ("This task ships with none"),
+  so an implementer never waits or guesses. A decision that changes the work itself (what
+  to build, which data to store) must be answered before the task moves to the Sprint
+  Backlog; keep the task in Tasks planned until then.
 - Always a line for tests (what kind, which states) and one for the team rules
   (strings, tokens, previews, MVVM).
 
@@ -159,7 +184,10 @@ Read the issue as a weak agent seeing the repository for the first time, and ans
 - Would I know which existing helper to reuse instead of writing a new one?
 - Is every criterion testable with the values given?
 - Is anything I might be tempted to add listed in Out of scope?
-- Is any product rule invented rather than marked `Decision (PO)`?
+- Is any product rule invented rather than marked `Decision (PO)`? Does every
+  `Decision (PO)` give the default this task ships with?
+- Are open decisions and blockers in the "Before you start" block?
+- Is there any line number left? Replace it with a name.
 - Does the size match the criteria? If not, split or adjust.
 
 ## Example
@@ -174,10 +202,10 @@ progress on the button and offer "Retry" (fix of a confusing behaviour).
 - Join and leave are Firestore transactions in `GroupSessionsRepositoryFirestore`
   (`joinSession`, `leaveSession`): they wait for the server and never update the
   screen early.
-- `GroupSessionsViewModel.join` and `leave` (around lines 344-372) launch the request
-  and record nothing while it runs.
-- `GroupSessionScreen` shows errors in a snackbar with only "Dismiss"; a TODO near
-  line 201 asks for a retry state.
+- `GroupSessionsViewModel.join(sessionId: String)` and `leave(sessionId: String)` launch
+  the request and record nothing while it runs.
+- `GroupSessionScreen` shows errors in a snackbar with only "Dismiss" (the
+  `ERROR_DISMISS` test tag); a TODO above its `Scaffold` asks for a retry state.
 - The cards are shared by the list view and the map view (`GroupSessionMapContent`).
 - Tests to copy: `GroupSessionsViewModelTest` (fakes), `GroupSessionScreenTest`
   (Robolectric with fakes).
@@ -185,8 +213,11 @@ progress on the button and offer "Retry" (fix of a confusing behaviour).
   Firebase.
 
 ## Size
-Low (180). About 100 production lines, 150 test lines. Changes the ViewModel,
-the screen and the card; not the repository.
+Low (180). 100-150 production lines, 150-250 test lines.
+- Change: `GroupSessionsUiState` (sessions with an action in progress),
+  `GroupSessionsViewModel.join`, `leave` and a retry function, the card's join/leave
+  button, the error snackbar in `GroupSessionScreen`.
+- Must not change: `GroupSessionsRepository` and its Firestore implementation.
 
 ## Out of scope
 - Blocking actions while offline (#306, builds on this task).
