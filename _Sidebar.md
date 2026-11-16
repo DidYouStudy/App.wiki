@@ -43,3 +43,4 @@
 - [PR description agent skill](PR-description-Agent-Skill)
 - [PR review comment agent skill](PR-review-comment-Agent-Skill)
 - [Scrum Master agent skill](Scrum-Master-Agent-Skill)
+- [Task writing agent skill](Task-Writing-Agent-Skill)
