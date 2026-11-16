@@ -1,6 +1,6 @@
 # Review groups: Sprint 6
 
-Sprint 6: [Roadmap](Roadmap-Sprint-6) | [Task graph](Task-Graph-Sprint-6) | **Review groups**
+Sprint 6: [Task graph](Task-Graph-Sprint-6) | **Review groups**
 
 Each person needs **2 significant PRs** and **2 significant reviews** per Sprint. To make reviewing easy, we split into review groups. Anyone in a group can review any PR from the same group, so the groups are just pools of reviewers. A group can have three or four people, so reviews stay flexible.
 
