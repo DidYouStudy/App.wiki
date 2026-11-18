@@ -52,7 +52,7 @@ I think everyone can find the assistant that fits their needs and tastes.
 - **Trying the best models at least once is worth it** just to see what they are actually capable of. A lot of roadblocks I ran into disappeared simply by switching to a stronger model, which ended up saving me hours of frustration.
 - **Models and harnesses are absorbing the tricks we used to rely on.** Agents are smart enough now to infer your intent and plan on their own, so a lot of early prompt engineering, manual context tricks, and even popular custom skills/plugins are gradually becoming obsolete—providers naturally bake common workflows straight into the harness to make the tool easier for everyone. As the saying goes: "If you learn slowly enough, you don't have to learn."
 
-## What I'm Experimenting With Now (November 2026)
+## What I'm Experimenting With Now (Sprint 6, November 2026)
 
 > **Work in progress.** I'm trying this on my own tasks first. Nothing here is a team rule, and I'll update this section with what actually worked and what didn't.
 
@@ -74,7 +74,7 @@ I approve three times: the plan, the test scenarios, and the final change before
 
 **Why this mix of models?** Mostly from my own feeling and what I've read, not a benchmark:
 - **Claude Code + Opus as the coordinator:** the harness is very well suited to workflows: subagents, hooks, and even calling other CLIs like Codex. Opus also communicates clearly, better than GPT models in my experience, which matters most for planning, reviewing and explaining.
-- **Codex for implementation:** once the plan and tests are fixed, implementation is a well-defined task, which GPT models are known to be strong at.
+- **Codex CLI (GPT models) for implementation:** GPT models are known to be strong at backend work, and once the plan and tests are fixed, implementation is a well-defined task where that shows. Opus still writes the tests, so the model that implements is not the one that defines "done".
 - **Gemini as a reader:** in Text Arena and in feedback from other users, Gemini reads as more natural and human, with strong multimodal skills and broad world knowledge. So I'm trying it as a "cold reader" of the summaries meant for humans.
 - **Haiku for running checks:** cheap and fast for reading long test logs and reporting only the failures.
 
