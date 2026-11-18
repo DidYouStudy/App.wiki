@@ -15,8 +15,8 @@ graph LR
   subgraph FIX["Fix and polish"]
     I303["#303 Combine events and joined sessions<br/>Tudor"]:::done
     I304["#304 Group sessions in the Calendar<br/>Steven"]:::done
-    I300["#300 Unique username<br/>Arthur"]:::active
-    I322["#322 Edit username in Settings<br/>Arthur"]:::blocked
+    I300["#300 Unique username<br/>Arthur"]:::done
+    I322["#322 Edit username in Settings<br/>Arthur"]:::active
     I319["#319 Who joined a group session<br/>Steven"]:::active
     I299["#299 Missing filter rows<br/>Loïs"]:::active
     I321["#321 Join and leave progress<br/>Loïs"]:::ready
