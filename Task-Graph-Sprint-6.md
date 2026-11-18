@@ -79,8 +79,8 @@ graph TB
   end
   subgraph P2["Arthur"]
     direction LR
-    I300["#300 Unique username, PR #320 (draft) 🚧"]:::backend
-    I322["#322 Edit username in Settings (planned) ⭐"]:::wiring
+    I300["#300 Unique username, PR #320 ✅"]:::backend
+    I322["#322 Edit username in Settings (draft) 🚧"]:::wiring
     I300 ~~~ I322
   end
   subgraph P3["Steven, PO"]
