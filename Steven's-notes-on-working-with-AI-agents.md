@@ -22,7 +22,7 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 
 I think everyone can find the assistant that fits their needs and tastes.
 
-* Personally, I prefer Claude, and I also use it for other things in my life. Its answers just feel better to me—the formatting, diagrams, and natural phrasing read really well. Overall, I enjoy working within the Claude ecosystem the most (plus, Claude Pro's usage limits feel noticeably more durable than Codex on ChatGPT Plus). I've also tried Codex—it's pretty good too, though I'll probably cancel that subscription since I use Claude way more, and maybe replace it with Gemini (thanks to the student discount).
+* Personally, I prefer Claude, and I also use it for other things in my life. Its answers just feel better to me—the formatting, diagrams, and natural phrasing read really well, and it's the ecosystem I enjoy working in the most. That said, I'm no longer sticking to one: I'm now experimenting with mixing models in one workflow, giving each the part it's best at, to get more throughput out of the same time (see below).
 
 * My rule of thumb: Opus 5.5 at medium or high effort for usual tasks (discussions, coding, and reviewing), and Sonnet 5.5 (medium/high) only for small fixes.
 
@@ -52,11 +52,53 @@ I think everyone can find the assistant that fits their needs and tastes.
 - **Trying the best models at least once is worth it** just to see what they are actually capable of. A lot of roadblocks I ran into disappeared simply by switching to a stronger model, which ended up saving me hours of frustration.
 - **Models and harnesses are absorbing the tricks we used to rely on.** Agents are smart enough now to infer your intent and plan on their own, so a lot of early prompt engineering, manual context tricks, and even popular custom skills/plugins are gradually becoming obsolete—providers naturally bake common workflows straight into the harness to make the tool easier for everyone. As the saying goes: "If you learn slowly enough, you don't have to learn."
 
+## What I'm Experimenting With Now (November 2026)
+
+> **Work in progress.** I'm trying this on my own tasks first. Nothing here is a team rule, and I'll update this section with what actually worked and what didn't.
+
+I'm building one standard procedure for a feature, from the issue to the PR. Each model does what it's good (and cheap) at, and I stay the owner of the code.
+
+```mermaid
+flowchart TD
+  A["Issue"] --> B["Plan and discuss<br/>Opus + me"]
+  B --> C["Tests first, per slice<br/>Opus"]
+  C --> D["Implement<br/>Codex"]
+  D --> E["Format, lint, unit tests<br/>Haiku runs them"]
+  E -- "fail" --> D
+  E -- "pass" --> F["Review<br/>fresh Opus, high effort"]
+  F --> G["Ownership brief<br/>+ PR description"]
+  G --> H["Draft PR<br/>emulator tests on CI"]
+```
+
+I approve three times: the plan, the test scenarios, and the final change before it is pushed.
+
+**Why this mix of models?** Mostly from my own feeling and what I've read, not a benchmark:
+- **Claude Code + Opus as the coordinator:** the harness is very well suited to workflows: subagents, hooks, and even calling other CLIs like Codex. Opus also communicates clearly, better than GPT models in my experience, which matters most for planning, reviewing and explaining.
+- **Codex for implementation:** once the plan and tests are fixed, implementation is a well-defined task, which GPT models are known to be strong at.
+- **Gemini as a reader:** in Text Arena and in feedback from other users, Gemini reads as more natural and human, with strong multimodal skills and broad world knowledge. So I'm trying it as a "cold reader" of the summaries meant for humans.
+- **Haiku for running checks:** cheap and fast for reading long test logs and reporting only the failures.
+
+**What I'm trying in each step:**
+- **Planning:** the agent looks up the facts itself and only asks me for decisions, in rounds of numbered questions with a recommended answer for each, so I can often just say "yes".
+- **Testing:** tests come before the code, in 2–3 small slices (happy path first, then failures and edge cases) instead of all at once. I wrote a personal Android edge-case checklist (failures and offline, sign-out and account switch, rotation vs. process death, double taps, time boundaries like midnight). I also run mutation testing locally on the changed classes, to see whether the tests really catch bugs.
+- **Implementation:** once the plan and tests are fixed, Codex implements and is not allowed to change the tests. Formatting, lint and unit tests run locally; emulator tests only run on CI.
+- **Reviewing my own change:** a fresh Opus session at high effort checks it against the issue (missing or extra behavior) and our standards, and has to find the one fact that makes the change safe, then prove it by running code.
+- **Ownership and PR description:** instead of reading every line, I get an "ownership brief": what changed for the user, architecture changes, the data flow, every condition with the test that proves it, 2–4 places worth actually reading, and the impact on other branches plus follow-up ideas. The PR description keeps our template, with the long parts collapsed. I'm also trying Gemini as a "cold reader" that checks whether someone without our context understands the brief.
+- **Reviewing teammates' PRs:** a short brief first so I understand the PR, then a list of findings where I choose what to raise, a "What I checked" section at the end (tests, CI, whether I ran the app), and inline comments drafted as a pending GitHub review that I edit and submit myself.
+- **Guardrails:** small scripts and hooks instead of more instructions. For example, the agent cannot run `git add .` and has to ask before pushing.
+
+**Skills I'm trying from other people:**
+
+| From | Skills | How I use them |
+|---|---|---|
+| [pstack](https://github.com/backnotprop/pstack) | `teach`, `how`, `why`, `ketchup`, `unslop`, `bro` | Installed as they are: explain a PR or subsystem step by step, catch me up after a long run, cut AI-sounding prose |
+| [pstack](https://github.com/backnotprop/pstack) | `blast-radius`, `correct` | Ideas folded into my reviewer: find and prove the one fact a change is safe because of; turn repeated mistakes into checks |
+| [Matt Pocock's skills](https://github.com/mattpocock/skills) | `tdd`, `grilling`, `code-review`, `pr`, `retro`, `git-guardrails-claude-code` | Ideas folded into my procedure: tests in vertical slices, decision rounds with recommended answers, review against the spec and the standards, "one-way or two-way door" merge risk, retros, git safety hooks |
+| [Matt Pocock's skills](https://github.com/mattpocock/skills) | `writing-for-agents` | Reading: how to write skills and AGENTS.md that agents follow reliably |
+
 ## What I Want to Explore Next
-- Multi-agent orchestration (subagents, parallel workflows, and CLI setups)
-
-- Popular, high-leverage agent skills that actually hold up in day-to-day work
-
-- Stronger verification & testing workflows (like mutation testing and a shared Android edge-case checklist)
+- Whether this procedure is worth it after a few real tasks (time, usage limits, quality of the result)
+- Sharing what holds up with the team, such as the Android edge-case checklist and the "What I checked" section for reviews
+- Multi-agent orchestration beyond a single feature (parallel workflows)
 
 I'm still exploring and figuring things out as I go—feedback and ideas from everyone are always welcome!
