@@ -43,17 +43,19 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
-| Yuhan | 2 | [#318](https://github.com/DidYouStudy/App/pull/318) (waiting review) | #77 (planned) | #310 (suggested) | [#336](https://github.com/DidYouStudy/App/pull/336) (suggested) |
-| Tudor | 2 | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#312](https://github.com/DidYouStudy/App/pull/312) (waiting review) | [#320](https://github.com/DidYouStudy/App/pull/320)✅ | [#331](https://github.com/DidYouStudy/App/pull/331) (in progress) |
-| Maria | 1 | [#331](https://github.com/DidYouStudy/App/pull/331) (waiting review) | #306 (planned) | [#317](https://github.com/DidYouStudy/App/pull/317)✅ | #321 (suggested) |
-| Loïs | 1 | [#324](https://github.com/DidYouStudy/App/pull/324)✅ | #321 (planned) | #305 (suggested) | [#328](https://github.com/DidYouStudy/App/pull/328) (in progress) |
-| Daniel | 2 | #71 (planned) | #310 (planned) | [#312](https://github.com/DidYouStudy/App/pull/312) (suggested) | #77 (suggested) |
+| Yuhan | 2 | [#318](https://github.com/DidYouStudy/App/pull/318)✅ | #77 (planned) | #310 (suggested) | [#336](https://github.com/DidYouStudy/App/pull/336) (suggested) |
+| Tudor | 2 | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#312](https://github.com/DidYouStudy/App/pull/312) (changes requested) | [#320](https://github.com/DidYouStudy/App/pull/320)✅ | [#331](https://github.com/DidYouStudy/App/pull/331)✅ |
+| Maria | 1 | [#331](https://github.com/DidYouStudy/App/pull/331)✅ | [#332](https://github.com/DidYouStudy/App/pull/332)✅ | [#317](https://github.com/DidYouStudy/App/pull/317)✅ | [#340](https://github.com/DidYouStudy/App/pull/340) (suggested) |
+| Loïs | 1 | [#324](https://github.com/DidYouStudy/App/pull/324)✅ | [#340](https://github.com/DidYouStudy/App/pull/340) (waiting review) | #71 (suggested), maybe also [#350](https://github.com/DidYouStudy/App/pull/350) | [#328](https://github.com/DidYouStudy/App/pull/328)✅ |
+| Daniel | 2 | #71 (planned) | #310 (planned) | [#312](https://github.com/DidYouStudy/App/pull/312) (in progress) | #77 (suggested) |
 | Arthur | 2 | [#320](https://github.com/DidYouStudy/App/pull/320)✅ | [#336](https://github.com/DidYouStudy/App/pull/336) (draft) | [#318](https://github.com/DidYouStudy/App/pull/318)✅ | #306 (suggested) |
-| Steven | 1 | [#317](https://github.com/DidYouStudy/App/pull/317)✅ | [#328](https://github.com/DidYouStudy/App/pull/328) (changes requested) | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#324](https://github.com/DidYouStudy/App/pull/324)✅ |
+| Steven | 1 | [#317](https://github.com/DidYouStudy/App/pull/317)✅ | [#328](https://github.com/DidYouStudy/App/pull/328)✅ | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#324](https://github.com/DidYouStudy/App/pull/324)✅ |
 
-Also open: [#332](https://github.com/DidYouStudy/App/pull/332) and [#333](https://github.com/DidYouStudy/App/pull/333) (Maria, drafts, same task #305 as [#331](https://github.com/DidYouStudy/App/pull/331)), [#334](https://github.com/DidYouStudy/App/pull/334) (Tudor, draft, #323).
+Also open: [#333](https://github.com/DidYouStudy/App/pull/333) (Maria, approved, same task #305), [#334](https://github.com/DidYouStudy/App/pull/334) (Tudor, draft, #323), [#341](https://github.com/DidYouStudy/App/pull/341) (Steven, draft, #325), [#349](https://github.com/DidYouStudy/App/pull/349) (Arthur, draft, CI report), [#350](https://github.com/DidYouStudy/App/pull/350) (Yuhan, draft, profile picture).
 
-Last updated: 2026-11-17. The Scrum Master keeps this table up to date.
+Extra reviews (beyond the two per person): Tudor approved [#332](https://github.com/DidYouStudy/App/pull/332) and [#333](https://github.com/DidYouStudy/App/pull/333).
+
+Last updated: 2026-11-18. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
