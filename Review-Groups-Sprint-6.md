@@ -48,7 +48,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Maria | 1 | [#331](https://github.com/DidYouStudy/App/pull/331) (waiting review) | #306 (planned) | [#317](https://github.com/DidYouStudy/App/pull/317)✅ | #321 (suggested) |
 | Loïs | 1 | [#324](https://github.com/DidYouStudy/App/pull/324)✅ | #321 (planned) | #305 (suggested) | [#328](https://github.com/DidYouStudy/App/pull/328) (in progress) |
 | Daniel | 2 | #71 (planned) | #310 (planned) | [#312](https://github.com/DidYouStudy/App/pull/312) (suggested) | #77 (suggested) |
-| Arthur | 2 | [#320](https://github.com/DidYouStudy/App/pull/320)✅ | [#336](https://github.com/DidYouStudy/App/pull/336) (draft) | [#318](https://github.com/DidYouStudy/App/pull/318) (suggested) | #306 (suggested) |
+| Arthur | 2 | [#320](https://github.com/DidYouStudy/App/pull/320)✅ | [#336](https://github.com/DidYouStudy/App/pull/336) (draft) | [#318](https://github.com/DidYouStudy/App/pull/318)✅ | #306 (suggested) |
 | Steven | 1 | [#317](https://github.com/DidYouStudy/App/pull/317)✅ | [#328](https://github.com/DidYouStudy/App/pull/328) (changes requested) | [#316](https://github.com/DidYouStudy/App/pull/316)✅ | [#324](https://github.com/DidYouStudy/App/pull/324)✅ |
 
 Also open: [#332](https://github.com/DidYouStudy/App/pull/332) and [#333](https://github.com/DidYouStudy/App/pull/333) (Maria, drafts, same task #305 as [#331](https://github.com/DidYouStudy/App/pull/331)), [#334](https://github.com/DidYouStudy/App/pull/334) (Tudor, draft, #323).
