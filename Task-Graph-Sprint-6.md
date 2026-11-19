@@ -17,21 +17,24 @@ graph LR
     I304["#304 Group sessions in the Calendar<br/>Steven"]:::done
     I300["#300 Unique username<br/>Arthur"]:::done
     I322["#322 Edit username in Settings<br/>Arthur"]:::active
-    I319["#319 Who joined a group session<br/>Steven"]:::active
-    I299["#299 Missing filter rows<br/>Loïs"]:::active
-    I321["#321 Join and leave progress<br/>Loïs"]:::ready
-    I71["#71 Sessions on the dashboard<br/>Daniel"]:::ready
+    I319["#319 Who joined a group session<br/>Steven"]:::done
+    I299["#299 Missing filter rows<br/>Loïs"]:::done
+    I321["#321 Join and leave progress<br/>Loïs"]:::done
+    I71["#71 Sessions on the dashboard<br/>Daniel"]:::active
     I77["#77 Current session on the dashboard<br/>Yuhan"]:::blocked
     I310["#310 My location on the map<br/>Daniel"]:::active
-    I311["#311 Extract the top app bars<br/>Tudor"]:::active
-    I325["#325 Group sessions in Event Details<br/>Unassigned"]:::ready
-    I327["#327 Calendar loading indicator<br/>Unassigned"]:::ready
+    I311["#311 Extract the top app bars<br/>Tudor"]:::done
+    I325["#325 Group sessions in Event Details<br/>Steven"]:::active
+    I327["#327 Calendar loading indicator<br/>Steven"]:::ready
   end
   subgraph OFF["Offline"]
-    I234["#234 Preferences offline<br/>Yuhan"]:::active
-    I305["#305 Cached group sessions offline<br/>Maria"]:::ready
-    I306["#306 Block group session actions offline<br/>Maria"]:::blocked
-    I323["#323 Offline banner in the top bars<br/>Tudor"]:::ready
+    I234["#234 Preferences offline<br/>Yuhan"]:::done
+    I305["#305 Cached group sessions offline<br/>Maria"]:::done
+    I306["#306 Block group session actions offline<br/>Maria"]:::ready
+    I323["#323 Offline banner in the top bars<br/>Tudor"]:::done
+  end
+  subgraph PRF["Profile"]
+    I97["#97 Profile picture<br/>Yuhan"]:::active
   end
   I303 --> I304
   I303 --> I71
@@ -66,56 +69,55 @@ This shows what is assigned **so far**, not final workload. Code work is shown a
 graph TB
   subgraph P0["Loïs, SM"]
     direction LR
-    I299["#299 Missing filter rows, PR #324 (approved)"]:::frontend
-    I321["#321 Join and leave progress (planned) ⭐"]:::frontend
+    I299["#299 Missing filter rows, PR #324 ✅"]:::frontend
+    I321["#321 Join and leave progress, PR #340 ✅"]:::frontend
     I299 ~~~ I321
   end
   subgraph P1["Tudor"]
     direction LR
     I303["#303 Combine events and sessions, PR #316 ✅"]:::backend
-    I311["#311 Extract top app bars, PR #312 (waiting review)"]:::quality
-    I323["#323 Offline banner in the top bars (planned) ⭐"]:::frontend
+    I311["#311 Extract top app bars, PR #312 ✅"]:::quality
+    I323["#323 Offline banner, PR #334 ✅"]:::frontend
     I303 ~~~ I311 ~~~ I323
   end
   subgraph P2["Arthur"]
     direction LR
     I300["#300 Unique username, PR #320 ✅"]:::backend
-    I322["#322 Edit username in Settings (draft) 🚧"]:::wiring
+    I322["#322 Edit username in Settings, PR #336 (waiting review)"]:::wiring
     I300 ~~~ I322
   end
   subgraph P3["Steven, PO"]
     direction LR
     I304["#304 Group sessions in the Calendar, PR #317 ✅"]:::frontend
-    I319["#319 Who joined a group session, PR #328 (waiting review)"]:::frontend
-    I304 ~~~ I319
+    I319["#319 Who joined a group session, PR #328 ✅"]:::frontend
+    I325["#325 Group sessions in Event Details, PR #341 (waiting review)"]:::backend
+    I327["#327 Calendar loading indicator (planned)"]:::frontend
+    I304 ~~~ I319 ~~~ I325 ~~~ I327
   end
   subgraph P4["Maria"]
     direction LR
-    I305["#305 Cached group sessions offline (planned) ⭐"]:::backend
-    I306["#306 Block group session actions offline (planned)"]:::frontend
+    I305["#305 Cached group sessions offline, PRs #331 #332 #333 ✅"]:::backend
+    I306["#306 Block group session actions offline (planned) ⭐"]:::frontend
     I305 ~~~ I306
   end
   subgraph P5["Daniel"]
     direction LR
     I313["#313 CI emulator size, PR #314 ✅ (under 100 lines)"]:::quality
-    I310["#310 My location on the map 🚧"]:::frontend
-    I71["#71 Sessions on the dashboard (planned) ⭐"]:::frontend
-    I313 ~~~ I310 ~~~ I71
+    I71["#71 Sessions on the dashboard, PR #352 (changes requested)"]:::frontend
+    I310["#310 My location on the map, PR #351 (waiting review)"]:::frontend
+    I313 ~~~ I71 ~~~ I310
   end
   subgraph P6["Yuhan"]
     direction LR
-    I234["#234 Preferences offline, PR #318 (waiting review)"]:::backend
+    I234["#234 Preferences offline, PR #318 ✅"]:::backend
+    I97["#97 Profile picture, PR #350 (changes requested)"]:::frontend
     I77["#77 Current session on the dashboard (planned) ⭐"]:::frontend
     I173["#173 AGENTS.md, PR #289 (Sprint 5, waiting review)"]:::team
-    I234 ~~~ I77 ~~~ I173
+    I234 ~~~ I97 ~~~ I77 ~~~ I173
   end
   subgraph P7["Not assigned yet"]
     direction LR
-    I325["#325 Group sessions in Event Details (extra)"]:::backend
-    I327["#327 Calendar loading indicator (small fix)"]:::frontend
     I111["#111 Fix CI flakiness (small fix)"]:::quality
-    I97["#97 Profile picture (back to Tasks planned)"]:::later
-    I325 ~~~ I327 ~~~ I111 ~~~ I97
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -128,7 +130,7 @@ graph TB
   classDef medium stroke-width:3px
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
-  class I299,I303,I311,I323,I300,I322,I319,I305,I306,I313,I310,I77,I173,I327,I111 small
+  class I299,I303,I311,I323,I300,I322,I319,I305,I306,I313,I310,I77,I173,I327,I111,I97 small
   class I321,I304,I71,I234,I325 medium
 ```
 
