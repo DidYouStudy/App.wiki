@@ -5,8 +5,8 @@ For the new statistics user flow we have many decisions to make, some of them in
 **Currently in place:** Nothing. 
 
 **Decisions**:
-- Which sessions to collect: only individual & group study sessions? Or also for lab/exam/other etc.?
-- What to collect: confidence, difficulty and priority level in a scale 1-10, actual studying time (as recorded by Loïs). 
+- Which sessions to collect: only individual & group study sessions (suggested)? Or also for lab/exam/other etc.?
+- What to collect: confidence, difficulty and priority level in a scale 1-10, actual studying time (as recorded by Loïs). (*Perhaps confidence and difficulty is the same thing here, can only keep confidence?)
 - Also: to collect the number of completed tasks v.s total tasks for a session. 
 - How to collect: numeric scores for the subjects-possibility for user to modify at any point (perhaps prompt to update level every week?). Actual studying time-through setting on the current studying session card on the Dashboard. 
 
