@@ -12,16 +12,17 @@ For the new statistics user flow we have many decisions to make, some of them in
 - Allow the user to record their actual studying time during a session by pressing buttons/toggles on the current studying session card. 
 
 **Backend:**
-- Have a dedicated feedback repository (?)
+- Have a dedicated feedback repository, with fields for the eventId, subject, and then the studying time. 
+- Have a repository to store per-user score given to each subject (since the subjects need to be confirmed, could make sense to have a repo for it)
 
 ## Rendering of statistics on the Dashboard
 **Currently in place:** a placeholder stats card
 
 **Decisions**:
-- Create a statistics screen with graphs, 
+- Create a statistics screen with graphs. 
 
 **Frontend:**
-- Either the statistics screen. 
+- Fully functional stats card. 
 
 **Backend:**
 
@@ -29,17 +30,22 @@ For the new statistics user flow we have many decisions to make, some of them in
 **Currently in place:** nothing
 
 **Decisions**:
+- Decide on which model to use for the analysis. 
 
 **Frontend:**
+- Probably nothing. 
 
 **Backend:**
+- API key, how to create calls and repo for storing results. 
 
 ## Proposal of new sessions
 **Currently in place:** nothing
 
 **Decisions**:
+- How to render the proposed sessions. 
 
 **Frontend:**
+- To be decided. 
 
 **Backend:**
-
+- Connected to the analytics backend. 
