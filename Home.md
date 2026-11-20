@@ -12,6 +12,7 @@ We will also capture things like code review processes, communication protocols,
 - [Scrum Master agent skill](https://github.com/DidYouStudy/App/wiki/Scrum-Master-Agent-Skill)
 - [Product Owner guide (draft)](https://github.com/DidYouStudy/App/wiki/Product-Owner)
 - [Review groups: Sprint 4](https://github.com/DidYouStudy/App/wiki/Review-Groups-Sprint-4)
+- [M3 Statistics flow plan](https://github.com/DidYouStudy/App/wiki/M3-Statistics-flow-plan)
 
 ## Links:
 ### Figma
