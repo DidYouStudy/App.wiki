@@ -35,11 +35,14 @@ I think everyone can find the assistant that fits their needs and tastes.
 - **Finding the balance on upfront discussion:** There's no clear boundary for how deep to discuss before coding, and I'm still experimenting with it. Discussing every detail in the abstract is tough without code in front of you—and for routine plumbing (like wiring or standard repository implementations), talking through every line takes longer than just writing it. For those clear tasks, I let the agent read the sprint ticket, give a short summary, and implement while I review the code at the end. I save the deeper upfront discussions for core design decisions—like shaping our calendar Event data class or figuring out offline behavior—where I'll investigate with the agent and open PRs to align with teammates first.
 - **Dictate messy thoughts, read clean output (highest I/O throughput):** Whenever possible, I use speech-to-text (not live voice chat). Speaking unstructured thoughts and quickly reading the model's organized response gives me the highest input/output throughput—especially when my idea is already clear. I don't have to waste time structuring my sentences beforehand, which saves a ton of effort.
 - **Let AI handle PR descriptions & team communication:** Instead of writing or editing PR descriptions manually, I let the agent draft them using our PR description skill (linked on this page) and just tell it what to tweak—like adding more visuals or clarifying a point.
+- **Keep Figma in sync as part of the task:** every new UI state gets a frame on both the Mockup page (light and dark) and the Testing page (with its test tags). When the code and the design differ slightly, I usually update the design to match the code rather than the other way around.
+- **Run tasks in parallel:** while one feature runs (Codex implementing, CI on the emulator), I open a second session on another task, ideally an orthogonal one that touches different files.
 - **Dig deeper into unfamiliar mechanics:** Whenever I hit something I don't fully understand under the hood—like Firestore's offline behavior—I keep asking follow-up questions until I actually grasp how it works.
 - **Code review, ownership & testing:**
   - _Fresh-context review:_ Since I already implement with Opus, I spin up a fresh session with Opus (high effort) to review without bias—I tried two smaller subagents once and the results weren't great. I have it sort findings by priority so I can cherry-pick what actually matters (usually P0, P1, and a few P2s), and I use the PR review comment skill on this page when reviewing teammates' PRs.
   - _Balancing ownership:_ When we aren't pressed for time, I actually enjoy digging into detailed code reviews. Lately, though, with heavier sprints and less time and energy to dissect everything, I've caught myself skimming over complex logic more than I'd like—something I want to be more intentional about going forward.
-  - _Testing & next experiments:_ I used to let the same agent write tests after the implementation, though recently I've started having it write tests before coding—especially when the interfaces are already defined. That said, applying TDD blindly isn't great, so I still need to refine how I use it. Right now, I don't closely track every edge case the agent covers, and I realize I'm missing a clear mental model or checklist of common Android edge cases (e.g., offline/online transitions, screen rotation, spamming buttons). We don't have a team-wide edge-case checklist yet, which might actually be a great thing to put together. Beyond that, I want to take some time to explore stronger verification techniques—like mutation testing—to build higher confidence in our test suite.
+  - _How I own a change now:_ I read the diff on GitHub once the draft PR is up (I find it much easier than Android Studio's diff view), guided by 2–4 "hotspots" and three "check yourself" questions the agent prepares (e.g. "why doesn't the spinner block the week arrows, and which change would break that?"). If I can't answer one, that's the part I read closely. I then write **What I verified** in my own words, including when I only skimmed part of it—honest beats impressive there.
+  - _Testing & next experiments:_ I used to let the same agent write tests after the implementation, though recently I've started having it write tests before coding—especially when the interfaces are already defined. That said, applying TDD blindly isn't great, so I still need to refine how I use it. Right now, I don't closely track every edge case the agent covers, and I realize I'm missing a clear mental model or checklist of common Android edge cases (e.g., offline/online transitions, screen rotation, spamming buttons). We don't have a team-wide edge-case checklist yet, which might actually be a great thing to put together. Beyond that, I wanted stronger verification, so I now run mutation testing (PIT) locally on the classes I change. Two things I learned: on Compose screens, most surviving mutants are compiler plumbing, and a rule of thumb that helps me is "a *negated conditional* on a line with no `if`/`when`/`&&`/`||`/`?:` is generated code, not a test gap". And it needed a fix to run on Robolectric screen tests at all (see below).
 
 
 ## No Silver Bullet
@@ -52,9 +55,9 @@ I think everyone can find the assistant that fits their needs and tastes.
 - **Trying the best models at least once is worth it** just to see what they are actually capable of. A lot of roadblocks I ran into disappeared simply by switching to a stronger model, which ended up saving me hours of frustration.
 - **Models and harnesses are absorbing the tricks we used to rely on.** Agents are smart enough now to infer your intent and plan on their own, so a lot of early prompt engineering, manual context tricks, and even popular custom skills/plugins are gradually becoming obsolete—providers naturally bake common workflows straight into the harness to make the tool easier for everyone. As the saying goes: "If you learn slowly enough, you don't have to learn."
 
-## What I'm Experimenting With Now (Sprint 6, November 2026)
+## My Feature Procedure (Sprint 6–7, November 2026)
 
-> **Work in progress.** I'm trying this on my own tasks first. Nothing here is a team rule, and I'll update this section with what actually worked and what didn't.
+> **Still personal.** I tried this on my own tasks first (#326, #327). Nothing here is a team rule. What held up and what didn't is right after the description.
 
 I'm building one standard procedure for a feature, from the issue to the PR. Each model does what it's good (and cheap) at, and I stay the owner of the code.
 
@@ -96,9 +99,39 @@ I approve three times: the plan, the test scenarios, and the final change before
 | [Matt Pocock's skills](https://github.com/mattpocock/skills) | `tdd`, `grilling`, `code-review`, `pr`, `retro`, `git-guardrails-claude-code` | Ideas folded into my procedure: tests in vertical slices, decision rounds with recommended answers, review against the spec and the standards, "one-way or two-way door" merge risk, retros, git safety hooks |
 | [Matt Pocock's skills](https://github.com/mattpocock/skills) | `writing-for-agents` | Reading: how to write skills and AGENTS.md that agents follow reliably |
 
+### What held up after the first real runs
+
+| Part | What happened |
+|---|---|
+| ✅ Decision rounds with a recommended answer | Fast: most rounds were a "yes" plus one or two questions back from me |
+| ✅ Tests first, red for the right reason | Codex couldn't touch them, and the "already passing" tests guarded behaviour I would otherwise have broken |
+| ✅ Fresh reviewer that runs code | It found the one real gap in #327: nothing proved that touches go *through* the loading spinner. It made the spinner swallow touches and showed all 26 screen tests still passed, so we added the missing test |
+| ✅ Mutation testing | Kills every behaviour mutant on the lines I changed. It works on Compose screens too, after a Robolectric classpath fix: PIT was missing AGP's `test_config.properties` |
+| ⚠️ Cold reader (Gemini) | Half useful: it caught two unclear sentences in my brief, but 3 of its 6 findings were wrong |
+| ⚠️ Slices | For a small change one slice was enough; I expect slices to pay off on bigger features |
+| ⚠️ Scope | A small related fix (a retry race in the same ViewModel) crept into #327's PR. I kept it, but as a decision written in the PR, not as an accident |
+
+## What the M2 Feedback Taught Me (and What I Automated)
+
+The M2 grading feedback on my PRs and reviews was fair: most points were things I knew but skipped in heavy weeks. Instead of promising myself to "be more careful", I tried to turn each one into something that doesn't rely on my memory, preferring structure, then a script, and a written rule last.
+
+| Feedback (M2) | What I do now |
+|---|---|
+| Labels and milestones missing on my PRs | The agent copies them from the linked issue when it opens the PR |
+| AI usage said what the agent wrote, never what *I* checked; a draft note left in a merged description | **What I verified** stays a ⏳ placeholder until I write it myself, and a check refuses "ready" while any placeholder is left |
+| A SonarCloud issue left at merge | The same check reads SonarCloud's open issues for the PR |
+| Merged after commits that followed the approval; threads left unresolved | The same check requires an approval on the latest commit and zero unresolved threads before merge. I'm also proposing to the team to let GitHub enforce both on `main` |
+| Keys written inline (Firestore fields, a navigation argument) | A guard warns on every *added* line that types a key as a string. The existing ones on `main` became a task (#376) |
+| Scope creep (backup policy, an unused data file) | A guard warns when the diff touches files that aren't in the plan, so it's a decision, not a surprise |
+| Review points as a numbered list in the body | Every point with a line goes inline and starts with **blocking:**, **suggestion:** or **nit:** |
+| Bare LGTM, including once without checking my points were fixed | My approval template lists what I checked and each earlier point (fixed in which commit, or trade-off accepted) |
+| Two of my reviews didn't count (later pushes dismissed them) | A small Telegram bot pings me when a PR I approved gets new commits, so I re-approve |
+
+The "check" is one script, `pr-hygiene.sh <PR number>`. It prints ✅/⚠️/❌ for labels, milestone, linked issue, "What I verified", leftover placeholders, a screenshot when UI files changed, approval on the latest commit, unresolved threads, CI and SonarCloud. I run it on my own PRs before "ready" and on the PRs I review (its ❌ lines become review points). Happy to share it if it helps anyone.
+
 ## What I Want to Explore Next
-- Whether this procedure is worth it after a few real tasks (time, usage limits, quality of the result)
-- Sharing what holds up with the team, such as the Android edge-case checklist and the "What I checked" section for reviews
-- Multi-agent orchestration beyond a single feature (parallel workflows)
+- Sharing what holds up with the team: the `pr-hygiene.sh` check, the Android edge-case checklist (failures/offline, sign-out, rotation vs. process death, double taps, midnight) as a shared list for planning tests and reviewing them, and the "What I checked" section for reviews
+- Proposing branch protection on `main` (stale approvals dismissed on new pushes, conversations resolved before merge), so GitHub enforces what we keep missing in busy weeks
+- How the procedure scales to bigger features, where slices and the cold reader should matter more
 
 I'm still exploring and figuring things out as I go—feedback and ideas from everyone are always welcome!
