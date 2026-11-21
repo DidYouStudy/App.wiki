@@ -5,12 +5,14 @@ For the new statistics user flow we have many decisions to make, some of them in
 **Currently in place:** Nothing. 
 
 **Decisions**:
+- For which subjects to collect: confirm at calendar import. 
 - Which sessions to collect: only individual & group study sessions (suggested)? Or also for lab/exam/other etc.?
 - What to collect: confidence, difficulty and priority level in a scale 1-10, actual studying time (as recorded by Loïs). (*Perhaps confidence and difficulty is the same thing here, can only keep confidence?)
 - Also: to collect the number of completed tasks v.s total tasks for a session. 
 - How to collect: numeric scores for the subjects-possibility for user to modify at any point (perhaps prompt to update level every week?). Actual studying time-through setting on the current studying session card on the Dashboard. 
 
 **Frontend:**
+- Have the dialog that allows a user to confirm, at the import of the calendar, the set of subjects for which they want to record the statistics. 
 - Have a dialog/column for setting confidence/difficult/priority levels for subjects. Blocked by the subject confirmation at calendar import. 
 - Allow the user to record their actual studying time during a session by pressing buttons/toggles on the current studying session card. 
 
