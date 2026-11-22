@@ -39,12 +39,12 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|--- |---|---|---|---|
 | Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (waiting review) | - | - |
-| Maria | 1 | [#306] (planned) | - | - | - |
-| Daniel | 2 | [#374] (planned) | - | - | - |
+| Maria | 1 | [#306](https://github.com/DidYouStudy/App/pull/306) (planned) | - | - | - |
+| Daniel | 2 | [#374](https://github.com/DidYouStudy/App/pull/374) (planned) | - | - | - |
 | Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (draft) | - | - | - |
 | Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) (draft) | - | - | - |
 | Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) (draft) | [#388](https://github.com/DidYouStudy/App/pull/388) (draft) | - | - |
-| Loïs | 1 | - | - | - | - |
+| Loïs | 1 | - | - | [#360](https://github.com/DidYouStudy/App/pull/360) (suggested) | - |
 
 Task behind each PR: #360 is #326 and #375 is #327 (Steven), #355 is #365 (Yuhan). The planned PRs are #306 (Maria), #374 (Daniel), #366 (Arthur) and #371 (Tudor). Loïs's only Sprint task so far is the discussion #369, which has no PR, so Loïs still needs new coding tasks for the Sprint requirement. Steven's #358 review is to be confirmed because his change request was on 19 Nov, before the Sprint started, and his approval on 22 Nov came inside the window; #358 itself changes under 100 lines.
 
