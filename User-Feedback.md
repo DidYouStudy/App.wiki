@@ -41,6 +41,22 @@ Keep it as easy as possible. Each of us decides how to test; there is no fixed s
 
 <!-- ↑ to here -->
 
+<!-- Copy from here ↓ -->
+### Friend A, by Daniel, 20.11.2026
+- **Sprint:** 7 
+- **Who:** UNIL student in environmental sciences
+- **How long they used it:** ~30 min
+- **Got around without help?** Yes With hints (what can be done, what to see)
+- **Filled the form?** No (not yet, might update)
+- **👍 Liked:** Yes
+- **👎 Confusing or annoying:** FAB disappearing from Calendar screen was confusing for them. Annoying: couldn't import their schedule as their university allows to synchronize their schedule using an URL instead of downloading a ICS file. (since it's not a EPFL student it is a bit out of scope for us)
+- **🐞 Bugs:** 1 bug shown on video in the GC: the advanced filters bounce for some reason when pulled on entire screen
+- **💡 Ideas / improvements:** none for now 
+- **💬 Quote** (optional): 
+- **➡️ Follow-up** (optional): issue # / nothing yet
+
+<!-- ↑ to here -->
+
 ---
 
 ## Optional: what we changed
