@@ -1,0 +1,63 @@
+# Task graph: Sprint 7
+
+Sprint 7: **Task graph**
+
+Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update](Task-Dependency-Graph)
+
+
+## By subject
+```mermaid
+graph LR
+  subgraph FIX["Calendar Screen"]
+    I326["#326 Open group sessions from the Calendar<br/>Steven"]:::active
+    I327["#327 Calendar loading indicator<br/>Steven"]:::active
+  end
+  subgraph OFF["Offline"]
+    I306["#306 Block group session actions offline<br/>Maria"]:::ready
+  end
+  subgraph PRF["Profile"]
+    I365["#365 Render the profile picture<br/>Yuhan"]:::active
+    I366["#366 Offline behavior for the profile<br/>Arthur"]:::ready
+  end
+  subgraph MAP["Map"]
+    I374["#374 Fix map view and mapCenter<br/>Daniel"]:::ready
+    I377["#377 Filter radius on the map<br/>Unassigned"]:::ready
+  end
+  subgraph STA["Statistics"]
+    I369["#369 Organize ideas on the statistics<br/>Loïs"]:::ready
+    I371["#371 Repository for tracked subjects<br/>Tudor"]:::blocked
+    I378["#378 Subject confirmation dialog<br/>Unassigned"]:::blocked
+    I379["#379 Priority and confidence per subject<br/>Unassigned"]:::blocked
+    I380["#380 Rate tracked subjects<br/>Unassigned"]:::blocked
+    I372["#372 Statistics screen<br/>Unassigned"]:::blocked
+    I76["#76 User statistics backend<br/>Unassigned"]:::blocked
+  end
+  subgraph DSH["Dashboard"]
+    I381["#381 Session feedback repository<br/>Unassigned"]:::ready
+    I382["#382 Compute and expose current sessions<br/>Unassigned"]:::ready
+    I77["#77 Current session card on the dashboard<br/>Unassigned"]:::blocked
+  end
+  I369 --> I371
+  I369 --> I76
+  I371 --> I378
+  I371 --> I379
+  I371 --> I77
+  I378 --> I380
+  I379 --> I380
+  I378 --> I372
+  I378 --> I76
+  I381 --> I76
+  I381 --> I77
+  I382 --> I77
+  I374 -.-> I377
+  I365 -.-> I371
+  I379 -.-> I381
+  classDef active fill:#ffd9b0,stroke:#d9742b,color:#4a2406
+  classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
+  classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
+  classDef done fill:#d0f0d6,stroke:#2da44e,color:#0f3d1e
+```
+
+**Boxes:** orange = in progress, yellow = ready to start, red = blocked, green = done.
+
+**Arrows:** a solid arrow means the first task must finish first. A dashed arrow means the tasks should coordinate, but neither has to wait.
