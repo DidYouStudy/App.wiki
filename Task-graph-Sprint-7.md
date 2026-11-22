@@ -5,6 +5,20 @@ Sprint 7: **Task graph**
 Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update](Task-Dependency-Graph)
 
 
+## Pending decisions
+
+
+| # | Decision | Needed by | Depends on | Suggestion | Round |
+|---|---|---|---|---|---|
+| D1 | Which event types can be recorded, and which show a card | #382, #77, #76 | none | Record `STUDY_SESSION` only. Say separately whether other types still get a card. | 1 |
+| D2 | How study time is entered (toggle, stepper, confirm at end) | #381, #77 | none | Start/Stop toggle | 1 |
+| D3 | Record shape: once or intervals, unit, and whether a started session survives an app close | #381, #77 | D2 (hard) | One session, whole seconds, with a stored start | 1 |
+| D4 | Import flow: does Cancel abort the import, and are events saved before or after confirmation? | #378, interface of #371 | none | Decide together with the importer split (`ScheduleImporter.kt:43`) | 1 |
+| D5 | Ring: one that switches mode, or two | #382, #77 | none | One ring | 2 |
+| D6 | Overlapping events: expose all, one card each, record separately | #382, #77, #76 | D1 (hard), D3 (hard, recording part only) | Expose all, one card each, merge in statistics | 2 |
+| D7 | Which scores to collect | #379, #380, shape of the #371 record | none | Priority and confidence only | 2 |
+
+
 ## By subject
 ```mermaid
 graph LR
