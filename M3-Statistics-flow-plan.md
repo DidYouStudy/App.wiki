@@ -22,7 +22,7 @@ For the new statistics user flow we have many decisions to make, some of them in
 - **Minor-**Unit and granularity of recorded study time. Total seconds per session or intervals. It depends on R1 below.
 
 **Frontend:**
-- - A dialog shown after the user picks a calendar file. It lists the detected subjects as checkboxes, all pre-selected, with Confirm and Cancel. It is wired into the import flow (ScheduleImportLauncher.kt, ScheduleImportViewModel.kt). 
+- A dialog shown after the user picks a calendar file. It lists the detected subjects as checkboxes, all pre-selected, with Confirm and Cancel. It is wired into the import flow (ScheduleImportLauncher.kt, ScheduleImportViewModel.kt). 
 - Have a dialog/column for setting confidence/difficult/priority levels for subjects. Blocked by the subject confirmation at calendar import. Suggestion: let it be on the Preferences screen.  
 
 **Backend:**
