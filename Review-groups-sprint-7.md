@@ -8,7 +8,8 @@ Each person needs **2 significant PRs** and **2 significant reviews** per Sprint
 
 Everyone can edit this page (including the Scrum Master). Update your own row when a PR is opened or a review is done.
 
-##No review groups for now
+## No review groups for now
+
 No review groups for now since many tasks are still unassigned. 
 
 ## Progress
