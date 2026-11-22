@@ -12,12 +12,29 @@ Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update
 |---|---|---|---|---|---|
 | D1 | Which event types can be recorded, and which show a card | #382, #77, #76 | none | Record `STUDY_SESSION` only. Say separately whether other types still get a card. | 1 |
 | D2 | How study time is entered (toggle, stepper, confirm at end) | #381, #77 | none | Start/Stop toggle | 1 |
-| D3 | Record shape: once or intervals, unit, and whether a started session survives an app close | #381, #77 | D2 (hard) | One session, whole seconds, with a stored start | 1 |
-| D4 | Import flow: does Cancel abort the import, and are events saved before or after confirmation? | #378, interface of #371 | none | Decide together with the importer split (`ScheduleImporter.kt:43`) | 1 |
-| D5 | Ring: one that switches mode, or two | #382, #77 | none | One ring | 2 |
-| D6 | Overlapping events: expose all, one card each, record separately | #382, #77, #76 | D1 (hard), D3 (hard, recording part only) | Expose all, one card each, merge in statistics | 2 |
-| D7 | Which scores on subjects to collect | #379, #380, shape of the #371 record | none | Priority to be set by user. | 2 |
+| D3 | Record shape for actual studying time: once, so two timestamps for start and finish, or allow intervals in the middle, and whether a started session survives an app close | #381, #77 | D2 (hard) | One session, whole seconds, with a stored start | 1 |
+| D4 | Ring: one that switches mode, or two | #382, #77 | none | One ring (As already drafted on Figma on Figma) | 2 |
+| D5 | Overlapping events: expose all, one card each, record separately | #382, #77, #76 | D1 (hard), D3 (hard, recording part only) | Expose all, one card each, merge in statistics | 2 |
+| D6 | Which scores on subjects to collect | #379, #380, shape of the #371 record | none | Priority to be set by user. (?) | 2 |
 
+```mermaid
+graph LR
+  subgraph R1["Round 1"]
+    D1{{"D1 Which event types are recorded, which show a card"}}:::ready
+    D2{{"D2 How study time is entered"}}:::ready
+    D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::blocked
+  end
+  subgraph R2["Round 2"]
+    D4{{"D4 One ring or two"}}:::ready
+    D5{{"D5 Overlapping events"}}:::blocked
+    D6{{"D6 Which scores on subjects"}}:::ready
+  end
+  D2 --> D3
+  D1 --> D5
+  D3 --> D5
+  classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
+  classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
+```
 
 ## By subject
 ```mermaid
@@ -75,3 +92,61 @@ graph LR
 **Boxes:** orange = in progress, yellow = ready to start, red = blocked, green = done.
 
 **Arrows:** a solid arrow means the first task must finish first. A dashed arrow means the tasks should coordinate, but neither has to wait.
+
+## Graph combining the decisions and tasks, to show dependencies
+
+```mermaid
+graph LR
+  subgraph STA["Statistics"]
+    I369["#369 Organize ideas on the statistics<br/>Loïs"]:::ready
+    I371["#371 Repository for tracked subjects<br/>Tudor"]:::blocked
+    I378["#378 Subject confirmation dialog<br/>Unassigned"]:::blocked
+    I379["#379 Priority and confidence per subject<br/>Unassigned"]:::blocked
+    I380["#380 Rate tracked subjects<br/>Unassigned"]:::blocked
+    I372["#372 Statistics screen<br/>Unassigned"]:::blocked
+    I76["#76 User statistics backend<br/>Unassigned"]:::blocked
+  end
+  subgraph DSH["Dashboard"]
+    I381["#381 Session feedback repository<br/>Unassigned"]:::ready
+    I382["#382 Compute and expose current sessions<br/>Unassigned"]:::ready
+    I77["#77 Current session card on the dashboard<br/>Unassigned"]:::blocked
+  end
+  D1{{"D1 Which event types are recorded, which show a card"}}:::ready
+  D2{{"D2 How study time is entered"}}:::ready
+  D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::blocked
+  D4{{"D4 One ring or two"}}:::ready
+  D5{{"D5 Overlapping events"}}:::blocked
+  D6{{"D6 Which scores on subjects"}}:::ready
+  I369 --> I371
+  I369 --> I76
+  I371 --> I378
+  I371 --> I379
+  I371 --> I77
+  I378 --> I380
+  I379 --> I380
+  I378 --> I372
+  I378 --> I76
+  I381 --> I76
+  I381 --> I77
+  I382 --> I77
+  D2 --> D3
+  D1 --> D5
+  D3 --> D5
+  D1 --> I382
+  D1 --> I77
+  D1 --> I76
+  D2 --> I381
+  D2 --> I77
+  D3 --> I381
+  D3 --> I77
+  D4 --> I382
+  D4 --> I77
+  D5 --> I382
+  D5 --> I77
+  D5 --> I76
+  D6 --> I379
+  D6 --> I380
+  D6 --> I371
+  classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
+  classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
+```
