@@ -17,7 +17,9 @@ Keep it as easy as possible. Each of us decides how to test; there is no fixed s
 **Optional helpers**
 - **Task idea:** "Set up your study preferences, add an event to your week, then
   find and join a group session."
-- **Short form (1–2 min):** [form link]
+- **Feedback form (3–4 min, all optional):** [share with testers](https://forms.gle/KWEEj2W6k1ESKYKi9).
+  You can also just ask them a few of its questions out loud.
+  Team only: [edit the form](https://docs.google.com/forms/d/1pRecdflxB6rHAT6XdEBijdfp0fAtyKORyUZQhuSuQNM/edit)
 
 ---
 
