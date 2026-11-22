@@ -8,25 +8,45 @@ Each person needs **2 significant PRs** and **2 significant reviews** per Sprint
 
 Everyone can edit this page (including the Scrum Master). Update your own row when a PR is opened or a review is done.
 
-## No review groups for now
+## Groups
 
-No review groups for now since many tasks are still unassigned. 
+Groups are identical with last week and arbitrary, since a lot of tasks are still unassigned. 
+
+```mermaid
+graph TB
+  subgraph G1["Group 1"]
+    direction LR
+    Loïs
+    Maria
+    Steven
+    Loïs ~~~ Maria ~~~ Steven
+  end
+  subgraph G2["Group 2"]
+    direction LR
+    Tudor
+    Daniel
+    Yuhan
+    Arthur
+    Tudor ~~~ Daniel ~~~ Yuhan ~~~ Arthur
+  end
+  G1 ~~~ G2
+```
 
 ## Progress
 
 Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet. Reviews marked *(suggested)* are a starting point (here, the reviewers already requested on the PRs): swap them at the stand-up if it suits you better, but keep one reviewer per PR.
 
-| Person | PR 1 | PR 2 | Review 1 | Review 2 |
-|---|---|---|---|---|
-| Steven | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (waiting review) | - | - |
-| Maria | [#306] (planned) | - | - | - |
-| Daniel | [#374] (planned) | - | - | - |
-| Yuhan | [#355](https://github.com/DidYouStudy/App/pull/355) (draft) | - | - | - |
-| Arthur | [#383](https://github.com/DidYouStudy/App/pull/383) (draft) | - | - | - |
-| Tudor | [#387](https://github.com/DidYouStudy/App/pull/387) (draft) | [#388](https://github.com/DidYouStudy/App/pull/388) (draft) | - | - |
-| Loïs | - | - | - | - |
+| Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
+|---|--- |---|---|---|---|
+| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (waiting review) | - | - |
+| Maria | 1 | [#306] (planned) | - | - | - |
+| Daniel | 2 | [#374] (planned) | - | - | - |
+| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (draft) | - | - | - |
+| Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) (draft) | - | - | - |
+| Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) (draft) | [#388](https://github.com/DidYouStudy/App/pull/388) (draft) | - | - |
+| Loïs | 1 | - | - | - | - |
 
-Task behind each PR: #360 is #326 and #375 is #327 (Steven), #355 is #365 (Yuhan). The planned PRs are #306 (Maria), #374 (Daniel), #366 (Arthur) and #371 (Tudor). Loïs's only Sprint task so far is the discussion #369, which has no PR, so Loïs still needs a coding task for the Sprint requirement. Steven's #358 review is to be confirmed because his change request was on 19 Nov, before the Sprint started, and his approval on 22 Nov came inside the window; #358 itself changes under 100 lines.
+Task behind each PR: #360 is #326 and #375 is #327 (Steven), #355 is #365 (Yuhan). The planned PRs are #306 (Maria), #374 (Daniel), #366 (Arthur) and #371 (Tudor). Loïs's only Sprint task so far is the discussion #369, which has no PR, so Loïs still needs new coding tasks for the Sprint requirement. Steven's #358 review is to be confirmed because his change request was on 19 Nov, before the Sprint started, and his approval on 22 Nov came inside the window; #358 itself changes under 100 lines.
 
 Also: [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 from Sprint 5, waiting review, under 100 lines), [#349](https://github.com/DidYouStudy/App/pull/349) (Arthur, draft, CI report, no Sprint task), and the small CI drafts [#342](https://github.com/DidYouStudy/App/pull/342), [#343](https://github.com/DidYouStudy/App/pull/343), [#344](https://github.com/DidYouStudy/App/pull/344), [#345](https://github.com/DidYouStudy/App/pull/345), [#346](https://github.com/DidYouStudy/App/pull/346) and [#348](https://github.com/DidYouStudy/App/pull/348) (Arthur, each under 100 lines).
 
