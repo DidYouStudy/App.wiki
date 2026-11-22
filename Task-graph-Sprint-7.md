@@ -5,7 +5,7 @@ Sprint 7: **Task graph**
 Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update](Task-Dependency-Graph)
 
 
-## Pending decisions
+## Pending decisions (high priority)
 
 
 | # | Decision | Needed by | Depends on | Suggestion | Round |
