@@ -35,7 +35,7 @@
 - [M2 GPS features & implementation breakdown](M2-GPS-features-&-implementation-breakdown)
 - [M3 Statistics flow plan](M3-Statistics-flow-plan)
 - [M3 requirements](M3-requirements)
-- [UX testing](UX-Testing)
+- [User Feedback](User-Feedback)
 
 **Coding guidelines**
 - [Adding ressources to the UI](Adding-strings-and-numbers-to-the-UI)
