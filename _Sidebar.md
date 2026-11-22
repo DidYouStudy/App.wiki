@@ -21,7 +21,7 @@
 - [Task graph](Task-Graph-Sprint-5)
 - [Review groups](Review-Groups-Sprint-5)
 
-**Sprint 6 (current)**
+**Sprint 6**
 - [Task graph](Task-Graph-Sprint-6)
 - [Review groups](Review-Groups-Sprint-6)
 
