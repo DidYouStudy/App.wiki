@@ -1,4 +1,4 @@
-# UX Testing
+# User Feedback
 
 **Why:** M2/M3 ask that first-time users can use the app without help, and suggest
 testing with real users and documenting it in our Scrum documents. This page is
