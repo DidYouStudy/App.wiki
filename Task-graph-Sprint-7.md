@@ -8,10 +8,10 @@ Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update
 ## Pending decisions (high priority)
 
 
-| # | Decision | Needed by | Depends on | Suggestion | Round |
+| # | Decision | Needed by | Depends on | Current Idea | Round |
 |---|---|---|---|---|---|
-| D1 | Which event types can be recorded, and which show a card | #382, #77, #76 | none | Record `STUDY_SESSION` only. Say separately whether other types still get a card. | 1 |
-| D2 | How study time is entered (toggle, stepper, confirm at end) | #381, #77 | none | Start/Stop toggle | 1 |
+| D1 | Which event types can be recorded, and which show a card | #382, #77, #76 | none | Let the user set themselves. Make it editable in the preferences. | 1 |
+| D2 | How study time is entered (toggle, stepper, confirm at end) | #381, #77 | none | Start/Stop toggle. | 1 |
 | D3 | Record shape for actual studying time: once, so two timestamps for start and finish, or allow intervals in the middle, and whether a started session survives an app close | #381, #77 | D2 (hard) | One session, whole seconds, with a stored start | 1 |
 | D4 | Ring: one that switches mode, or two | #382, #77 | none | One ring (As already drafted on Figma on Figma) | 2 |
 | D5 | Overlapping events: expose all, one card each, record separately | #382, #77, #76 | D1 (hard), D3 (hard, recording part only) | Expose all, one card each, merge in statistics | 2 |
