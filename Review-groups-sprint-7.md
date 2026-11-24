@@ -39,7 +39,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|--- |---|---|---|---|
 | Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (waiting review) | - | - |
-| Maria | 1 | [#306](https://github.com/DidYouStudy/App/pull/306) (planned) | - | - | - |
+| Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) (draft) | - | - | - |
 | Daniel | 2 | [#374](https://github.com/DidYouStudy/App/pull/374) (planned) | - | - | - |
 | Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (waiting review) | - | - | - |
 | Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) (in progress) | - | - | - |
