@@ -41,7 +41,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (waiting review) | - | - |
 | Maria | 1 | [#306](https://github.com/DidYouStudy/App/pull/306) (planned) | - | - | - |
 | Daniel | 2 | [#374](https://github.com/DidYouStudy/App/pull/374) (planned) | - | - | - |
-| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (draft) | - | - | - |
+| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (waiting review) | - | - | - |
 | Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) (in progress) | - | - | - |
 | Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) (draft) | - | - |
 | Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (draft) | - | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | - |
