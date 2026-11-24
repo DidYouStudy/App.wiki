@@ -8,7 +8,7 @@ Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update
 ## Pending decisions (high priority)
 
 
-| # | Decision | Needed by | Depends on | Current Idea | Round | Confirm |
+| # | Decision | Needed by | Depends on | Current Idea | Round | Confirmed? |
 |---|---|---|---|---|---|---|
 | D1 | Which event types can be recorded, and which show a card | #382, #77, #76 | none | Let the user set themselves. Make it editable in the preferences. | 1 | - |
 | D2 | How study time is entered (toggle, stepper, confirm at end) | #381, #77 | none | Start/Stop toggle. | 1 | - |
