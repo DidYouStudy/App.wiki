@@ -38,12 +38,12 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|--- |---|---|---|---|
-| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (waiting review) | - | - |
-| Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) (draft) | - | - | - |
-| Daniel | 2 | [#374](https://github.com/DidYouStudy/App/pull/374) (planned) | - | - | - |
-| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (waiting review) | - | - | - |
-| Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) (in progress) | - | - | - |
-| Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ | [#383](https://github.com/DidYouStudy/App/pull/383) (in progress) | - |
+| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (waiting review) | [#375](https://github.com/DidYouStudy/App/pull/375) (in progress) | - | - |
+| Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) (in progress) | - | - | - |
+| Daniel | 2 | [#400](https://github.com/DidYouStudy/App/pull/400) (waiting review) | - | - | - |
+| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (waiting review) | - | [#375](https://github.com/DidYouStudy/App/pull/375) (in progress) | - |
+| Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | - | - | - |
+| Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#399](https://github.com/DidYouStudy/App/pull/399) (in progress) |
 | Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (draft) | - | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ |
 
 Also: [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 from Sprint 5, waiting review, under 100 lines), [#349](https://github.com/DidYouStudy/App/pull/349) (Arthur, draft, CI report, no Sprint task), and the small CI drafts [#342](https://github.com/DidYouStudy/App/pull/342), [#343](https://github.com/DidYouStudy/App/pull/343), [#344](https://github.com/DidYouStudy/App/pull/344), [#345](https://github.com/DidYouStudy/App/pull/345), [#346](https://github.com/DidYouStudy/App/pull/346) and [#348](https://github.com/DidYouStudy/App/pull/348) (Arthur, each under 100 lines).
