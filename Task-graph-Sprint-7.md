@@ -40,33 +40,42 @@ graph LR
 ```mermaid
 graph LR
   subgraph FIX["Calendar Screen"]
-    I326["#326 Open group sessions from the Calendar<br/>Steven"]:::active
-    I327["#327 Calendar loading indicator<br/>Steven"]:::active
+    I326["#326 Open group sessions from the Calendar<br/>Steven"]:::done
+    I327["#327 Calendar loading indicator<br/>Steven"]:::done
+    P406["PR #406 Fix calendar retry race on week change<br/>Steven (no issue)"]:::done
   end
   subgraph OFF["Offline"]
-    I306["#306 Block group session actions offline<br/>Maria"]:::ready
+    I306["#306 Block group session actions offline<br/>Maria"]:::done
   end
   subgraph PRF["Profile"]
-    I365["#365 Render the profile picture<br/>Yuhan"]:::active
-    I366["#366 Offline behavior for the profile<br/>Arthur"]:::ready
+    I365["#365 Render the profile picture<br/>Yuhan"]:::done
+    I366["#366 Offline behavior for the profile<br/>Arthur"]:::done
   end
   subgraph MAP["Map"]
-    I374["#374 Fix map view and mapCenter<br/>Daniel"]:::ready
+    I374["#374 Fix map view and mapCenter<br/>Daniel"]:::done
     I377["#377 Filter radius on the map<br/>Unassigned"]:::ready
+    I421["#421 Precise location state machine and fine-only provider<br/>Daniel"]:::done
+    I394["#394 Share the filter switch row<br/>Steven"]:::done
   end
   subgraph STA["Statistics"]
     I369["#369 Organize ideas on the statistics<br/>Loïs"]:::ready
-    I371["#371 Repository for tracked subjects<br/>Tudor"]:::blocked
+    I371["#371 Repository for tracked subjects<br/>Tudor"]:::done
     I378["#378 Subject confirmation dialog<br/>Unassigned"]:::blocked
-    I379["#379 Priority and confidence per subject<br/>Unassigned"]:::blocked
+    I379["#379 Priority and confidence per subject<br/>Maria"]:::done
     I380["#380 Rate tracked subjects<br/>Unassigned"]:::blocked
     I372["#372 Statistics screen<br/>Unassigned"]:::blocked
     I76["#76 User statistics backend<br/>Unassigned"]:::blocked
+    I402["#402 Refactor the subject picker<br/>Tudor"]:::done
   end
   subgraph DSH["Dashboard"]
     I381["#381 Session feedback repository<br/>Unassigned"]:::ready
-    I382["#382 Compute and expose current sessions<br/>Unassigned"]:::ready
+    I382["#382 Compute and expose current sessions<br/>Roubilo"]:::done
     I77["#77 Current session card on the dashboard<br/>Unassigned"]:::blocked
+  end
+  subgraph CIQ["CI & Quality"]
+    I412["#412 Improve CI speed and reliability<br/>Arthur"]:::done
+    P358["PR #358 Manual Firebase rules deploy workflow<br/>Arthur (no issue)"]:::done
+    I426["#426 Test coverage of EventPlanningViewModel >= 95%<br/>Tudor"]:::done
   end
   I369 --> I371
   I369 --> I76
