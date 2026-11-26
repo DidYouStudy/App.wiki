@@ -116,8 +116,8 @@ graph LR
     I76["#76 User statistics backend<br/>Unassigned"]:::blocked
   end
   subgraph DSH["Dashboard"]
-    I381["#381 Session feedback repository<br/>Unassigned"]:::ready
-    I382["#382 Compute and expose current sessions<br/>Unassigned"]:::ready
+    I381["#381 Session feedback repository<br/>Loïs"]:::ready
+    I382["#382 Compute and expose current sessions<br/>Loïs"]:::done
     I77["#77 Current session card on the dashboard<br/>Unassigned"]:::blocked
   end
   D1{{"D1 Which event types are recorded, which show a card"}}:::ready
