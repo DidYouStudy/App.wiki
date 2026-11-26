@@ -12,22 +12,20 @@ For the new statistics user flow we have many decisions to make, some of them in
 
 ## Data/Feedback collection: the starting point
 
-**Decisions**:
-- Which session types are tracked. Individual and group STUDY_SESSION only, or also EXERCISE_SESSION, LAB, EXAM (EventType.kt:11)? Suggestion: start with STUDY_SESSION only.
-- Which scores to collect. Whether confidence and difficulty merge, and the final field list (confidence, difficulty, priority, each 1-10). I'd keep confidence and priority only. This blocks the score fields and the score dialog.
-- Subjects that appear outside an import (manual form, later imports). Ask for subjects not seen before?
-- Weekly prompt to update scores: yes or no, and how it is delivered. (Probably no)
-- Group-session task counts. GroupSession has no checklist. Either skip task counts for group sessions (suggested) or add tasks to them.
-- Where the completed/total task counts live. Suggestion: derive them from PersonalEvent.tasks and not store them in feedback, so there is one source of truth.
-- **Minor-**Unit and granularity of recorded study time. Total seconds per session or intervals. It depends on R1 below.
+**Decisions made**:
+- Which session types are tracked: **Decided by the user themselves**
+- Which scores to collect: **A user-set priority score**
+- Event created for subject that hasn't been seen: **Prompt the user to track it or not**
+- Subject added to tracked subject list, no events exist yet: **Make subject picker check the tracked subject repository also**
+- How to update scores: **On the preferences screen (design available on Figma)**
+- How to record task completion state: **Store a snapshot containing task names as strings and time at which task was completed**
 
 **Frontend:**
-- A dialog shown after the user picks a calendar file. It lists the detected subjects as checkboxes, all pre-selected, with Confirm and Cancel. It is wired into the import flow (ScheduleImportLauncher.kt, ScheduleImportViewModel.kt). 
-- Have a dialog/column for setting confidence/difficult/priority levels for subjects. Blocked by the subject confirmation at calendar import. Suggestion: let it be on the Preferences screen.  
+- Have a dialog/column for tracking/untracking subjects and setting priority levels on the preferences screen. 
 
 **Backend:**
-- New TrackedSubjectsRepository. It stores which subjects the user tracks, keyed by the normalised subject key, at users/{uid}/meta/trackedSubjects. It follows the existing interface, Firestore, in-memory and provider pattern. I'd keep it separate from the catalog document because the catalog is rewritten by every event save and mixing user-set flags in would risk conflicts. Its record is designed so score fields can be added later (C2).
-- New SessionFeedbackRepository. It stores eventId, subject and studied time per user, at users/{uid}/feedback/{eventId}. Saving with the same ID replaces the record, like saveEvent, so retries are safe.
+- **[DONE]** New TrackedSubjectsRepository. It stores which subjects the user tracks, keyed by the normalised subject key, at users/{uid}/meta/trackedSubjects. It follows the existing interface, Firestore, in-memory and provider pattern. Its record contains score field for the priority level. 
+- **[STARTED]** New SessionFeedbackRepository. It stores eventId, subject, eventType, studying intervals per user, at users/{uid}/feedback/{eventId}. Saving with the same ID replaces the record, like saveEvent, so retries are safe.
 - Refactor ScheduleImporter. Split import (ScheduleImporter.kt:43) into a parse step that returns events plus the distinct subjects, and a commit step that saves the events and the tracked subjects.
 - Refactor ScheduleImportViewModel. Add an AwaitingSubjectConfirmation(subjects) state next to ScheduleImportState.Success (ScheduleImportViewModel.kt:32). Change importSchedule (:52) to stop at that state and add confirm and cancel.
 - Update firestore.rules for the two new paths.
