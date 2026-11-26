@@ -108,9 +108,9 @@ graph LR
 graph LR
   subgraph STA["Statistics"]
     I369["#369 Organize ideas on the statistics<br/>Loïs"]:::ready
-    I371["#371 Repository for tracked subjects<br/>Tudor"]:::blocked
-    I378["#378 Subject confirmation dialog<br/>Unassigned"]:::blocked
-    I379["#379 Priority and confidence per subject<br/>Unassigned"]:::blocked
+    I371["#371 Repository for tracked subjects<br/>Tudor"]:::done
+    I378["#378 Subject confirmation dialog<br/>Unassigned"]:::ready
+    I379["#379 Priority and confidence per subject<br/>Maria"]:::done
     I380["#380 Rate tracked subjects<br/>Unassigned"]:::blocked
     I372["#372 Statistics screen<br/>Unassigned"]:::blocked
     I76["#76 User statistics backend<br/>Unassigned"]:::blocked
@@ -122,10 +122,10 @@ graph LR
   end
   D1{{"D1 Which event types are recorded, which show a card"}}:::ready
   D2{{"D2 How study time is entered"}}:::ready
-  D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::blocked
-  D4{{"D4 One ring or two"}}:::ready
+  D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::done
+  D4{{"D4 One ring or two"}}:::done
   D5{{"D5 Overlapping events"}}:::blocked
-  D6{{"D6 Which scores on subjects"}}:::ready
+  D6{{"D6 Which scores on subjects"}}:::done
   I369 --> I371
   I369 --> I76
   I371 --> I378
@@ -158,4 +158,5 @@ graph LR
   D6 --> I371
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
+  classDef done fill:#d0f0d6,stroke:#2da44e,color:#0f3d1e
 ```
