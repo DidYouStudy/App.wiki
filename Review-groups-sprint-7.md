@@ -44,11 +44,11 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (in progress) | [#419](https://github.com/DidYouStudy/App/pull/419) (draft) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#400](https://github.com/DidYouStudy/App/pull/400) (in progress) |
 | Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#409](https://github.com/DidYouStudy/App/pull/409) (draft) | [#398](https://github.com/DidYouStudy/App/pull/398) (in review)| [#417](https://github.com/DidYouStudy/App/pull/417) (in review) |
 | Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ |
-| Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (in progress) | [#407](https://github.com/DidYouStudy/App/pull/407) (draft) | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ |
+| Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (in progress) | [#407](https://github.com/DidYouStudy/App/pull/407) (waiting review) | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ |
 
 Also: [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 from Sprint 5, waiting review, under 100 lines), [#349](https://github.com/DidYouStudy/App/pull/349) (Arthur, draft, CI report, no Sprint task), and the small CI drafts [#342](https://github.com/DidYouStudy/App/pull/342), [#343](https://github.com/DidYouStudy/App/pull/343), [#344](https://github.com/DidYouStudy/App/pull/344), [#345](https://github.com/DidYouStudy/App/pull/345), [#346](https://github.com/DidYouStudy/App/pull/346) and [#348](https://github.com/DidYouStudy/App/pull/348) (Arthur, each under 100 lines).
 
-Last updated: 2026-11-25. The Scrum Master keeps this table up to date.
+Last updated: 2026-11-26. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
