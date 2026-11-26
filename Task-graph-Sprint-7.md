@@ -20,14 +20,14 @@ Sprint dates: Fri 20 Nov to Fri 27 Nov 2026, 9AM. [All Sprints and how to update
 ```mermaid
 graph LR
   subgraph R1["Round 1"]
-    D1{{"D1 Which event types are recorded, which show a card"}}:::ready
-    D2{{"D2 How study time is entered"}}:::ready
-    D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::blocked
+    D1{{"D1 Which event types are recorded, which show a card"}}:::done
+    D2{{"D2 How study time is entered"}}:::done
+    D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::done
   end
   subgraph R2["Round 2"]
-    D4{{"D4 One ring or two"}}:::ready
-    D5{{"D5 Overlapping events"}}:::blocked
-    D6{{"D6 Which scores on subjects"}}:::ready
+    D4{{"D4 One ring or two"}}:::done
+    D5{{"D5 Overlapping events"}}:::done
+    D6{{"D6 Which scores on subjects"}}:::done
   end
   D2 --> D3
   D1 --> D5
@@ -120,11 +120,11 @@ graph LR
     I382["#382 Compute and expose current sessions<br/>Loïs"]:::done
     I77["#77 Current session card on the dashboard<br/>Unassigned"]:::blocked
   end
-  D1{{"D1 Which event types are recorded, which show a card"}}:::ready
-  D2{{"D2 How study time is entered"}}:::ready
+  D1{{"D1 Which event types are recorded, which show a card"}}:::done
+  D2{{"D2 How study time is entered"}}:::done
   D3{{"D3 Record shape: start and finish, or intervals, survives app close"}}:::done
   D4{{"D4 One ring or two"}}:::done
-  D5{{"D5 Overlapping events"}}:::blocked
+  D5{{"D5 Overlapping events"}}:::done
   D6{{"D6 Which scores on subjects"}}:::done
   I369 --> I371
   I369 --> I76
