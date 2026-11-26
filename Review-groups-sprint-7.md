@@ -38,13 +38,13 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|--- |---|---|---|---|
-| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (in progress) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#415](https://github.com/DidYouStudy/App/pull/415) (in progress) | - |
-| Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ | [#420](https://github.com/DidYouStudy/App/pull/420) (waiting review) | [#393](https://github.com/DidYouStudy/App/pull/393) (in progress) | - |
-| Daniel | 2 | [#400](https://github.com/DidYouStudy/App/pull/400) (in progress) | [#418](https://github.com/DidYouStudy/App/pull/418) (waiting review) | [#355](https://github.com/DidYouStudy/App/pull/355) (in progress) | [#360](https://github.com/DidYouStudy/App/pull/360) (in progress) |
-| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (in progress) | [#419](https://github.com/DidYouStudy/App/pull/419) (draft) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#400](https://github.com/DidYouStudy/App/pull/400) (in progress) |
+| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (in review) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#415](https://github.com/DidYouStudy/App/pull/415) (in review) | - |
+| Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ | [#420](https://github.com/DidYouStudy/App/pull/420) (waiting review) | [#393](https://github.com/DidYouStudy/App/pull/393) (in review) | - |
+| Daniel | 2 | [#400](https://github.com/DidYouStudy/App/pull/400) (in review) | [#418](https://github.com/DidYouStudy/App/pull/418) (waiting review) | [#355](https://github.com/DidYouStudy/App/pull/355) (in review) | [#360](https://github.com/DidYouStudy/App/pull/360) (in review) |
+| Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (in review) | [#419](https://github.com/DidYouStudy/App/pull/419) (draft) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#400](https://github.com/DidYouStudy/App/pull/400) (in review) |
 | Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#409](https://github.com/DidYouStudy/App/pull/409) (draft) | [#398](https://github.com/DidYouStudy/App/pull/398) (in review)| [#417](https://github.com/DidYouStudy/App/pull/417) (in review) |
 | Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ |
-| Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (in progress) | [#407](https://github.com/DidYouStudy/App/pull/407) (waiting review) | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ |
+| Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (in review) | [#407](https://github.com/DidYouStudy/App/pull/407) (waiting review) | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ |
 
 Also: [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 from Sprint 5, waiting review, under 100 lines), [#349](https://github.com/DidYouStudy/App/pull/349) (Arthur, draft, CI report, no Sprint task), and the small CI drafts [#342](https://github.com/DidYouStudy/App/pull/342), [#343](https://github.com/DidYouStudy/App/pull/343), [#344](https://github.com/DidYouStudy/App/pull/344), [#345](https://github.com/DidYouStudy/App/pull/345), [#346](https://github.com/DidYouStudy/App/pull/346) and [#348](https://github.com/DidYouStudy/App/pull/348) (Arthur, each under 100 lines).
 
@@ -55,6 +55,7 @@ Tags used in the table:
 - **(planned):** the PR does not exist yet.
 - **(draft):** the PR is open as a draft, not ready for review yet.
 - **(in progress):** the review has started (comments) but is not submitted yet.
+- **(in review):** the review was submitted but the PR is not yet merged. 
 - **(suggested):** the Scrum Master proposed this review and it is not done yet.
 - **(to be confirmed):** the entry is not definitive: it may not count for this Sprint, and the team will check.
 
