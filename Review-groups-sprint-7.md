@@ -38,7 +38,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|--- |---|---|---|---|
-| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (in progress) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | - | - |
+| Steven | 1 | [#360](https://github.com/DidYouStudy/App/pull/360) (in progress) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#415](https://github.com/DidYouStudy/App/pull/415) (in progress) | - |
 | Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ | [#420](https://github.com/DidYouStudy/App/pull/420) (waiting review) | [#393](https://github.com/DidYouStudy/App/pull/393) (in progress) | - |
 | Daniel | 2 | [#400](https://github.com/DidYouStudy/App/pull/400) (in progress) | [#418](https://github.com/DidYouStudy/App/pull/418) (waiting review) | [#355](https://github.com/DidYouStudy/App/pull/355) (in progress) | [#360](https://github.com/DidYouStudy/App/pull/360) (in progress) |
 | Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (in progress) | [#419](https://github.com/DidYouStudy/App/pull/419) (draft) | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | [#400](https://github.com/DidYouStudy/App/pull/400) (in progress) |
