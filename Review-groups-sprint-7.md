@@ -42,7 +42,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Maria | 1 | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ | - | - | - |
 | Daniel | 2 | [#400](https://github.com/DidYouStudy/App/pull/400) (waiting review) | - | - | - |
 | Yuhan | 2 | [#355](https://github.com/DidYouStudy/App/pull/355) (waiting review) | - | [#375](https://github.com/DidYouStudy/App/pull/375) ✅ | - |
-| Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#409](https://github.com/DidYouStudy/App/pull/409) (draft) | - | - |
+| Arthur | 2 | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#409](https://github.com/DidYouStudy/App/pull/409) (draft) | [398](https://github.com/DidYouStudy/App/pull/398)| [417](https://github.com/DidYouStudy/App/pull/417) |
 | Tudor | 2 | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ | [#383](https://github.com/DidYouStudy/App/pull/383) ✅ | [#399](https://github.com/DidYouStudy/App/pull/399) ✅ |
 | Loïs | 1 | [#393](https://github.com/DidYouStudy/App/pull/393) (waiting review) | [#407](https://github.com/DidYouStudy/App/pull/407) (draft) | [#387](https://github.com/DidYouStudy/App/pull/387) ✅ | [#388](https://github.com/DidYouStudy/App/pull/388) ✅ |
 
