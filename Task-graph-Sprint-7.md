@@ -53,7 +53,7 @@ graph LR
   end
   subgraph MAP["Map"]
     I374["#374 Fix map view and mapCenter<br/>Daniel"]:::done
-    I377["#377 Filter radius on the map<br/>Unassigned"]:::ready
+    I377["#377 Filter radius on the map<br/>Daniel"]:::ready
     I421["#421 Precise location state machine and fine-only provider<br/>Daniel"]:::done
     I394["#394 Share the filter switch row<br/>Steven"]:::done
   end
@@ -61,7 +61,7 @@ graph LR
     I369["#369 Organize ideas on the statistics<br/>Loïs"]:::ready
     I371["#371 Repository for tracked subjects<br/>Tudor"]:::done
     I378["#378 Subject confirmation dialog<br/>Unassigned"]:::blocked
-    I379["#379 Priority and confidence per subject<br/>Maria"]:::done
+    I379["#379 Priority level per subject<br/>Maria"]:::done
     I380["#380 Rate tracked subjects<br/>Unassigned"]:::blocked
     I372["#372 Statistics screen<br/>Unassigned"]:::blocked
     I76["#76 User statistics backend<br/>Unassigned"]:::blocked
