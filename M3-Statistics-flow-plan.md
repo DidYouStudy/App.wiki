@@ -33,10 +33,9 @@ For the new statistics user flow we have many decisions to make, some of them in
 ## Rendering of current session on the Dashboard
 
 **Decisions**: 
-- How the user sets effective study time. Start/stop toggle, +/- stepper, or a confirm-at-end prompt? Whichever is chosen must derive elapsed time from stored timestamps, not an in-memory counter, so it survives the app being closed.
-- How progress is shown. One ring for the session and one for the break, or a single ring that switches mode.
-- Which event counts as "current". What happens with overlapping events.
-- Tick rate of the progress display (every second or every minute).
+- How the user sets effective study time: **Toggle for focused/not, button for early start.**
+- How progress is shown: **A single ring, different shades for focus time and break time.**
+- What happens with overlapping events: **Every event gets its own card, switch between events by swiping.** 
 
 **Frontend:**
 - The current session card with components mentioned above. 
