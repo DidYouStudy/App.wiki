@@ -79,7 +79,7 @@ For the new statistics user flow we have many decisions to make, some of them in
 
 **Decisions**:
 - Where proposed sessions are rendered. On the calendar with a distinct style, or in a separate list?
-- Where proposals are stored. I'd keep them out of PersonalEvent, because they would otherwise show up in the calendar and in statistics. That means a separate model and repository.
+- Where proposals are stored: A separate model and repository.
 - How a proposal is accepted. Probably by converting it into a PersonalEvent. Also whether it can be dismissed.
 
 **Frontend:**
