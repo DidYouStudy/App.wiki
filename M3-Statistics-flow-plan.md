@@ -13,15 +13,16 @@ For the new statistics user flow we have many decisions to make, some of them in
 ## Data/Feedback collection: the starting point
 
 **Decisions made**:
-- Which session types are tracked: **Decided by the user themselves**
-- Which scores to collect: **A user-set priority score**
+- Which session types are tracked: **Let the users select among all individual session types on the preferences screen. The default choices are every type except exam and others. Group sessions are not tracked.**
+- Which scores to collect: **A user-set priority score.**
 - Event created for subject that hasn't been seen: **Prompt the user to track it or not**
 - Subject added to tracked subject list, no events exist yet: **Make subject picker check the tracked subject repository also**
 - How to update scores: **On the preferences screen (design available on Figma)**
 - How to record task completion state: **Store a snapshot containing task names as strings and time at which task was completed**
 
 **Frontend:**
-- Have a dialog/column for tracking/untracking subjects and setting priority levels on the preferences screen. 
+- Have a column for tracking/untracking subjects and setting priority levels on the preferences screen. 
+- Have a column for tracking/untracking types of sessions. 
 
 **Backend:**
 - **[DONE]** New TrackedSubjectsRepository. It stores which subjects the user tracks, keyed by the normalised subject key, at users/{uid}/meta/trackedSubjects. It follows the existing interface, Firestore, in-memory and provider pattern. Its record contains score field for the priority level. 
@@ -33,9 +34,9 @@ For the new statistics user flow we have many decisions to make, some of them in
 ## Rendering of current session on the Dashboard
 
 **Decisions**: 
-- How the user sets effective study time: **Toggle for focused/not, button for early start.**
-- How progress is shown: **A single ring, different shades for focus time and break time.**
-- What happens with overlapping events: **Every event gets its own card, switch between events by swiping.** 
+- How the user sets effective study time: **Possible to start early, end early and Toggle for focused/not, button for early start on the Your Day card and for early end on the Current Session Card**
+- How progress is shown: **A single ring, different shades for focus time and break time. Color of ring is color coded per sessions type. **
+- What happens with overlapping events: **Every event gets its own card. The event for which the subject priority is the highest is shown first by default. Swipe right to switch to the other cards. ** 
 
 **Frontend:**
 - The current session card with components mentioned above. 
