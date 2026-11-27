@@ -51,8 +51,8 @@ For the new statistics user flow we have many decisions to make, some of them in
 
 **Decisions**:
 - Separate statistics screen opened from the card, or the graph directly on the Dashboard?
-- Definition of "study time". Recorded time, planned time, or recorded with planned as a fallback when nothing was recorded? (What should be done if session was never started?)
-- Definition of "focus duration". Perhaps just the recorded time, judging from when the user triggers the toggle?
+- Definition of "study time": **The actual studying time recorded by the user. Affected by the user click of start early, end early and the "Start tracking toggle".**
+- Definition of "average focus duration": **Calculate the percentage of the actual studying time, against the total planned studying time.**
 - Time window for the stats (week, month, all time).
 
 **Frontend:**
