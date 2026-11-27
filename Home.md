@@ -13,6 +13,7 @@ We will also capture things like code review processes, communication protocols,
 - [Product Owner guide (draft)](https://github.com/DidYouStudy/App/wiki/Product-Owner)
 - [Review groups: Sprint 4](https://github.com/DidYouStudy/App/wiki/Review-Groups-Sprint-4)
 - [M3 Statistics flow plan](https://github.com/DidYouStudy/App/wiki/M3-Statistics-flow-plan)
+- [M3 open features & statistics decisions](https://github.com/DidYouStudy/App/wiki/M3-open-features-&-statistics-decisions)
 
 ## Links:
 ### Figma
