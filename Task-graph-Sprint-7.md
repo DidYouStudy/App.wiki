@@ -42,14 +42,14 @@ graph LR
   subgraph FIX["Calendar Screen"]
     I326["#326 Open group sessions from the Calendar<br/>Steven"]:::done
     I327["#327 Calendar loading indicator<br/>Steven"]:::done
-    P406["PR #406 Fix calendar retry race on week change<br/>Steven (no issue)"]:::done
   end
   subgraph OFF["Offline"]
     I306["#306 Block group session actions offline<br/>Maria"]:::done
   end
   subgraph PRF["Profile"]
-    I365["#365 Render the profile picture<br/>Yuhan"]:::done
-    I366["#366 Offline behavior for the profile<br/>Arthur"]:::done
+    I365["#365 Allow updating of the profile picture from Settings<br/>Yuhan"]:::done
+    I365["#405 Show profile picture for the group sessions<br/>Yuhan"]:::done
+    I366["#366 Implement offline behavior for the profile<br/>Arthur"]:::done
   end
   subgraph MAP["Map"]
     I374["#374 Fix map view and mapCenter<br/>Daniel"]:::done
@@ -59,7 +59,7 @@ graph LR
   end
   subgraph STA["Statistics"]
     I369["#369 Organize ideas on the statistics<br/>Loïs"]:::ready
-    I371["#371 Repository for tracked subjects<br/>Tudor"]:::done
+    I371["#371 Implement the repository for subjects tracked<br/>Tudor"]:::done
     I378["#378 Subject confirmation dialog<br/>Unassigned"]:::blocked
     I379["#379 Priority level per subject<br/>Maria"]:::done
     I380["#380 Rate tracked subjects<br/>Unassigned"]:::blocked
@@ -68,9 +68,9 @@ graph LR
     I402["#402 Refactor the subject picker<br/>Tudor"]:::done
   end
   subgraph DSH["Dashboard"]
-    I381["#381 Session feedback repository<br/>Unassigned"]:::ready
+    I381["#381 Add the session feedback repository<br/>Unassigned"]:::ready
     I382["#382 Compute and expose current sessions<br/>Roubilo"]:::done
-    I77["#77 Current session card on the dashboard<br/>Unassigned"]:::blocked
+    I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Unassigned"]:::blocked
   end
   subgraph CIQ["CI & Quality"]
     I412["#412 Improve CI speed and reliability<br/>Arthur"]:::done
