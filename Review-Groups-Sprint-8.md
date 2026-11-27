@@ -1,0 +1,63 @@
+# Review groups: Sprint 8
+
+Sprint 8: [Task graph](Task-Graph-Sprint-8) | **Review groups**
+
+Sprint dates: Fri 27 Nov to Fri 4 Dec 2026, 9AM. PRs merged and reviews submitted in this window count for this Sprint.
+
+Each person needs **2 significant PRs** and **2 significant reviews** per Sprint. To make reviewing easy, we split into review groups. Anyone in a group can review any PR from the same group, so the groups are just pools of reviewers. A group can have three or four people, so reviews stay flexible.
+
+Everyone can edit this page (including the Scrum Master). Update your own row when a PR is opened or a review is done.
+
+## Groups
+
+Groups are copied from Sprint 7 (to be updated if needed).
+
+```mermaid
+graph TB
+  subgraph G1["Group 1"]
+    direction LR
+    Loïs
+    Maria
+    Steven
+    Loïs ~~~ Maria ~~~ Steven
+  end
+  subgraph G2["Group 2"]
+    direction LR
+    Tudor
+    Daniel
+    Yuhan
+    Arthur
+    Tudor ~~~ Daniel ~~~ Yuhan ~~~ Arthur
+  end
+  G1 ~~~ G2
+```
+
+## Progress
+
+Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet. Reviews marked *(suggested)* are a starting point (here, the reviewers already requested on the PRs): swap them at the stand-up if it suits you better, but keep one reviewer per PR.
+
+| Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
+|---|---|---|---|---|---|
+| Steven | 1 | - | - | - | - |
+| Maria | 1 | - | - | - | - |
+| Daniel | 2 | - | - | - | - |
+| Yuhan | 2 | - | - | - | - |
+| Arthur | 2 | - | - | - | - |
+| Tudor | 2 | - | - | - | - |
+| Loïs | 1 | - | - | - | - |
+
+Last updated: 2026-11-27. The Scrum Master keeps this table up to date.
+
+Tags used in the table:
+- **(waiting review):** the PR is open, not a draft, and has no approval yet.
+- **(planned):** the PR does not exist yet.
+- **(draft):** the PR is open as a draft, not ready for review yet.
+- **(in progress):** the review has started (comments) but is not submitted yet.
+- **(in review):** the review was submitted but the PR is not yet merged.
+- **(suggested):** the Scrum Master proposed this review and it is not done yet.
+- **(to be confirmed):** the entry is not definitive: it may not count for this Sprint, and the team will check.
+
+**What counts as significant:** the Sprint requirement is two significant PRs and two significant reviews per person.
+- A significant PR changes **more than 100 lines of code**.
+- For reviews, leave at least one substantive comment or a change request; only clicking Approve does not count. Comments by review bots do not count.
+- **Only one reviewer counts per PR:** the person who gave the last approval before the merge. Other commenters on that PR do not get credit.

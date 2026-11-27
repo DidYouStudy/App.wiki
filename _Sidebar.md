@@ -25,9 +25,13 @@
 - [Task graph](Task-Graph-Sprint-6)
 - [Review groups](Review-Groups-Sprint-6)
 
-**Sprint 7 (current sprint)**
+**Sprint 7**
 - [Task graph](Task-Graph-Sprint-7)
 - [Review groups](Review-groups-sprint-7)
+
+**Sprint 8 (current sprint)**
+- [Task graph](Task-Graph-Sprint-8)
+- [Review groups](Review-Groups-Sprint-8)
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
