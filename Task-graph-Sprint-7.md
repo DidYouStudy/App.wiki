@@ -68,8 +68,8 @@ graph LR
     I402["#402 Refactor the subject picker<br/>Tudor"]:::done
   end
   subgraph DSH["Dashboard"]
-    I381["#381 Add the session feedback repository<br/>Unassigned"]:::ready
-    I382["#382 Compute and expose current sessions<br/>Roubilo"]:::done
+    I381["#381 Add the session feedback repository<br/>Loïs"]:::ready
+    I382["#382 Compute and expose current sessions<br/>Loïs"]:::done
     I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Unassigned"]:::blocked
   end
   subgraph CIQ["CI & Quality"]
