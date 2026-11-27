@@ -32,6 +32,7 @@
 **Sprint 8 (current sprint)**
 - [Task graph](Task-Graph-Sprint-8)
 - [Review groups](Review-Groups-Sprint-8)
+- [M3 open features & statistics decisions](M3-open-features-&-statistics-decisions)
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
