@@ -25,7 +25,7 @@ For the new statistics user flow we have many decisions to make, some of them in
 
 **Backend:**
 - **[DONE]** New TrackedSubjectsRepository. It stores which subjects the user tracks, keyed by the normalised subject key, at users/{uid}/meta/trackedSubjects. It follows the existing interface, Firestore, in-memory and provider pattern. Its record contains score field for the priority level. 
-- **[STARTED]** New SessionFeedbackRepository. It stores eventId, subject, eventType, studying intervals per user, at users/{uid}/feedback/{eventId}. Saving with the same ID replaces the record, like saveEvent, so retries are safe.
+- **[STARTED]** (outdated, now called StudyLogRepository) New SessionFeedbackRepository. It stores eventId, subject, eventType, studying intervals per user, at users/{uid}/feedback/{eventId}. Saving with the same ID replaces the record, like saveEvent, so retries are safe.
 - Refactor ScheduleImporter. Split import (ScheduleImporter.kt:43) into a parse step that returns events plus the distinct subjects, and a commit step that saves the events and the tracked subjects.
 - Refactor ScheduleImportViewModel. Add an AwaitingSubjectConfirmation(subjects) state next to ScheduleImportState.Success (ScheduleImportViewModel.kt:32). Change importSchedule (:52) to stop at that state and add confirm and cancel.
 - Update firestore.rules for the two new paths.
