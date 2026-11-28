@@ -74,3 +74,130 @@ graph LR
 **Boxes:** orange = in progress, yellow = ready to start, red = blocked, green = done.
 
 **Arrows:** a solid arrow means the first task must finish first. A dashed arrow means the tasks should coordinate, but neither has to wait.
+
+## By person
+
+This shows what is assigned **so far**, not final workload. Code work is shown as **PRs** (more than 100 lines of code changed), so a task with two large PRs counts twice; non-code work and code with no PR yet are shown as issues marked *(planned)*. Compare people by effort, not by number of boxes. The boxes do not necessarily take into account participation in group discussions, personal initiatives or autonomy.
+
+**Effort is an estimate and might be inaccurate.** Everyone can update the effort (outline) of their own tasks on this page when they know better.
+
+**Markers:** ✅ done, 🚧 in development / in review (close these first), ⭐ the logical next non-blocked task for that person once open PRs and in-development work are finished.
+
+```mermaid
+graph TB
+  subgraph P0["Daniel, SM"]
+    direction LR
+    B435["#435 Close undecided stats decisions (team) ✅"]:::design
+    B418["#418 Filter radius on map (for #377) 🚧"]:::frontend
+    B438["#438 SM aggregate feature & stat decisions 🚧"]:::team
+    B430["#430 Choose event types to track (planned) ⭐"]:::frontend
+    B392["#392 Session start, break & end notifications (planned)"]:::backend
+    B435 ~~~ B418 ~~~ B438 ~~~ B430 ~~~ B392
+  end
+  subgraph P1["Arthur"]
+    direction LR
+    B409["#409 Offline banner wiring (for #391) 🚧"]:::wiring
+    B378["#378 Choose subjects to track (planned) ⭐"]:::frontend
+    B372["#372 Subject Detail statistics screen (planned)"]:::frontend
+    B409 ~~~ B378 ~~~ B372
+  end
+  subgraph P2["Maria"]
+    direction LR
+    B432["#432 Update documentation for statistics 🚧"]:::design
+    B98["#98 App Settings screen (planned) ⭐"]:::frontend
+    B380["#380 Rate tracked subjects on Preferences (planned)"]:::frontend
+    B432 ~~~ B98 ~~~ B380
+  end
+  subgraph P3["Steven"]
+    direction LR
+    B398["#398 Validate group session rules (for #395) 🚧"]:::backend
+    B404["#404 CI PR milestone & label check (for #403, <100 lines) 🚧"]:::quality
+    B401["#401 Text feedback on past sessions (planned) ⭐"]:::frontend
+    B76["#76 User statistics backend (planned)"]:::backend
+    B398 ~~~ B404 ~~~ B401 ~~~ B76
+  end
+  subgraph P4["Loïs"]
+    direction LR
+    B386["#386 Statistics decision plan (for #369, draft) 🚧"]:::design
+    B381["#381 Session feedback repository 🚧"]:::backend
+    B439["#439 Start now button on Your Day card (planned) ⭐"]:::frontend
+    B75["#75 Weekly stats on Dashboard (planned)"]:::wiring
+    B386 ~~~ B381 ~~~ B439 ~~~ B75
+  end
+  subgraph P5["Tudor"]
+    direction LR
+    B429["#429 Add mockups of new features to Figma 🚧"]:::design
+    B440["#440 Prompt unseen subjects & cap tasks at 50 (planned) ⭐"]:::frontend
+    B77["#77 Current sessions card & Start/Stop toggle (planned)"]:::frontend
+    B429 ~~~ B440 ~~~ B77
+  end
+  subgraph P6["Yuhan"]
+    direction LR
+    B289["#289 Review & improve AGENTS.md (for #173, <100 lines) 🚧"]:::team
+    B434["#434 Profile picture in topBars & Event Details (planned) ⭐"]:::frontend
+    B436["#436 Delete a profile picture (planned)"]:::frontend
+    B289 ~~~ B434 ~~~ B436
+  end
+  P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6
+  classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
+  classDef backend fill:#e4d7ff,stroke:#7a42d6,color:#1f2328
+  classDef wiring fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
+  classDef design fill:#fff1b8,stroke:#b88a00,color:#1f2328
+  classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
+  classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
+  classDef small stroke-width:1px
+  classDef medium stroke-width:3px
+  classDef large stroke-width:6px
+  classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
+  class B435,B418,B430,B432,B380,B404,B401,B386,B381,B439,B440,B289,B436 small
+  class B438,B392,B409,B378,B372,B98,B398,B76,B75,B434 medium
+  class B429,B77 large
+```
+
+**Order:** each row reads left to right in suggested working order: done, already open PRs and in-development tasks to close first, then the next non-blocked task (⭐), then the remaining tasks.
+
+**Colours show the type of task, matching the Scrum Board:**
+
+```mermaid
+graph LR
+  K0["Frontend"]:::frontend
+  K1["Backend"]:::backend
+  K2["Wiring"]:::wiring
+  K3["Design and discussion"]:::design
+  K4["Cleanup, refactor, bug fix, testing"]:::quality
+  K5["Scrum Master, Product Owner, team work"]:::team
+  K0 ~~~ K1 ~~~ K2 ~~~ K3 ~~~ K4 ~~~ K5
+  classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
+  classDef backend fill:#e4d7ff,stroke:#7a42d6,color:#1f2328
+  classDef wiring fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
+  classDef design fill:#fff1b8,stroke:#b88a00,color:#1f2328
+  classDef quality fill:#d0f0d6,stroke:#2da44e,color:#1f2328
+  classDef team fill:#e6e6e6,stroke:#6e7781,color:#1f2328
+```
+
+**Outline shows the effort,** which combines time, complexity and uncertainty. The highest of the three sets the level:
+
+- **Low:** small or repetitive, with a clear path and little risk.
+- **Medium:** some design choices or several files, with a few unknowns.
+- **High:** complex or uncertain, crosses layers, or depends on others.
+
+```mermaid
+graph LR
+  Z0["Low effort"]:::small
+  Z1["Medium effort"]:::medium
+  Z2["High effort"]:::large
+  Z0 ~~~ Z1 ~~~ Z2
+  classDef small fill:#ffffff,stroke:#57606a,stroke-width:1px,color:#1f2328
+  classDef medium fill:#ffffff,stroke:#57606a,stroke-width:3px,color:#1f2328
+  classDef large fill:#ffffff,stroke:#57606a,stroke-width:6px,color:#1f2328
+```
+
+## Time reference
+
+A rough guide for estimating, not a rule. Estimates on the board have been too low, so use these as a starting point and correct them with your own experience.
+
+| Effort | Typical time | Estimate on the board |
+|---|---|---|
+| Low | 2 to 3 hours | 3 hours |
+| Medium | 4 to 6 hours | 5 hours |
+| High | 7 to 10 hours | 8 hours |

@@ -10,43 +10,45 @@ Everyone can edit this page (including the Scrum Master). Update your own row wh
 
 ## Groups
 
-Groups are copied from Sprint 7 (to be updated if needed).
+Groups are arranged to close the already-open PRs (`#409`, `#398`, `#418`) with their existing/domain-matched reviewers and pair the non-blocked Sprint 8 tasks with people who know those areas.
 
 ```mermaid
 graph TB
   subgraph G1["Group 1"]
     direction LR
-    Loïs
+    Arthur
     Maria
     Steven
-    Loïs ~~~ Maria ~~~ Steven
+    Arthur ~~~ Maria ~~~ Steven
   end
   subgraph G2["Group 2"]
     direction LR
-    Tudor
     Daniel
+    Loïs
+    Tudor
     Yuhan
-    Arthur
-    Tudor ~~~ Daniel ~~~ Yuhan ~~~ Arthur
+    Daniel ~~~ Loïs ~~~ Tudor ~~~ Yuhan
   end
   G1 ~~~ G2
 ```
 
 ## Progress
 
-Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet. Reviews marked *(suggested)* are a starting point (here, the reviewers already requested on the PRs): swap them at the stand-up if it suits you better, but keep one reviewer per PR.
+Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, or review submitted). Leave `-` while nothing exists yet. Reviews marked *(suggested)* are a starting point: swap them at the stand-up if it suits you better, but keep one reviewer per PR.
 
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
-| Steven | 1 | - | - | - | - |
-| Maria | 1 | - | - | - | - |
-| Daniel | 2 | - | - | - | - |
-| Yuhan | 2 | - | - | - | - |
-| Arthur | 2 | - | - | - | - |
-| Tudor | 2 | - | - | - | - |
-| Loïs | 1 | - | - | - | - |
+| Arthur | 1 | [#409](https://github.com/DidYouStudy/App/pull/409) (in review) | [#378](https://github.com/DidYouStudy/App/issues/378) (planned) | [#398](https://github.com/DidYouStudy/App/pull/398) (in review) | [#98](https://github.com/DidYouStudy/App/issues/98) (suggested) |
+| Maria | 1 | [#98](https://github.com/DidYouStudy/App/issues/98) (planned) | [#380](https://github.com/DidYouStudy/App/issues/380) (planned) | [#409](https://github.com/DidYouStudy/App/pull/409) (in review) | [#401](https://github.com/DidYouStudy/App/issues/401) (suggested) |
+| Steven | 1 | [#398](https://github.com/DidYouStudy/App/pull/398) (in review) | [#401](https://github.com/DidYouStudy/App/issues/401) (planned) | [#378](https://github.com/DidYouStudy/App/issues/378) (suggested) | [#380](https://github.com/DidYouStudy/App/issues/380) (suggested) |
+| Daniel | 2 | [#418](https://github.com/DidYouStudy/App/pull/418) (waiting review) | [#430](https://github.com/DidYouStudy/App/issues/430) (planned) | [#436](https://github.com/DidYouStudy/App/issues/436) (suggested) | [#77](https://github.com/DidYouStudy/App/issues/77) (suggested) |
+| Loïs | 2 | [#439](https://github.com/DidYouStudy/App/issues/439) (planned) | [#75](https://github.com/DidYouStudy/App/issues/75) (planned) | [#440](https://github.com/DidYouStudy/App/issues/440) (suggested) | [#434](https://github.com/DidYouStudy/App/issues/434) (suggested) |
+| Tudor | 2 | [#440](https://github.com/DidYouStudy/App/issues/440) (planned) | [#77](https://github.com/DidYouStudy/App/issues/77) (planned) | [#430](https://github.com/DidYouStudy/App/issues/430) (suggested) | [#439](https://github.com/DidYouStudy/App/issues/439) (suggested) |
+| Yuhan | 2 | [#434](https://github.com/DidYouStudy/App/issues/434) (planned) | [#436](https://github.com/DidYouStudy/App/issues/436) (planned) | [#418](https://github.com/DidYouStudy/App/pull/418) (suggested) | [#75](https://github.com/DidYouStudy/App/issues/75) (suggested) |
 
-Last updated: 2026-11-27. The Scrum Master keeps this table up to date.
+Also: [#386](https://github.com/DidYouStudy/App/pull/386) (Loïs, #369, draft docs PR, 148 lines, to be confirmed), [#404](https://github.com/DidYouStudy/App/pull/404) (Steven, #403 CI check, waiting review from Arthur, under 100 lines), [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 `AGENTS.md`, under 100 lines), and [#280](https://github.com/DidYouStudy/App/pull/280) (Yuhan, map fixes, under 100 lines).
+
+Last updated: 2026-11-28. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
