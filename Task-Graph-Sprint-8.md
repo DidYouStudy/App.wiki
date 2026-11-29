@@ -18,24 +18,25 @@ graph LR
     I378["#378 Choose subjects to track on Preferences screen<br/>Arthur"]:::ready
     I380["#380 Rate tracked subjects<br/>Maria"]:::blocked
     I372["#372 Statistics screen<br/>Arthur"]:::blocked
-    I76["#76 User statistics backend<br/>Steven"]:::blocked
+    I76["#76 User statistics backend<br/>Steven"]:::active
     I430["#430 Choose event types to track in Preferences<br/>Daniel"]:::ready
     I401["#401 Allow text feedback on past sessions from Event Details<br/>Steven"]:::ready
     I429["#429 Add mockups of new features to Figma<br/>Tudor"]:::active
     I435["#435 Close remaining undecided statistics decisions<br/>Loïs, Yuhan, Daniel, Steven, Maria"]:::done
     I432["#432 Update documentation for the statistics<br/>Maria"]:::active
-    I438["#438 SM aggregate feature & statistic decisions<br/>Daniel"]:::active
+    I438["#438 SM aggregate feature & statistic decisions<br/>Daniel"]:::done
     I440["#440 Prompt to track unseen subjects and cap event tasks at 50<br/>Tudor"]:::ready
   end
   subgraph DSH["Dashboard"]
     I381["#381 Add the session feedback repository<br/>Loïs"]:::active
-    I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Tudor"]:::blocked
+    I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Tudor"]:::active
     I75["#75 Weekly stats visualisation on Dashboard<br/>Loïs"]:::blocked
     I439["#439 Add Start now button and warning dialog to Your Day card<br/>Loïs"]:::ready
-    I392["#392 Notify user for session starts, breaks, and planned ends<br/>Daniel"]:::ready
+    I392["#392 Notify user for session starts, breaks, and planned ends<br/>Unassigned"]:::ready
+    I443["#443 StudyLog Firestore storage & rules<br/>Daniel"]:::ready
   end
   subgraph PRF["Profile & Settings"]
-    I434["#434 Show profile picture in topBars and Event Details<br/>Yuhan"]:::ready
+    I434["#434 Show profile picture in topBars and Event Details<br/>Yuhan"]:::active
     I436["#436 Delete a profile picture<br/>Yuhan"]:::ready
     I98["#98 App Settings screen with theme and device preferences<br/>Maria"]:::ready
   end
@@ -65,6 +66,9 @@ graph LR
   I98 -.-> I77
   I392 -.-> I77
   I434 -.-> I436
+  I443 -.-> I77
+  I443 -.-> I76
+  I443 -.-> I401
   classDef active fill:#ffd9b0,stroke:#d9742b,color:#4a2406
   classDef ready fill:#fff1b8,stroke:#b88a00,color:#3d2e00
   classDef blocked fill:#ffd0d0,stroke:#cf2c2c,color:#5a1010
@@ -88,11 +92,11 @@ graph TB
   subgraph P0["Daniel, SM"]
     direction LR
     B435["#435 Close undecided stats decisions (team) ✅"]:::design
+    B438["#438 SM aggregate feature & stat decisions ✅"]:::team
     B418["#418 Filter radius on map (for #377) 🚧"]:::frontend
-    B438["#438 SM aggregate feature & stat decisions 🚧"]:::team
     B430["#430 Choose event types to track (planned) ⭐"]:::frontend
-    B392["#392 Session start, break & end notifications (planned)"]:::backend
-    B435 ~~~ B418 ~~~ B438 ~~~ B430 ~~~ B392
+    B443["#443 StudyLog Firestore storage & rules (planned)"]:::backend
+    B435 ~~~ B438 ~~~ B418 ~~~ B430 ~~~ B443
   end
   subgraph P1["Arthur"]
     direction LR
@@ -112,9 +116,9 @@ graph TB
     direction LR
     B398["#398 Validate group session rules (for #395) 🚧"]:::backend
     B404["#404 CI PR milestone & label check (for #403, <100 lines) 🚧"]:::quality
+    B442["#442 Dashboard study statistics (for #76, draft) 🚧"]:::backend
     B401["#401 Text feedback on past sessions (planned) ⭐"]:::frontend
-    B76["#76 User statistics backend (planned)"]:::backend
-    B398 ~~~ B404 ~~~ B401 ~~~ B76
+    B398 ~~~ B404 ~~~ B442 ~~~ B401
   end
   subgraph P4["Loïs"]
     direction LR
@@ -127,18 +131,22 @@ graph TB
   subgraph P5["Tudor"]
     direction LR
     B429["#429 Add mockups of new features to Figma 🚧"]:::design
+    B77["#77 Current sessions card & Start/Stop toggle 🚧"]:::frontend
     B440["#440 Prompt unseen subjects & cap tasks at 50 (planned) ⭐"]:::frontend
-    B77["#77 Current sessions card & Start/Stop toggle (planned)"]:::frontend
-    B429 ~~~ B440 ~~~ B77
+    B429 ~~~ B77 ~~~ B440
   end
   subgraph P6["Yuhan"]
     direction LR
     B289["#289 Review & improve AGENTS.md (for #173, <100 lines) 🚧"]:::team
-    B434["#434 Profile picture in topBars & Event Details (planned) ⭐"]:::frontend
-    B436["#436 Delete a profile picture (planned)"]:::frontend
+    B434["#434 Profile picture in topBars & Event Details 🚧"]:::frontend
+    B436["#436 Delete a profile picture (planned) ⭐"]:::frontend
     B289 ~~~ B434 ~~~ B436
   end
-  P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6
+  subgraph P7["Not assigned yet"]
+    direction LR
+    B392["#392 Session start, break & end notifications (planned)"]:::backend
+  end
+  P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
   classDef backend fill:#e4d7ff,stroke:#7a42d6,color:#1f2328
   classDef wiring fill:#ffd6ec,stroke:#c93a8c,color:#1f2328
@@ -150,7 +158,7 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class B435,B418,B430,B432,B380,B404,B401,B386,B381,B439,B440,B289,B436 small
-  class B438,B392,B409,B378,B372,B98,B398,B76,B75,B434 medium
+  class B438,B392,B443,B409,B378,B372,B98,B398,B442,B75,B434 medium
   class B429,B77 large
 ```
 

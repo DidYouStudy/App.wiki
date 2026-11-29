@@ -39,16 +39,16 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
 | Arthur | 1 | [#409](https://github.com/DidYouStudy/App/pull/409) (in review) | [#378](https://github.com/DidYouStudy/App/issues/378) (planned) | [#398](https://github.com/DidYouStudy/App/pull/398) (in review) | [#98](https://github.com/DidYouStudy/App/issues/98) (suggested) |
-| Maria | 1 | [#98](https://github.com/DidYouStudy/App/issues/98) (planned) | [#380](https://github.com/DidYouStudy/App/issues/380) (planned) | [#409](https://github.com/DidYouStudy/App/pull/409) (in review) | [#401](https://github.com/DidYouStudy/App/issues/401) (suggested) |
-| Steven | 1 | [#398](https://github.com/DidYouStudy/App/pull/398) (in review) | [#401](https://github.com/DidYouStudy/App/issues/401) (planned) | [#378](https://github.com/DidYouStudy/App/issues/378) (suggested) | [#380](https://github.com/DidYouStudy/App/issues/380) (suggested) |
+| Maria | 1 | [#98](https://github.com/DidYouStudy/App/issues/98) (planned) | [#380](https://github.com/DidYouStudy/App/issues/380) (planned) | [#409](https://github.com/DidYouStudy/App/pull/409) (in review) | [#442](https://github.com/DidYouStudy/App/pull/442) (suggested) |
+| Steven | 1 | [#398](https://github.com/DidYouStudy/App/pull/398) (in review) | [#442](https://github.com/DidYouStudy/App/pull/442) (draft) | [#378](https://github.com/DidYouStudy/App/issues/378) (suggested) | [#380](https://github.com/DidYouStudy/App/issues/380) (suggested) |
 | Daniel | 2 | [#418](https://github.com/DidYouStudy/App/pull/418) (waiting review) | [#430](https://github.com/DidYouStudy/App/issues/430) (planned) | [#436](https://github.com/DidYouStudy/App/issues/436) (suggested) | [#77](https://github.com/DidYouStudy/App/issues/77) (suggested) |
 | Loïs | 2 | [#439](https://github.com/DidYouStudy/App/issues/439) (planned) | [#75](https://github.com/DidYouStudy/App/issues/75) (planned) | [#440](https://github.com/DidYouStudy/App/issues/440) (suggested) | [#434](https://github.com/DidYouStudy/App/issues/434) (suggested) |
 | Tudor | 2 | [#440](https://github.com/DidYouStudy/App/issues/440) (planned) | [#77](https://github.com/DidYouStudy/App/issues/77) (planned) | [#430](https://github.com/DidYouStudy/App/issues/430) (suggested) | [#439](https://github.com/DidYouStudy/App/issues/439) (suggested) |
 | Yuhan | 2 | [#434](https://github.com/DidYouStudy/App/issues/434) (planned) | [#436](https://github.com/DidYouStudy/App/issues/436) (planned) | [#418](https://github.com/DidYouStudy/App/pull/418) (suggested) | [#75](https://github.com/DidYouStudy/App/issues/75) (suggested) |
 
-Also: [#386](https://github.com/DidYouStudy/App/pull/386) (Loïs, #369, draft docs PR, 148 lines, to be confirmed), [#404](https://github.com/DidYouStudy/App/pull/404) (Steven, #403 CI check, waiting review from Arthur, under 100 lines), [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 `AGENTS.md`, under 100 lines), and [#280](https://github.com/DidYouStudy/App/pull/280) (Yuhan, map fixes, under 100 lines).
+Also: [#386](https://github.com/DidYouStudy/App/pull/386) (Loïs, #369, draft docs PR, 148 lines, to be confirmed), [#404](https://github.com/DidYouStudy/App/pull/404) (Steven, #403 CI check, waiting review from Arthur, under 100 lines), [#289](https://github.com/DidYouStudy/App/pull/289) (Yuhan, #173 `AGENTS.md`, under 100 lines), [#280](https://github.com/DidYouStudy/App/pull/280) (Yuhan, map fixes, under 100 lines), [#401](https://github.com/DidYouStudy/App/issues/401) (Steven, planned), and [#443](https://github.com/DidYouStudy/App/issues/443) (Daniel, planned).
 
-Last updated: 2026-11-28. The Scrum Master keeps this table up to date.
+Last updated: 2026-11-29. The Scrum Master keeps this table up to date.
 
 Tags used in the table:
 - **(waiting review):** the PR is open, not a draft, and has no approval yet.
