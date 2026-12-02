@@ -255,7 +255,7 @@ flowchart LR
 - **Sources:** PO decision (2026-11-27).
 
 ### 5.3 Issue & Documentation Cleanup Actions (To Apply Later)
-- **Status:** **Ready to apply**
+- **Status:** **Applied**
 - **Checklist:**
   1. **`#77` (Current session card):** Use `StudyLogRepository` (`#407` / `#381`) instead of `PersonalEvent.studyRecord`; implement decreasing countdown, `Start tracking time` / `Pause tracking time` (with short cooldown), `End event` (with confirmation dialog), `Start now` on Your Day (with irreversible-change popup + "Never again", shifting both start & end time), 2h overshoot auto-close, Figma ring (D4: full color focus, dashed breaks), untracked helper message, left/right swipeable overlapping cards (highest priority first, arbitrary tie-break, top 3 tasks scrollable, mutual exclusion on tracking). Fix size mismatch (480 vs. 120).
   2. **`#76` (Statistics backend):** Personal events only; D7 (actual focus time) & D8 (`actual / (planned - suggested breaks)`, capped at 100%, unstarted = 0%, short sessions subtract 0 breaks); ignore deleted events; respect global tracked event types (D1).
