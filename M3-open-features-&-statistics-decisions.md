@@ -1,6 +1,6 @@
 # M3 Open Features & Statistics Decisions
 
-> **Last updated:** 2026-11-27  
+> **Last updated:** 2026-12-02  
 > **Sources cross-checked:**
 > - [PR #386](https://github.com/DidYouStudy/App/pull/386) `docs/statistics/decisions.md` (commit `8561af8`) + all 70 inline review comments, reactions & issue comments (through 2026-11-27 19:37 UTC)
 > - Wiki [M3 Statistics flow plan](M3-Statistics-flow-plan) (last updated 2026-11-27 11:42 CET)
