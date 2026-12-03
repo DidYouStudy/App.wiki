@@ -18,7 +18,7 @@ graph LR
     I378["#378 Choose subjects to track on Preferences screen<br/>Arthur"]:::active
     I380["#380 Rate tracked subjects<br/>Maria"]:::blocked
     I372["#372 Statistics screen<br/>Arthur"]:::blocked
-    I76["#76 User statistics backend<br/>Steven"]:::active
+    I76["#76 User statistics backend<br/>Steven"]:::done
     I430["#430 Choose event types to track in Preferences<br/>Daniel"]:::active
     I401["#401 Allow text feedback on past sessions from Event Details<br/>Steven"]:::active
     I429["#429 Add mockups of new features to Figma<br/>Tudor"]:::active
@@ -30,7 +30,7 @@ graph LR
   subgraph DSH["Dashboard"]
     I381["#381 Add the session feedback repository<br/>Loïs"]:::active
     I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Tudor"]:::active
-    I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::blocked
+    I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::ready
     I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::blocked
     I392["#392 Notify user for session starts, breaks, and planned ends<br/>Yuhan"]:::ready
     I443["#443 StudyLog Firestore storage & rules<br/>Loïs"]:::active
@@ -104,44 +104,47 @@ graph TB
   subgraph P1["Arthur"]
     direction LR
     B409["#409 Offline banner wiring (for #391) ✅"]:::wiring
-    B457["#457 Choose subjects to track (for #378, draft) 🚧"]:::frontend
+    B457["#457 Choose subjects to track (for #378) 🚧"]:::frontend
     B372["#372 Subject Detail statistics screen (planned) ⭐"]:::frontend
     B409 ~~~ B457 ~~~ B372
   end
   subgraph P2["Maria"]
     direction LR
     B432["#432 Update documentation for statistics ✅"]:::design
-    B458["#458 App Settings screen (for #98, draft) 🚧"]:::frontend
-    B380["#380 Rate tracked subjects on Preferences (planned) ⭐"]:::frontend
-    B75["#75 Weekly stats on Dashboard (planned)"]:::wiring
-    B432 ~~~ B458 ~~~ B380 ~~~ B75
+    B465["#465 App Settings data layer (for #98, 1/3) 🚧"]:::frontend
+    B466["#466 App Settings ViewModel (for #98, 2/3) 🚧"]:::frontend
+    B468["#468 App Settings screen (for #98, 3/3) 🚧"]:::frontend
+    B75["#75 Weekly stats on Dashboard (planned) ⭐"]:::wiring
+    B380["#380 Rate tracked subjects on Preferences (planned)"]:::frontend
+    B432 ~~~ B465 ~~~ B466 ~~~ B468 ~~~ B75 ~~~ B380
   end
   subgraph P3["Steven"]
     direction LR
+    B442["#442 Dashboard study statistics (for #76) ✅"]:::backend
     B398["#398 Validate group session rules (for #395) 🚧"]:::backend
     B404["#404 CI PR milestone & label check (for #403, <100 lines) 🚧"]:::quality
-    B442["#442 Dashboard study statistics (for #76) 🚧"]:::backend
     B452["#452 Session comment VM (for #401, 1/4) 🚧"]:::frontend
     B453["#453 Session comment screen (for #401, 2/4) 🚧"]:::frontend
     B454["#454 Session comment dictation (for #401, 3/4, draft) 🚧"]:::frontend
     B456["#456 Event Details comment (for #401, 4/4, draft) 🚧"]:::frontend
-    B398 ~~~ B404 ~~~ B442 ~~~ B452 ~~~ B453 ~~~ B454 ~~~ B456
+    B442 ~~~ B398 ~~~ B404 ~~~ B452 ~~~ B453 ~~~ B454 ~~~ B456
   end
   subgraph P4["Loïs"]
     direction LR
     B369["#369 Organize stats decisions ✅"]:::design
     B450["#450 StudyLog Firestore rules (for #443) ✅"]:::backend
     B381["#381 Session feedback repository 🚧"]:::backend
-    B443["#443 StudyLog Firestore storage (planned) ⭐"]:::backend
-    B369 ~~~ B450 ~~~ B381 ~~~ B443
+    B467["#467 StudyLog Firestore storage (for #443, draft) 🚧"]:::backend
+    B369 ~~~ B450 ~~~ B381 ~~~ B467
   end
   subgraph P5["Tudor"]
     direction LR
-    B445["#445 Current event card VM (for #77, 1/2) ✅"]:::frontend
+    B445["#445 Current event card VM (for #77, 1/3) ✅"]:::frontend
     B429["#429 Add mockups of new features to Figma 🚧"]:::design
-    B447["#447 Current event card UI (for #77, 2/2, draft) 🚧"]:::frontend
+    B464["#464 Current event card ring (for #77, 2/3) 🚧"]:::frontend
+    B447["#447 Current event card carousel (for #77, 3/3) 🚧"]:::frontend
     B440["#440 Prompt unseen subjects & cap tasks at 50 (planned) ⭐"]:::frontend
-    B445 ~~~ B429 ~~~ B447 ~~~ B440
+    B445 ~~~ B429 ~~~ B464 ~~~ B447 ~~~ B440
   end
   subgraph P6["Yuhan"]
     direction LR
@@ -163,7 +166,7 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class B435,B418,B462,B463,B439,B432,B380,B404,B369,B381,B440,B289 small
-  class B438,B392,B450,B443,B409,B457,B372,B458,B398,B442,B452,B453,B454,B456,B75,B446,B460 medium
+  class B438,B392,B450,B467,B409,B457,B372,B465,B466,B468,B398,B442,B452,B453,B454,B456,B75,B464,B446,B460 medium
   class B429,B445,B447 large
 ```
 
