@@ -15,8 +15,8 @@ graph LR
   end
   subgraph STA["Statistics"]
     I369["#369 Organize ideas on the statistics<br/>Loïs"]:::done
-    I378["#378 Choose subjects to track on Preferences screen<br/>Arthur"]:::active
-    I380["#380 Rate tracked subjects<br/>Maria"]:::blocked
+    I378["#378 Choose subjects to track on Preferences screen<br/>Arthur"]:::done
+    I380["#380 Rate tracked subjects<br/>Maria"]:::ready
     I372["#372 Statistics screen<br/>Arthur"]:::blocked
     I76["#76 User statistics backend<br/>Steven"]:::done
     I430["#430 Choose event types to track in Preferences<br/>Daniel"]:::done
@@ -34,7 +34,7 @@ graph LR
     I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::blocked
     I392["#392 Notify user for session starts, breaks, and planned ends<br/>Yuhan"]:::ready
     I443["#443 StudyLog Firestore storage & rules<br/>Loïs"]:::active
-    I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::ready
+    I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::active
   end
   subgraph PRF["Profile & Settings"]
     I434["#434 Show profile picture in topBars and Event Details<br/>Yuhan"]:::done
@@ -97,23 +97,23 @@ graph TB
     B438["#438 SM aggregate feature & stat decisions ✅"]:::team
     B418["#418 Filter radius on map (for #377) ✅"]:::frontend
     B462["#462 Choose event types to track (for #430) ✅"]:::frontend
-    B463["#463 Redesign Your Day card (planned) ⭐"]:::frontend
-    B439["#439 Start now button on Your Day card (planned)"]:::frontend
+    B463["#463 Redesign Your Day card 🚧"]:::frontend
+    B439["#439 Start now button on Your Day card (planned) ⭐"]:::frontend
     B435 ~~~ B438 ~~~ B418 ~~~ B462 ~~~ B463 ~~~ B439
   end
   subgraph P1["Arthur"]
     direction LR
     B409["#409 Offline banner wiring (for #391) ✅"]:::wiring
-    B457["#457 Choose subjects to track (for #378) 🚧"]:::frontend
+    B457["#457 Choose subjects to track (for #378) ✅"]:::frontend
     B372["#372 Subject Detail statistics screen (planned) ⭐"]:::frontend
     B409 ~~~ B457 ~~~ B372
   end
   subgraph P2["Maria"]
     direction LR
     B432["#432 Update documentation for statistics ✅"]:::design
-    B465["#465 App Settings data layer (for #98, 1/3) 🚧"]:::frontend
-    B466["#466 App Settings ViewModel (for #98, 2/3) 🚧"]:::frontend
-    B468["#468 App Settings screen (for #98, 3/3) 🚧"]:::frontend
+    B465["#465 App Settings data layer (for #98/#476, 1/3) ✅"]:::frontend
+    B466["#466 App Settings ViewModel (for #98/#477, 2/3) ✅"]:::frontend
+    B468["#468 App Settings screen (for #98/#478, 3/3) 🚧"]:::frontend
     B75["#75 Weekly stats on Dashboard 🚧"]:::wiring
     B380["#380 Rate tracked subjects on Preferences (planned) ⭐"]:::frontend
     B432 ~~~ B465 ~~~ B466 ~~~ B468 ~~~ B75 ~~~ B380
