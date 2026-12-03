@@ -10,6 +10,8 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 | [Split PR agent skill](Split-PR-Agent-Skill) | Propose, and then build, a stack of small PRs from a large change |
 | [PR description agent skill](PR-description-Agent-Skill) | Clear, visual PR descriptions |
 | [PR review comment agent skill](PR-review-comment-Agent-Skill) | A readable template for review comments |
+| [Test scenarios agent skill](Test-Scenarios-Agent-Skill) | Design test scenarios before writing tests, and check what tests prove |
+| [Android PR review agent skill](Android-PR-Review-Agent-Skill) | Review a PR for correctness, MVVM boundaries and test coverage |
 | [Scrum Master agent skill](Scrum-Master-Agent-Skill) | Help the Scrum Master with task assignment, the task graph and the review groups |
 
 ## Models & Agents choice

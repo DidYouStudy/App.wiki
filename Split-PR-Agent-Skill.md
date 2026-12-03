@@ -11,6 +11,7 @@ This page is the full text of an AI agent skill (`SKILL.md`) that helps you **sp
 - **Starts with a friendly proposal, before building anything:** how many PRs, what each one does, why it helps, what it costs, and a ★ to ★★★★★ score for the trade-off. A low score means "don't split". You approve or change the plan first.
 - Helps you **decide how to split**: by concern (rename, new structure, real change, mechanical updates) when the change breaks an API, or by layer when each part only adds code and ships its own tests. It depends, and the agent says why. Each PR builds and passes its checks alone.
 - **Builds the stack** of branches, one per PR, each on the previous one, with the checks run before every push.
+- **Handles review fixes in a stack:** merge forward by default once reviews have started, rebase only when it fits better (code moving between PRs, nothing reviewed yet), and then force-push safely with a lease.
 - **Suggests** who is affected and who could review, and drafts a short heads-up for people whose open PR conflicts.
 - **The human decides:** the agent never requests reviewers, posts to teammates, marks a PR ready, or merges. It opens PRs only when you ask, as drafts, linked as a GitHub stack. Review and merging are yours.
 - A prototype, if used, is only a measuring tool. The final result is shaped by reviews and new ideas.
@@ -79,7 +80,7 @@ Wait for the answer. Build only after the user agrees, and adjust the plan if th
 
 ## 3. Build it
 
-- Work in a **worktree** so the main checkout stays untouched. Copy the untracked local files the build needs (local config, keys); never commit them.
+- Work in a **worktree** so the main checkout stays untouched. Copy the untracked local files the build needs (here `local.properties` and `app/google-services.json`); never commit them. Each worktree starts its own Gradle daemon: build one at a time and `./gradlew --stop` when done.
 - One branch per PR, each created from the previous one (`git switch -c next previous`). PR 1 targets the default branch, PR 2 targets PR 1's branch, and so on. **All drafts** when opened, linked as a GitHub stack. Branches can stay local until the user asks to open the PRs.
 - Before each push run the project's formatter and its checks (build, lint, tests). Chain with `&&` before `git push`, never `;`, so a failed check cannot push.
 - Follow the project's rules for commit messages and for crediting AI (for example in `AGENTS.md` or `CONTRIBUTING`).
@@ -94,7 +95,15 @@ Wait for the answer. Build only after the user agrees, and adjust the plan if th
 
 ## 5. Fix review comments and CI
 
-- Push fixes as **new commits on the base PR**, then merge forward (`git switch next && git merge previous`). No force-push, so reviewers keep their context.
+- **Default once reviews have started: merge forward.** Push fixes as new commits on the base PR, then `git switch next && git merge previous`. No force-push, so reviewers keep "changes since your last review", their comments stay anchored, and each conflict is resolved once.
+- **Rebase instead when merging forward does not fit,** and say why:
+  - code moves *between* PRs (a helper leaving PR 1 for PR 2): history must change for PR 1's diff to stop showing it;
+  - nobody has reviewed the later PRs yet, so there is no context to lose;
+  - the stack has drifted far from `main` and merges would bury the diff.
+  Then replay only each PR's own commits: `git rebase --onto <new-base> <old-base>`, from the lowest PR up.
+- **Force-push only with a lease pinned to the SHA you started from:** `git push --force-with-lease=<branch>:<sha> origin HEAD:refs/heads/<branch>`. Fetch first; someone (or GitHub's "Update branch") may have rebased the branch meanwhile. If the lease fails, compare with `git patch-id` or `git diff` before rebuilding on top of it.
+- **After resolving a conflict, prove nothing was lost:** count `@Test` in each conflicted test file before and after, and grep for the old names after a rename (git usually detects a renamed file and replays the edits into it).
+- After the push, a clean checkout of the branch is moved with `git checkout -B <branch> origin/<branch>` (it refuses to overwrite local changes), not `reset --hard`.
 - **A red check on a PR that cannot have caused it:** read the log, check whether the same test fails on other branches (`gh run list`), re-run only the failed job (`gh run rerun RUN --failed`). If it fails again, fix the test in its own PR.
 - After changes, refresh the line counts and the test results of each description.
 
