@@ -11,7 +11,7 @@ graph LR
     I391["#391 Offline banner wiring<br/>Arthur"]:::done
   end
   subgraph MAP["Map"]
-    I377["#377 Filter radius on the map<br/>Daniel"]:::active
+    I377["#377 Filter radius on the map<br/>Daniel"]:::done
   end
   subgraph STA["Statistics"]
     I369["#369 Organize ideas on the statistics<br/>Loïs"]:::done
@@ -19,7 +19,7 @@ graph LR
     I380["#380 Rate tracked subjects<br/>Maria"]:::blocked
     I372["#372 Statistics screen<br/>Arthur"]:::blocked
     I76["#76 User statistics backend<br/>Steven"]:::done
-    I430["#430 Choose event types to track in Preferences<br/>Daniel"]:::active
+    I430["#430 Choose event types to track in Preferences<br/>Daniel"]:::done
     I401["#401 Allow text feedback on past sessions from Event Details<br/>Steven"]:::active
     I429["#429 Add mockups of new features to Figma<br/>Tudor"]:::active
     I435["#435 Close remaining undecided statistics decisions<br/>Loïs, Yuhan, Daniel, Steven, Maria"]:::done
@@ -30,14 +30,14 @@ graph LR
   subgraph DSH["Dashboard"]
     I381["#381 Add the session feedback repository<br/>Loïs"]:::active
     I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Tudor"]:::active
-    I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::ready
+    I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::active
     I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::blocked
     I392["#392 Notify user for session starts, breaks, and planned ends<br/>Yuhan"]:::ready
     I443["#443 StudyLog Firestore storage & rules<br/>Loïs"]:::active
     I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::ready
   end
   subgraph PRF["Profile & Settings"]
-    I434["#434 Show profile picture in topBars and Event Details<br/>Yuhan"]:::active
+    I434["#434 Show profile picture in topBars and Event Details<br/>Yuhan"]:::done
     I436["#436 Delete a profile picture<br/>Yuhan"]:::active
     I98["#98 App Settings screen with theme and device preferences<br/>Maria"]:::active
   end
@@ -95,8 +95,8 @@ graph TB
     direction LR
     B435["#435 Close undecided stats decisions (team) ✅"]:::design
     B438["#438 SM aggregate feature & stat decisions ✅"]:::team
-    B418["#418 Filter radius on map (for #377) 🚧"]:::frontend
-    B462["#462 Choose event types to track (for #430) 🚧"]:::frontend
+    B418["#418 Filter radius on map (for #377) ✅"]:::frontend
+    B462["#462 Choose event types to track (for #430) ✅"]:::frontend
     B463["#463 Redesign Your Day card (planned) ⭐"]:::frontend
     B439["#439 Start now button on Your Day card (planned)"]:::frontend
     B435 ~~~ B438 ~~~ B418 ~~~ B462 ~~~ B463 ~~~ B439
@@ -114,8 +114,8 @@ graph TB
     B465["#465 App Settings data layer (for #98, 1/3) 🚧"]:::frontend
     B466["#466 App Settings ViewModel (for #98, 2/3) 🚧"]:::frontend
     B468["#468 App Settings screen (for #98, 3/3) 🚧"]:::frontend
-    B75["#75 Weekly stats on Dashboard (planned) ⭐"]:::wiring
-    B380["#380 Rate tracked subjects on Preferences (planned)"]:::frontend
+    B75["#75 Weekly stats on Dashboard 🚧"]:::wiring
+    B380["#380 Rate tracked subjects on Preferences (planned) ⭐"]:::frontend
     B432 ~~~ B465 ~~~ B466 ~~~ B468 ~~~ B75 ~~~ B380
   end
   subgraph P3["Steven"]
@@ -134,25 +134,25 @@ graph TB
     B369["#369 Organize stats decisions ✅"]:::design
     B450["#450 StudyLog Firestore rules (for #443) ✅"]:::backend
     B381["#381 Session feedback repository 🚧"]:::backend
-    B467["#467 StudyLog Firestore storage (for #443, draft) 🚧"]:::backend
+    B467["#467 StudyLog Firestore storage (for #443) 🚧"]:::backend
     B369 ~~~ B450 ~~~ B381 ~~~ B467
   end
   subgraph P5["Tudor"]
     direction LR
-    B445["#445 Current event card VM (for #77, 1/3) ✅"]:::frontend
+    B445["#445 Current event card VM (for #77/#473, 1/3) ✅"]:::frontend
+    B464["#464 Current event card ring (for #77/#474, 2/3) ✅"]:::frontend
     B429["#429 Add mockups of new features to Figma 🚧"]:::design
-    B464["#464 Current event card ring (for #77, 2/3) 🚧"]:::frontend
-    B447["#447 Current event card carousel (for #77, 3/3) 🚧"]:::frontend
+    B447["#447 Current event card carousel (for #77/#474, 3/3) 🚧"]:::frontend
     B440["#440 Prompt unseen subjects & cap tasks at 50 (planned) ⭐"]:::frontend
-    B445 ~~~ B429 ~~~ B464 ~~~ B447 ~~~ B440
+    B445 ~~~ B464 ~~~ B429 ~~~ B447 ~~~ B440
   end
   subgraph P6["Yuhan"]
     direction LR
+    B446["#446 Profile picture in topBars & Event Details (for #434) ✅"]:::frontend
     B289["#289 Review & improve AGENTS.md (for #173, <100 lines) 🚧"]:::team
-    B446["#446 Profile picture in topBars & Event Details (for #434) 🚧"]:::frontend
     B460["#460 Remove profile picture (for #436) 🚧"]:::frontend
     B392["#392 Session start, break & end notifications (planned) ⭐"]:::backend
-    B289 ~~~ B446 ~~~ B460 ~~~ B392
+    B446 ~~~ B289 ~~~ B460 ~~~ B392
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
