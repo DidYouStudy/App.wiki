@@ -101,7 +101,7 @@ graph TB
     B439["#439 Start now button on Your Day card (planned) ⭐"]:::frontend
     B435 ~~~ B438 ~~~ B418 ~~~ B462 ~~~ B463 ~~~ B439
   end
-  subgraph P1["Arthur"]
+  subgraph P1["Arthur, PO"]
     direction LR
     B409["#409 Offline banner wiring (for #391) ✅"]:::wiring
     B457["#457 Choose subjects to track (for #378) ✅"]:::frontend
