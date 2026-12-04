@@ -29,20 +29,20 @@ graph LR
   end
   subgraph DSH["Dashboard"]
     I381["#381 Add the session feedback repository<br/>Loïs"]:::active
-    I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Tudor"]:::active
+    I77["#77 Show the current sessions card with a progress ring and a Start/Stop toggle<br/>Tudor"]:::done
     I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::active
     I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::blocked
     I392["#392 Notify user for session starts, breaks, and planned ends<br/>Yuhan"]:::ready
-    I443["#443 StudyLog Firestore storage & rules<br/>Loïs"]:::active
+    I443["#443 StudyLog Firestore storage & rules<br/>Loïs"]:::done
     I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::active
   end
   subgraph PRF["Profile & Settings"]
     I434["#434 Show profile picture in topBars and Event Details<br/>Yuhan"]:::done
-    I436["#436 Delete a profile picture<br/>Yuhan"]:::active
-    I98["#98 App Settings screen with theme and device preferences<br/>Maria"]:::active
+    I436["#436 Delete a profile picture<br/>Yuhan"]:::done
+    I98["#98 App Settings screen with theme and device preferences<br/>Maria"]:::done
   end
   subgraph CIQ["CI & Quality"]
-    I395["#395 Validate group session values in rules<br/>Steven"]:::active
+    I395["#395 Validate group session values in rules<br/>Steven"]:::done
     I403["#403 Add a CI check for PR milestone and label<br/>Steven"]:::active
     I173["#173 Review and improve AGENTS.md<br/>Yuhan"]:::active
   end
@@ -113,7 +113,7 @@ graph TB
     B432["#432 Update documentation for statistics ✅"]:::design
     B465["#465 App Settings data layer (for #98/#476, 1/3) ✅"]:::frontend
     B466["#466 App Settings ViewModel (for #98/#477, 2/3) ✅"]:::frontend
-    B468["#468 App Settings screen (for #98/#478, 3/3) 🚧"]:::frontend
+    B468["#468 App Settings screen (for #98/#478, 3/3) ✅"]:::frontend
     B75["#75 Weekly stats on Dashboard 🚧"]:::wiring
     B380["#380 Rate tracked subjects on Preferences (planned) ⭐"]:::frontend
     B432 ~~~ B465 ~~~ B466 ~~~ B468 ~~~ B75 ~~~ B380
@@ -121,38 +121,38 @@ graph TB
   subgraph P3["Steven"]
     direction LR
     B442["#442 Dashboard study statistics (for #76) ✅"]:::backend
-    B398["#398 Validate group session rules (for #395) 🚧"]:::backend
+    B398["#398 Validate group session rules (for #395) ✅"]:::backend
+    B452["#452 Session comment VM (for #401, 1/4) ✅"]:::frontend
     B404["#404 CI PR milestone & label check (for #403, <100 lines) 🚧"]:::quality
-    B452["#452 Session comment VM (for #401, 1/4) 🚧"]:::frontend
     B453["#453 Session comment screen (for #401, 2/4) 🚧"]:::frontend
     B454["#454 Session comment dictation (for #401, 3/4, draft) 🚧"]:::frontend
     B456["#456 Event Details comment (for #401, 4/4, draft) 🚧"]:::frontend
-    B442 ~~~ B398 ~~~ B404 ~~~ B452 ~~~ B453 ~~~ B454 ~~~ B456
+    B442 ~~~ B398 ~~~ B452 ~~~ B404 ~~~ B453 ~~~ B454 ~~~ B456
   end
   subgraph P4["Loïs"]
     direction LR
     B369["#369 Organize stats decisions ✅"]:::design
     B450["#450 StudyLog Firestore rules (for #443) ✅"]:::backend
+    B467["#467 StudyLog Firestore storage (for #443) ✅"]:::backend
     B381["#381 Session feedback repository 🚧"]:::backend
-    B467["#467 StudyLog Firestore storage (for #443) 🚧"]:::backend
-    B369 ~~~ B450 ~~~ B381 ~~~ B467
+    B369 ~~~ B450 ~~~ B467 ~~~ B381
   end
   subgraph P5["Tudor"]
     direction LR
     B445["#445 Current event card VM (for #77/#473, 1/3) ✅"]:::frontend
     B464["#464 Current event card ring (for #77/#474, 2/3) ✅"]:::frontend
+    B447["#447 Current event card carousel (for #77/#474, 3/3) ✅"]:::frontend
     B429["#429 Add mockups of new features to Figma 🚧"]:::design
-    B447["#447 Current event card carousel (for #77/#474, 3/3) 🚧"]:::frontend
     B440["#440 Prompt unseen subjects & cap tasks at 50 (planned) ⭐"]:::frontend
-    B445 ~~~ B464 ~~~ B429 ~~~ B447 ~~~ B440
+    B445 ~~~ B464 ~~~ B447 ~~~ B429 ~~~ B440
   end
   subgraph P6["Yuhan"]
     direction LR
     B446["#446 Profile picture in topBars & Event Details (for #434) ✅"]:::frontend
+    B460["#460 Remove profile picture (for #436) ✅"]:::frontend
     B289["#289 Review & improve AGENTS.md (for #173, <100 lines) 🚧"]:::team
-    B460["#460 Remove profile picture (for #436) 🚧"]:::frontend
     B392["#392 Session start, break & end notifications (planned) ⭐"]:::backend
-    B446 ~~~ B289 ~~~ B460 ~~~ B392
+    B446 ~~~ B460 ~~~ B289 ~~~ B392
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
