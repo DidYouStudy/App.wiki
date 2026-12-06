@@ -6,7 +6,8 @@ The Scrum Master role and its tools are described in the [Scrum Master guide](Sc
 
 ## Sprints
 
-- Sprint 8 (current): [Task graph](Task-Graph-Sprint-8), [Review groups](Review-Groups-Sprint-8)
+- Sprint 9 (current): [Task graph](Task-Graph-Sprint-9), [Review groups](Review-Groups-Sprint-9)
+- Sprint 8: [Task graph](Task-Graph-Sprint-8), [Review groups](Review-Groups-Sprint-8)
 - Sprint 7: [Task graph](Task-graph-Sprint-7), [Review groups](Review-groups-sprint-7)
 - Sprint 6: [Task graph](Task-Graph-Sprint-6), [Review groups](Review-Groups-Sprint-6)
 - Sprint 5: [Task graph](Task-Graph-Sprint-5), [Review groups](Review-Groups-Sprint-5)

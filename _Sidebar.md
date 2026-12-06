@@ -29,10 +29,14 @@
 - [Task graph](Task-Graph-Sprint-7)
 - [Review groups](Review-groups-sprint-7)
 
-**Sprint 8 (current sprint)**
+**Sprint 8**
 - [Task graph](Task-Graph-Sprint-8)
 - [Review groups](Review-Groups-Sprint-8)
 - [M3 open features & statistics decisions](M3-open-features-&-statistics-decisions)
+
+**Sprint 9 (current sprint)**
+- [Task graph](Task-Graph-Sprint-9)
+- [Review groups](Review-Groups-Sprint-9)
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
