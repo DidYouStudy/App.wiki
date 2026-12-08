@@ -42,7 +42,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Maria | 1 | [#488](https://github.com/DidYouStudy/App/pull/488) ✅ | [#511](https://github.com/DidYouStudy/App/pull/511) (draft) | [#489](https://github.com/DidYouStudy/App/pull/489) ✅ (other group) | [#497](https://github.com/DidYouStudy/App/pull/497) ✅ (other group) |
 | Steven | 1 | [#453](https://github.com/DidYouStudy/App/pull/453) (waiting review) | [#454](https://github.com/DidYouStudy/App/pull/454) (waiting review) | [#509](https://github.com/DidYouStudy/App/pull/509) (waiting review) | - |
 | Yuhan | 1 | [#517](https://github.com/DidYouStudy/App/pull/517) (waiting review) | [#513](https://github.com/DidYouStudy/App/pull/513) (waiting review) | [#454](https://github.com/DidYouStudy/App/pull/454) (requested) | [#456](https://github.com/DidYouStudy/App/pull/456) (requested) |
-| Daniel | 2 | [#505](https://github.com/DidYouStudy/App/pull/505) (waiting review) | https://github.com/DidYouStudy/App/issues/439 (not started) | - | - |
+| Daniel | 2 | [#505](https://github.com/DidYouStudy/App/pull/505) (waiting review) | [#439]https://github.com/DidYouStudy/App/issues/439 (not started) | - | - |
 | Loïs | 2 | [#502](https://github.com/DidYouStudy/App/pull/502) ✅ | [#509](https://github.com/DidYouStudy/App/pull/509) (waiting review) | [#482](https://github.com/DidYouStudy/App/pull/482) ✅ | - |
 | Tudor | 2 | [#482](https://github.com/DidYouStudy/App/pull/482) ✅ | [#489](https://github.com/DidYouStudy/App/pull/489) ✅ | [#488](https://github.com/DidYouStudy/App/pull/488) ✅ (other group) | [#502](https://github.com/DidYouStudy/App/pull/502) ✅ |
 
