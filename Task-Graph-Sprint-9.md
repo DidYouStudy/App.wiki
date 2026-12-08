@@ -12,23 +12,23 @@ graph LR
   end
   subgraph MAP["Map"]
     I496["#496 Button to center the map on EPFL<br/>Not assigned"]:::ready
-    I498["#498 Allow adding preferred study locations<br/>Not assigned"]:::ready
+    I498["#498 Allow adding preferred study locations<br/>Loïs"]:::active
   end
   subgraph STA["Statistics"]
     I380["#380 Rate tracked subjects<br/>Maria"]:::active
-    I372["#372 Statistics screen<br/>Arthur"]:::blocked
+    I372["#372 Statistics screen<br/>Arthur"]:::ready
     I401["#401 Allow text feedback on past sessions from Event Details<br/>Steven"]:::active
-    I440["#440 Prompt to track unseen subjects<br/>Tudor"]:::active
-    I486["#486 Cap event form tasks at 50<br/>Tudor"]:::active
+    I440["#440 Prompt to track unseen subjects<br/>Tudor"]:::done
+    I486["#486 Cap event form tasks at 50<br/>Tudor"]:::done
   end
   subgraph DSH["Dashboard"]
     I381["#381 Add the session feedback repository<br/>Loïs"]:::active
-    I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::active
+    I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::done
     I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::blocked
     I392["#392 Notify user for session starts, breaks, and planned ends<br/>Yuhan"]:::active
     I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::active
-    I471["#471 Refactor the StudyRingCalculator logic<br/>Tudor"]:::active
-    I481["#481 Fix error when ending an active session after under 1 min<br/>Tudor"]:::active
+    I471["#471 Refactor the StudyRingCalculator logic<br/>Tudor"]:::done
+    I481["#481 Fix error when ending an active session after under 1 min<br/>Tudor"]:::done
     I484["#484 Enforce 45/15 focus and break periods for COURSE events<br/>Tudor"]:::active
   end
   subgraph PRF["Profile & Settings"]
@@ -37,7 +37,7 @@ graph LR
     I128["#128 Show the profile error message<br/>Yuhan"]:::ready
   end
   subgraph CIQ["CI & Quality"]
-    I403["#403 Add a CI check for PR milestone and label<br/>Steven"]:::active
+    I403["#403 Add a CI check for PR milestone and label<br/>Steven"]:::done
     I173["#173 Review and improve AGENTS.md<br/>Yuhan"]:::active
     I110["#110 Change applicationId and Firebase app<br/>Arthur"]:::active
     I495["#495 Share Firestore event date fields<br/>Steven"]:::active
@@ -87,13 +87,13 @@ graph TB
   end
   subgraph P2["Maria"]
     direction LR
-    B488["#488 Weekly stats on Dashboard (for #75) 🚧"]:::wiring
+    B488["#488 Weekly stats on Dashboard (for #75) ✅"]:::wiring
     B380["#380 Rate tracked subjects on Preferences 🚧"]:::frontend
     B488 ~~~ B380
   end
   subgraph P3["Steven"]
     direction LR
-    B404["#404 CI PR milestone & label check (for #403, <100 lines) 🚧"]:::quality
+    B404["#404 CI PR milestone & label check (for #403, <100 lines) ✅"]:::quality
     B453["#453 Session comment screen (for #401, 2/4) 🚧"]:::frontend
     B454["#454 Session comment dictation (for #401, 3/4) 🚧"]:::frontend
     B456["#456 Event Details comment (for #401, 4/4) 🚧"]:::frontend
@@ -104,16 +104,18 @@ graph TB
   end
   subgraph P4["Loïs"]
     direction LR
+    B502["#502 Favorite locations in Preferences (for #498, part A) ✅"]:::frontend
     B381["#381 Session feedback repository 🚧"]:::backend
+    B498["#498 Preferred study locations in event picker (part B, planned)"]:::frontend
     B408["#408 Offline profile picture behavior (planned) ⭐"]:::frontend
-    B381 ~~~ B408
+    B502 ~~~ B381 ~~~ B498 ~~~ B408
   end
   subgraph P5["Tudor"]
     direction LR
-    B482["#482 Consolidate ring calculation (for #471) 🚧"]:::quality
-    B489["#489 Prompt to track unseen subjects (for #440) 🚧"]:::frontend
-    B497["#497 Cap event form tasks at 50 (for #486, <100 lines) 🚧"]:::backend
-    B483["#483 Fix ending an event under 1 min (for #481, draft, <100 lines) 🚧"]:::quality
+    B482["#482 Consolidate ring calculation (for #471) ✅"]:::quality
+    B489["#489 Prompt to track unseen subjects (for #440) ✅"]:::frontend
+    B497["#497 Cap event form tasks at 50 (for #486) ✅"]:::backend
+    B483["#483 Fix ending an event under 1 min (for #481, <100 lines) ✅"]:::quality
     B485["#485 Fixed 45/15 schedule for COURSE (for #484, draft) 🚧"]:::backend
     B482 ~~~ B489 ~~~ B497 ~~~ B483 ~~~ B485
   end
@@ -127,11 +129,10 @@ graph TB
   subgraph P7["Not assigned yet"]
     direction LR
     B499["#499 Delete a user account (planned)"]:::backend
-    B498["#498 Allow adding preferred study locations (planned)"]:::frontend
     B496["#496 Button to center the map on EPFL (planned)"]:::frontend
     B472["#472 Remove unused UserAccount.photoUrl field (planned)"]:::quality
     B475["#475 Update README.md for M3 submission (planned)"]:::team
-    B499 ~~~ B498 ~~~ B496 ~~~ B472 ~~~ B475
+    B499 ~~~ B496 ~~~ B472 ~~~ B475
   end
   P0 ~~~ P1 ~~~ P2 ~~~ P3 ~~~ P4 ~~~ P5 ~~~ P6 ~~~ P7
   classDef frontend fill:#cfe2ff,stroke:#1f6feb,color:#1f2328
@@ -145,8 +146,8 @@ graph TB
   classDef large stroke-width:6px
   classDef later fill:#ffffff,stroke:#6e7781,stroke-dasharray:5 5,color:#1f2328
   class B463,B439,B487,B380,B404,B493,B494,B376,B381,B408,B497,B483,B485,B289,B128,B472,B475,B496 small
-  class B372,B488,B453,B454,B456,B482,B489,B392 medium
-  class B499,B498 large
+  class B372,B488,B453,B454,B456,B482,B489,B392,B502,B498 medium
+  class B499 large
 ```
 
 **Order:** each row reads left to right in suggested working order: done, already open PRs and in-development tasks to close first, then the next non-blocked task (⭐), then the remaining tasks.
