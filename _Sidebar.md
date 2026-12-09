@@ -37,6 +37,7 @@
 **Sprint 9 (current sprint)**
 - [Task graph](Task-Graph-Sprint-9)
 - [Review groups](Review-Groups-Sprint-9)
+- [M3  deliverables checklist](M3-deliverables-checklist)
 
 **Sprint guides**
 - [Task dependency graph](Task-Dependency-Graph)
