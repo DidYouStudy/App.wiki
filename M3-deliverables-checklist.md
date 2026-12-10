@@ -2,7 +2,7 @@
 
 Use this page to track the team's M3 deliverables and the team-level grading criteria. It intentionally excludes individual grading criteria. Checkboxes are for tracking progress; completing them does not guarantee a particular grade or belt.
 
-## Deadline
+# First Deadline
 
 - [ ] Submit the team deliverables by **Friday, December 11 at 08:45**.
 
@@ -85,3 +85,11 @@ The belt checklists below are cumulative: each higher belt includes the requirem
 - [ ] **Green:** Clearly document repository structure and code architecture; use the Figma and architecture diagram to drive development; employ agentic software-development pipelines.
 - [ ] **Blue:** Explain the hard parts, team conventions, and processes in the wiki; document clear contribution and development workflows; maintain a solid, well-documented agentic pipeline.
 - [ ] **Black:** Enable a new human or AI contributor to contribute without asking anyone; provide an advanced, sophisticated, excellently documented agentic pipeline.
+
+# Second Deadline
+
+- [ ] Submit the team deliverables by **Friday, December 18 at 08:45**.
+
+## Required Deliverables
+
+- [ ] Complete survey
