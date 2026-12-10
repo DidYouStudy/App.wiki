@@ -29,7 +29,7 @@ Use this page to track the team's M3 deliverables and the team-level grading cri
 - [ ] Ensure the code is analyzed by Sonar and has no remaining quality issues.
     - [ ] Resolve the one issue on SonarCloud
 - [ ] Provide high-quality tests, including at least **4 meaningful end-to-end tests** across M1, M2, and M3.
-    - Merge PR #543 into main
+    - [ ] Merge PR #543 into main
 
 ### Release and app implementation
 
