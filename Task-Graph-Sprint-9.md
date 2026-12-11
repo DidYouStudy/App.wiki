@@ -14,7 +14,7 @@ graph LR
     I496["#496 Button to center the map on EPFL<br/>Not assigned"]:::ready
     I498["#498 Allow adding preferred study locations<br/>Loïs"]:::done
     I433["#433 Fix the group sessions filter bounce<br/>Tudor"]:::done
-    I491["#491 Move host profile picture to the leading avatar slot<br/>Daniel"]:::active
+    I491["#491 Move host profile picture to the leading avatar slot<br/>Daniel"]:::done
   end
   subgraph STA["Statistics"]
     I380["#380 Rate tracked subjects<br/>Maria"]:::done
@@ -27,9 +27,9 @@ graph LR
   subgraph DSH["Dashboard"]
     I381["#381 Add the session feedback repository<br/>Loïs"]:::done
     I75["#75 Weekly stats visualisation on Dashboard<br/>Maria"]:::done
-    I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::active
+    I439["#439 Add Start now button and warning dialog to Your Day card<br/>Daniel"]:::done
     I392["#392 Notify user for session starts, breaks, and planned ends<br/>Yuhan"]:::done
-    I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::active
+    I463["#463 Redesign Dashboard Your Day card<br/>Daniel"]:::done
     I471["#471 Refactor the StudyRingCalculator logic<br/>Tudor"]:::done
     I481["#481 Fix error when ending an active session after under 1 min<br/>Tudor"]:::done
     I484["#484 Enforce 45/15 focus and break periods for COURSE events<br/>Tudor"]:::done
@@ -37,7 +37,7 @@ graph LR
     I522["#522 Allow creating events starting at the current time<br/>Tudor"]:::done
     I537["#537 Enforce tracked event types filter on the dashboard<br/>Tudor"]:::done
     I359["#359 Confirm before deleting an event<br/>Maria"]:::active
-    I492["#492 Rename event type labels to Study Session and Lecture<br/>Daniel"]:::active
+    I492["#492 Rename event type labels to Study Session and Lecture<br/>Daniel"]:::done
   end
   subgraph PRF["Profile & Settings"]
     I499["#499 Delete a user account<br/>Not assigned"]:::ready
@@ -53,9 +53,9 @@ graph LR
     I495["#495 Share Firestore event date fields<br/>Steven"]:::done
     I451["#451 Move the subject key out of the Firestore mapper<br/>Steven"]:::done
     I376["#376 Replace inline keys with constants<br/>Steven"]:::done
-    I475["#475 Update README.md for M3 submission<br/>Arthur"]:::active
-    I501["#501 Update the architecture diagram<br/>Maria"]:::active
-    I520["#520 Add E2E tests for the new flows<br/>Arthur"]:::active
+    I475["#475 Update README.md for M3 submission<br/>Arthur"]:::done
+    I501["#501 Update the architecture diagram<br/>Maria"]:::done
+    I520["#520 Add E2E tests for the new flows<br/>Arthur"]:::done
     I544["#544 Add extra contribution acknowledgements<br/>Maria"]:::done
     I521["#521 Improve the readme<br/>Arthur"]:::active
   end
