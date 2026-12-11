@@ -19,8 +19,8 @@ We will also capture things like code review processes, communication protocols,
 ### Figma
 For the design of the app, we have created a Figma project which includes mockups and tracks the design work. 
 
-You can access it using this [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?version-id=2421240650107831214&node-id=813-2855&t=oZV4uFdtJtDHy28u-0).
-(This is the current state of the Figma as of Milestone 2).
+You can access it using this [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?version-id=2431581647678542232&node-id=24-3&p=f&t=qGOLo0C25gmMiZ3a-0).
+(This is the current state of the Figma as of Milestone 3).
 
 ### Architecture Design
 You can access the architecture design of the app in the same Figma project, or using the following [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=127-449&t=cvg3umobGP4bajTg-1).
