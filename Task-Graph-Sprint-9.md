@@ -43,7 +43,7 @@ graph LR
     I499["#499 Delete a user account<br/>Not assigned"]:::ready
     I472["#472 Remove unused UserAccount.photoUrl field<br/>Yuhan"]:::done
     I128["#128 Show the profile error message<br/>Yuhan"]:::ready
-    I390["#390 Add explanations for the calendar import<br/>Loïs"]:::active
+    I390["#390 Add explanations for the calendar import<br/>Loïs"]:::done
     I490["#490 Keep the disabled Save button opaque on Preferences<br/>Maria"]:::done
   end
   subgraph CIQ["CI & Quality"]
