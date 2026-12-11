@@ -39,7 +39,7 @@ Fill each cell with a link to the PR, then add ✅ when it is done (PR merged, o
 | Person | Group | PR 1 | PR 2 | Review 1 | Review 2 |
 |---|---|---|---|---|---|
 | Arthur | 1 | [#515](https://github.com/DidYouStudy/App/pull/515) ✅ | [#503](https://github.com/DidYouStudy/App/pull/503) ✅ | [#453](https://github.com/DidYouStudy/App/pull/453) ✅ | [#504](https://github.com/DidYouStudy/App/pull/504) ✅ |
-| Daniel | 1 | [#504](https://github.com/DidYouStudy/App/pull/504) ✅ | [#505](https://github.com/DidYouStudy/App/pull/505) (waiting review) | [#515](https://github.com/DidYouStudy/App/pull/515) ✅ | [#503](https://github.com/DidYouStudy/App/pull/503) ✅ |
+| Daniel | 1 | [#504](https://github.com/DidYouStudy/App/pull/504) ✅ | [#505](https://github.com/DidYouStudy/App/pull/505) ✅ | [#515](https://github.com/DidYouStudy/App/pull/515) ✅ | [#503](https://github.com/DidYouStudy/App/pull/503) ✅ |
 | Steven | 1 | [#453](https://github.com/DidYouStudy/App/pull/453) ✅ | [#454](https://github.com/DidYouStudy/App/pull/454) ✅ | [#513](https://github.com/DidYouStudy/App/pull/513) ✅ | [#509](https://github.com/DidYouStudy/App/pull/509) ✅ (other group) |
 | Yuhan | 1 | [#513](https://github.com/DidYouStudy/App/pull/513) ✅ | [#524](https://github.com/DidYouStudy/App/pull/524) ✅ | [#454](https://github.com/DidYouStudy/App/pull/454) ✅ | [#456](https://github.com/DidYouStudy/App/pull/456) ✅ |
 | Loïs | 2 | [#502](https://github.com/DidYouStudy/App/pull/502) ✅ | [#509](https://github.com/DidYouStudy/App/pull/509) ✅ | [#482](https://github.com/DidYouStudy/App/pull/482) ✅ | [#485](https://github.com/DidYouStudy/App/pull/485) ✅ |
