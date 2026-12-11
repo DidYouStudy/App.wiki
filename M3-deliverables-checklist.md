@@ -18,14 +18,14 @@ Use this page to track the team's M3 deliverables and the team-level grading cri
     - [ ] Link it to the Wiki
     - [ ] Provide the image for the architecture diagram on the Wiki
 - [ ] Provide an up-to-date README with an app overview, architecture and key components, setup instructions, and contribution guidelines.
-- [ ] Provide an `AGENTS.md` describing coding standards, architectural conventions, and build and test commands.
-    - [ ] Merge PR #289 into main
+- [x] Provide an `AGENTS.md` describing coding standards, architectural conventions, and build and test commands.
+    - [x] Merge PR #289 into main
 - [x] Document the information a new human or AI contributor needs to contribute effectively, including hard-to-understand code, unusual design decisions, team conventions, workflows, processes, and standards.
 
 ### Code quality and testing
 
 - [ ] Set up a fully functional CI pipeline and Sonar integration.
-    - [ ] Update the flacky emulator test on the filterRadius
+    - [ ] Update the flaky emulator test on the filterRadius
 - [ ] Ensure the code is analyzed by Sonar and has no remaining quality issues.
     - [ ] Resolve the one issue on SonarCloud
 - [ ] Provide high-quality tests, including at least **4 meaningful end-to-end tests** across M1, M2, and M3.
@@ -46,7 +46,7 @@ Use this page to track the team's M3 deliverables and the team-level grading cri
 
 - [ ] Eliminate the exclamation points from Figma by correcting the UI in our app
 - [ ] Close all currently opened issues on the Scrum Board
-- [ ] Close all currenlty opened PRs
+- [ ] Close all currently opened PRs
 
 ## Team Grade and Belt Criteria
 
