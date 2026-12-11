@@ -39,7 +39,7 @@ You can access the APK deliverable for the M2 deadline in the Artifacts section 
 The following [branch](https://github.com/DidYouStudy/App/releases/tag/v0.2.0) is the release branch for M2.
 
 ### M3
-You can access the APK deliverable for the M3 deadline in the Artifacts section of the following [run]().
+You can access the APK deliverable for the M3 deadline in the Artifacts section of the following [run](https://github.com/DidYouStudy/App/actions/runs/48722838222).
 
-The following [branch]() is the release branch for M3.
+The following [branch](https://github.com/DidYouStudy/App/releases/tag/v0.3.0) is the release branch for M3.
 
