@@ -36,12 +36,12 @@ graph LR
     I519["#519 Make the + button in the task pill clickable<br/>Maria"]:::done
     I522["#522 Allow creating events starting at the current time<br/>Tudor"]:::done
     I537["#537 Enforce tracked event types filter on the dashboard<br/>Tudor"]:::done
-    I359["#359 Confirm before deleting an event<br/>Maria"]:::active
+    I359["#359 Confirm before deleting an event<br/>Maria"]:::done
     I492["#492 Rename event type labels to Study Session and Lecture<br/>Daniel"]:::done
   end
   subgraph PRF["Profile & Settings"]
     I499["#499 Delete a user account<br/>Not assigned"]:::ready
-    I472["#472 Remove unused UserAccount.photoUrl field<br/>Yuhan"]:::active
+    I472["#472 Remove unused UserAccount.photoUrl field<br/>Yuhan"]:::done
     I128["#128 Show the profile error message<br/>Yuhan"]:::ready
     I390["#390 Add explanations for the calendar import<br/>Loïs"]:::active
     I490["#490 Keep the disabled Save button opaque on Preferences<br/>Maria"]:::done
