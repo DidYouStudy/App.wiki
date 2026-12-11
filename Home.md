@@ -26,7 +26,6 @@ You can access it using this [link](https://www.figma.com/design/6Gggv7H9nuavBmq
 You can access the architecture design of the app in the same Figma project, or using the following [link](https://www.figma.com/design/6Gggv7H9nuavBmqqvplxkD/DidYouStudy-?node-id=127-449&t=cvg3umobGP4bajTg-1) (link for the latest version of our project).
 
 <img width="2160" alt="Architecture Design" src="https://github.com/user-attachments/assets/58e05ea7-4753-4870-870c-c6fa6389a126" />
-<img width="26250" height="13500" alt="DidYouStudy_" src="https://github.com/user-attachments/assets/b76fc968-12b8-4db6-9e62-aaf9cd7d8e2f" />
 
 
 ### M1
