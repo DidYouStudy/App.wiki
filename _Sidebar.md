@@ -34,7 +34,7 @@
 - [Review groups](Review-Groups-Sprint-8)
 - [M3 open features & statistics decisions](M3-open-features-&-statistics-decisions)
 
-**Sprint 9 (current sprint)**
+**Sprint 9**
 - [Task graph](Task-Graph-Sprint-9)
 - [Review groups](Review-Groups-Sprint-9)
 - [M3  deliverables checklist](M3-deliverables-checklist)
