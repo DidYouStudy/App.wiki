@@ -18,7 +18,7 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 
 - **From what I heard on web and my own experience, models do behave differently** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
 - **Each one have their own charateristics**. 
-  - **GPT (OpenAI)**: Widely praised for excelling at well-defined backend tasks, deep scientific knowledge, and strong Computer Use capabilities on macOS. However, its prose can sometimes feel overly defensive, mechanical, and slightly unnatural.
+  - **GPT (OpenAI)**: Widely praised for excelling at well-defined backend tasks, deep scientific knowledge, and strong Computer Use capabilities on macOS. However, its prose can sometimes feel overly defensive, mechanical, and slightly unnatural (Nevermind anymore, 6.3 Astra is just insane).
   - **Gemini (Google)**: Stands out for its strong multimodal capabilities, generous usage limits (plus a great student discount), and a remarkably natural, human-friendly writing style—consistently ranking at the top of Text Arena. Their latest frontier lineup (Carbon, Argon, Hydrogen) has also become fiercely competitive.
   - **Claude (Anthropic):** Widely praised among developers for both back-end logic and front-end visuals. A big part of the appeal is the harness (Claude Code, especially the CLI)—it feels very mature, communicates clearly, and has powerful features like subagents and dynamic workflows (I'm still learning my way around them, though). For me personally, it's the ecosystem I enjoy working in the most.
 
