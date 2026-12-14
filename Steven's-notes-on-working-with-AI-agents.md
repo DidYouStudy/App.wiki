@@ -1,6 +1,6 @@
 # Steven's Notes on Working with AI Agents
 
-> **Personal log & still evolving.** I keep these notes mainly to track my own experience, habits, and skills while working with AI agents—feel free to read along, take what helps, ignore what doesn't, and tell me what to improve.
+> **Personal log & still evolving.** I keep these notes mainly to track my own experience, habits, and skills while working with AI agents—feel free to read along, take what helps, ignore what doesn't, and tell me what to improve. _Last updated: December 2026._
 ## My skills
 
 I did not have explicit skills at first. Then I realized I might be repeating the same things to the agent over and over. Thanks to my teammates' feedback, I took the time to write them down as explicit files, so they can be reused and shared.
@@ -17,20 +17,20 @@ I did not have explicit skills at first. Then I realized I might be repeating th
 ## Models & Agents choice
 
 - **From what I heard on web and my own experience, models do behave differently** between companies (GPT, Gemini, Claude) and inside one company (Sonnet and Opus, for example). The reasoning effort changes the result too of course. 
-- **Each one have their own charateristics**. 
-  - **GPT (OpenAI)**: Widely praised for excelling at well-defined backend tasks, deep scientific knowledge, and strong Computer Use capabilities on macOS. However, its prose can sometimes feel overly defensive, mechanical, and slightly unnatural (Nevermind anymore, 6.3 Astra is just insane).
-  - **Gemini (Google)**: Stands out for its strong multimodal capabilities, generous usage limits (plus a great student discount), and a remarkably natural, human-friendly writing style—consistently ranking at the top of Text Arena. Their latest frontier lineup (Carbon, Argon, Hydrogen) has also become fiercely competitive.
+- **Each one has its own characteristics**. 
+  - **GPT (OpenAI)**: Always very efficient: if you define the task carefully, it accomplishes it really well, which is why it's praised for well-defined backend tasks, deep scientific knowledge, and strong Computer Use on macOS. With **GPT 6.3 Astra**, it has caught up on front-end design and pretty much everything else: it's strong *and* cheap, and it now speaks much more naturally than earlier GPT models. Some people still find it over-defensive, but that has always been the GPT family's style, and I'm not sure it's a bad thing for work that needs careful behavior or has safety requirements.
+  - **Gemini (Google)**: Stands out for its strong multimodal capabilities, generous usage limits (plus a great student discount), and a remarkably natural, human-friendly writing style—consistently ranking at the top of Text Arena. Their latest frontier lineup (Carbon, Argon, Hydrogen) has also become fiercely competitive. In my own workflow, though, I didn't find it that useful (see the cold reader below).
   - **Claude (Anthropic):** Widely praised among developers for both back-end logic and front-end visuals. A big part of the appeal is the harness (Claude Code, especially the CLI)—it feels very mature, communicates clearly, and has powerful features like subagents and dynamic workflows (I'm still learning my way around them, though). For me personally, it's the ecosystem I enjoy working in the most.
 
 I think everyone can find the assistant that fits their needs and tastes.
 
-* Personally, I prefer Claude, and I also use it for other things in my life. Its answers just feel better to me—the formatting, diagrams, and natural phrasing read really well, and it's the ecosystem I enjoy working in the most. That said, I'm no longer sticking to one: I'm now experimenting with mixing models in one workflow, giving each the part it's best at, to get more throughput out of the same time (see below).
+* Personally, I still start from Claude out of habit: Opus is my orchestrator, and its formatting, diagrams, and natural phrasing read really well. I'm not sticking to one though: I mix models in one workflow, giving each the part it's best at (see below). Outside the project, I now use GPT 6.3 Astra for a lot of my personal work, since it's cost-efficient, natural, and good at almost everything.
 
-* My rule of thumb: Opus 5.5 at medium or high effort for usual tasks (discussions, coding, and reviewing), and Sonnet 5.5 (medium/high) only for small fixes.
+* My rule of thumb on the project: Opus 5.5 at medium or high effort for usual tasks (discussions, coding, and reviewing), and Sonnet 5.5 (medium/high) only for small fixes. This hasn't changed since the project ended, simply because I haven't worked on anything big since then.
 
 * Agents/Harnesses also feel different across IDEs and workspaces. At the beginning, I only used the built-in Gemini chat in Android Studio. I'm not sure about all the details, but it felt like it gave me fewer choices and a less convenient experience—for example, it didn't offer the latest Gemini models. Antigravity is clearly a better choice if you're working with Gemini.
 
-* My setup: I used to work in Claude Desktop, and now I'm moving to the CLI to experiment with agent orchestration and other features.
+* My setup: I moved from Claude Desktop to the CLI. With Ghostty I keep up to five named sessions side by side and talk to them with voice input. It's simpler to manage and has less overhead than the desktop app, and honestly it also just feels more geeky and fun. Just a personal preference.
 
 ## Working habits
 
@@ -50,13 +50,14 @@ I think everyone can find the assistant that fits their needs and tastes.
 
 ## No Silver Bullet
 
-- Even with a model as capable as Opus, I still can't get everything I want in a single prompt or one-shot chat—iteration and human steering are still essential.
+- Even with a model as capable as Opus, I still can't get everything I want in a single prompt or one-shot chat—iteration and human steering are still essential. **For now**: these models are really impressive and keep getting better, so this is temporary. Once a model is really good, many of these problems simply stop existing (see the takeaways below).
 - I ended up pouring a ton of time into all of this. I genuinely love software engineering and get really into it, but spending 25 to 30 hours a week on it was way too much—I definitely need to dial it back since I've been neglecting my other courses 😭.
 
-## General Takeways
+## General Takeaways
 
 - **Trying the best models at least once is worth it** just to see what they are actually capable of. A lot of roadblocks I ran into disappeared simply by switching to a stronger model, which ended up saving me hours of frustration.
-- **Models and harnesses are absorbing the tricks we used to rely on.** Agents are smart enough now to infer your intent and plan on their own, so a lot of early prompt engineering, manual context tricks, and even popular custom skills/plugins are gradually becoming obsolete—providers naturally bake common workflows straight into the harness to make the tool easier for everyone. As the saying goes: "If you learn slowly enough, you don't have to learn."
+- **Models and harnesses are absorbing the tricks we used to rely on.** Agents are smart enough now to infer your intent and plan on their own, so a lot of early prompt engineering, manual context tricks, and even popular custom skills/plugins are gradually becoming obsolete—providers naturally bake common workflows straight into the harness to make the tool easier for everyone. As the saying goes: "If you learn slowly enough, you don't have to learn." Many of the problems I worked around simply don't exist anymore with a better model.
+- **The best model changes very quickly.** A few months ago I'd have said GPT writes mechanically and Claude is clearly ahead on front-end; GPT 6.3 Astra changed that. A new model can change how you work, or even which subscription is worth paying for, so I try to stay aware of that and not treat my current choice as fixed.
 
 ## My Feature Procedure (Sprint 6–7, November 2026)
 
@@ -81,7 +82,7 @@ I approve three times: the plan, the test scenarios, and the final change before
 **Why this mix of models?** Mostly from my own feeling and what I've read, not a benchmark:
 - **Claude Code + Opus as the coordinator:** the harness is very well suited to workflows: subagents, hooks, and even calling other CLIs like Codex. Opus also communicates clearly, better than GPT models in my experience, which matters most for planning, reviewing and explaining.
 - **Codex CLI (GPT models) for implementation:** GPT models are known to be strong at backend work, and once the plan and tests are fixed, implementation is a well-defined task where that shows. Opus still writes the tests, so the model that implements is not the one that defines "done".
-- **Gemini as a reader:** in Text Arena and in feedback from other users, Gemini reads as more natural and human, with strong multimodal skills and broad world knowledge. So I'm trying it as a "cold reader" of the summaries meant for humans.
+- **Gemini as a reader:** in Text Arena and in feedback from other users, Gemini reads as more natural and human, with strong multimodal skills and broad world knowledge. So I tried it as a "cold reader" of the summaries meant for humans. It's still technically in the workflow, but in my experience it isn't that useful (see the table below).
 - **Haiku for running checks:** cheap and fast for reading long test logs and reporting only the failures.
 
 **What I'm trying in each step:**
@@ -89,7 +90,7 @@ I approve three times: the plan, the test scenarios, and the final change before
 - **Testing:** tests come before the code, in 2–3 small slices (happy path first, then failures and edge cases) instead of all at once. I wrote a personal Android edge-case checklist (failures and offline, sign-out and account switch, rotation vs. process death, double taps, time boundaries like midnight). I also run mutation testing locally on the changed classes, to see whether the tests really catch bugs.
 - **Implementation:** once the plan and tests are fixed, Codex implements and is not allowed to change the tests. Formatting, lint and unit tests run locally; emulator tests only run on CI.
 - **Reviewing my own change:** a fresh Opus session at high effort checks it against the issue (missing or extra behavior) and our standards, and has to find the one fact that makes the change safe, then prove it by running code.
-- **Ownership and PR description:** instead of reading every line, I get an "ownership brief": what changed for the user, architecture changes, the data flow, every condition with the test that proves it, 2–4 places worth actually reading, and the impact on other branches plus follow-up ideas. The PR description keeps our template, with the long parts collapsed. I'm also trying Gemini as a "cold reader" that checks whether someone without our context understands the brief.
+- **Ownership and PR description:** instead of reading every line, I get an "ownership brief": what changed for the user, architecture changes, the data flow, every condition with the test that proves it, 2–4 places worth actually reading, and the impact on other branches plus follow-up ideas. The PR description keeps our template, with the long parts collapsed. Gemini also reads it as a "cold reader" to check whether someone without our context understands it.
 - **Reviewing teammates' PRs:** a short brief first so I understand the PR, then a list of findings where I choose what to raise, a "What I checked" section at the end (tests, CI, whether I ran the app), and inline comments drafted as a pending GitHub review that I edit and submit myself.
 - **Guardrails:** small scripts and hooks instead of more instructions. For example, the agent cannot run `git add .` and has to ask before pushing.
 
@@ -110,7 +111,7 @@ I approve three times: the plan, the test scenarios, and the final change before
 | ✅ Tests first, red for the right reason | Codex couldn't touch them, and the "already passing" tests guarded behaviour I would otherwise have broken |
 | ✅ Fresh reviewer that runs code | It found the one real gap in #327: nothing proved that touches go *through* the loading spinner. It made the spinner swallow touches and showed all 26 screen tests still passed, so we added the missing test |
 | ✅ Mutation testing | Kills every behaviour mutant on the lines I changed. It works on Compose screens too, after a Robolectric classpath fix: PIT was missing AGP's `test_config.properties` |
-| ⚠️ Cold reader (Gemini) | Half useful: it caught two unclear sentences in my brief, but 3 of its 6 findings were wrong |
+| ⚠️ Cold reader (Gemini) | Not that useful: a few unclear sentences caught per run, but 2–3 of every 6–7 findings were wrong (#326, #327, #76). Since it's a low-impact step anyway, I didn't bother replacing it before the project ended |
 | ⚠️ Slices | For a small change one slice was enough; I expect slices to pay off on bigger features |
 | ⚠️ Scope | A small related fix (a retry race in the same ViewModel) crept into #327's PR. I kept it, but as a decision written in the PR, not as an accident |
 
@@ -132,9 +133,12 @@ The M2 grading feedback on my PRs and reviews was fair: most points were things 
 
 The "check" is one script, `pr-hygiene.sh <PR number>`. It prints ✅/⚠️/❌ for labels, milestone, linked issue, "What I verified", leftover placeholders, a screenshot when UI files changed, approval on the latest commit, unresolved threads, CI and SonarCloud. I run it on my own PRs before "ready" and on the PRs I review (its ❌ lines become review points). Happy to share it if it helps anyone.
 
-## What I Want to Explore Next
-- Sharing what holds up with the team: the Android edge-case checklist is now shared in the [Test scenarios agent skill](Test-Scenarios-Agent-Skill), and the "What I checked" section in the [PR review comment agent skill](PR-review-comment-Agent-Skill). The `pr-hygiene.sh` check is next
-- Proposing branch protection on `main` (stale approvals dismissed on new pushes, conversations resolved before merge), so GitHub enforces what we keep missing in busy weeks
-- How the procedure scales to bigger features, where slices and the cold reader should matter more
+## Where I Ended Up (December 2026)
 
-I'm still exploring and figuring things out as I go—feedback and ideas from everyone are always welcome!
+The course project ended on December 11, 2026, and what to explore next is honestly out of its scope, so I'll stop here. A few closing thoughts:
+
+- **Shared with the team:** the Android edge-case checklist ([Test scenarios agent skill](Test-Scenarios-Agent-Skill)) and the "What I checked" section ([PR review comment agent skill](PR-review-comment-Agent-Skill)). Branch protection on `main` was partly adopted.
+- **What still blows my mind:** how fast models improve, and how cheap they've become while getting better. Low cost *and* efficient is the part I didn't see coming.
+- **What worries me:** the software engineering job itself. I'm not following the market closely, but from what I read online, teams need fewer people, it's hard for juniors right now, and seniors keep their jobs but are more exhausted, often taking over the work of colleagues who were laid off. I haven't seen much positive news on that side yet.
+
+Thanks for reading—feedback and ideas are always welcome!
